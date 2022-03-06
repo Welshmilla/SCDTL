@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32210.238
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Dll", "Dll\Dll.vcxproj", "{8F842668-0633-4D35-89FA-C04D21A18AF2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Library", "Library\Library.vcxproj", "{73008884-A6F6-410E-AF17-F26537AC7A51}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Tests", "Tests\Tests.vcxproj", "{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Debug|x64.ActiveCfg = Debug|x64
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Debug|x64.Build.0 = Debug|x64
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Debug|x86.ActiveCfg = Debug|Win32
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Debug|x86.Build.0 = Debug|Win32
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Release|x64.ActiveCfg = Release|x64
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Release|x64.Build.0 = Release|x64
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Release|x86.ActiveCfg = Release|Win32
+		{8F842668-0633-4D35-89FA-C04D21A18AF2}.Release|x86.Build.0 = Release|Win32
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Debug|x64.ActiveCfg = Debug|x64
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Debug|x64.Build.0 = Debug|x64
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Debug|x86.ActiveCfg = Debug|Win32
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Debug|x86.Build.0 = Debug|Win32
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Release|x64.ActiveCfg = Release|x64
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Release|x64.Build.0 = Release|x64
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Release|x86.ActiveCfg = Release|Win32
+		{73008884-A6F6-410E-AF17-F26537AC7A51}.Release|x86.Build.0 = Release|Win32
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Debug|x64.ActiveCfg = Debug|x64
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Debug|x64.Build.0 = Debug|x64
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Debug|x86.ActiveCfg = Debug|Win32
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Debug|x86.Build.0 = Debug|Win32
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Release|x64.ActiveCfg = Release|x64
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Release|x64.Build.0 = Release|x64
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Release|x86.ActiveCfg = Release|Win32
+		{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8D685EEE-3697-48DC-8066-12064A3E8F79}
+	EndGlobalSection
+EndGlobal
