@@ -27,26 +27,26 @@
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
-    <ConfigurationType>Application</ConfigurationType>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
-    <ConfigurationType>Application</ConfigurationType>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <PlatformToolset>v143</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
-    <ConfigurationType>Application</ConfigurationType>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
-    <ConfigurationType>Application</ConfigurationType>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
     <PlatformToolset>v143</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
@@ -72,22 +72,32 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <LinkIncremental>true</LinkIncremental>
+    <TargetName>SCDTLD</TargetName>
+    <OutDir>$(SolutionDir)$(Configuration)\Library\</OutDir>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <LinkIncremental>false</LinkIncremental>
+    <TargetName>SCDTL</TargetName>
+    <OutDir>$(SolutionDir)$(Configuration)\Library\</OutDir>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LinkIncremental>true</LinkIncremental>
+    <TargetName>SCDTLD</TargetName>
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\Library\</OutDir>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <LinkIncremental>false</LinkIncremental>
+    <TargetName>SCDTL</TargetName>
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\Library\</OutDir>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>TC\INCLUDE\MY_HDRS</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -100,8 +110,11 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>TC\INCLUDE\MY_HDRS</AdditionalIncludeDirectories>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -114,8 +127,10 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>TC\INCLUDE\MY_HDRS</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -128,8 +143,11 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>TC\INCLUDE\MY_HDRS</AdditionalIncludeDirectories>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -138,8 +156,522 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
   </ItemDefinitionGroup>
-
-  <ItemGroup></ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ALEXAN_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ARMENI_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\BAHAI_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\BAHAI_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\CHINA_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\CHINA_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\COPTIC_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\COPTIC_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\DATEINFO.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\EGYPT_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\EGYPT_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ETHIOP_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\FRC_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\GLC_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\IFC_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\INDIA_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ISLAM_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ISLAM_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ISLAM_3.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ISO_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ISO_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\JALALI_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\JEWISH_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\JEWISH_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\JEWISH_3.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\KHWARI_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\MACEDO_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\MARS_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\MARS_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\MAYA_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\MAYA_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\MAYA_3.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\NABONA_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\PERSIM_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\PERSIS_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\PERSIS_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\POSITIV2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SCDTL_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SCDTL_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SCDTL_3.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SCDTL_4.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SCDTL_5.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SCDTL_6.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SCDTL_7.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SYRIA_1.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\SYRIA_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\TIMEINFO.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\TIME_12.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\WORLDC_2.H" />
+    <ClInclude Include="TC\INCLUDE\MY_HDRS\ZOROAS_2.H" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="TC\CODE\ALEXAN_2\ALDAINMO.C" />
+    <ClCompile Include="TC\CODE\ALEXAN_2\ALDT2JD0.C" />
+    <ClCompile Include="TC\CODE\ALEXAN_2\ALLEAPYR.C" />
+    <ClCompile Include="TC\CODE\ALEXAN_2\ALMNTHNM.C" />
+    <ClCompile Include="TC\CODE\ALEXAN_2\JD02ALDT.C" />
+    <ClCompile Include="TC\CODE\ALEXAN_2\VALDATAL.C" />
+    <ClCompile Include="TC\CODE\ARMENI_2\ARDAINMO.C" />
+    <ClCompile Include="TC\CODE\ARMENI_2\ARDT2JD0.C" />
+    <ClCompile Include="TC\CODE\ARMENI_2\JD02ARDT.C" />
+    <ClCompile Include="TC\CODE\ARMENI_2\VALDATAR.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADAINMO.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADAYNAM.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADOWNM.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADT2BD.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADT2GDT.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADT2JD0.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADTNAFT.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADTNBEF.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BADTTODA.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BALEAPYR.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BAMNTHNM.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BAYRTYPE.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BDDT2BA.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\BDYRNAME.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\DAYBTWBA.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\DAYSINBA.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\DAYUNTBA.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\GDT2BADT.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\JD02BADT.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\VALDATBA.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\VALDATBD.C" />
+    <ClCompile Include="TC\CODE\BAHAI_2\VALMAXBD.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\BRNAMEEN.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\BRNAMEMO.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\BRNAMEWD.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\CHDAINMO.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\CHDAINYR.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\CHDT2JD0.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\CHMOINYR.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\EMP4DYCH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\JD02BRIX.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\JD02CHDT.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\JD02STIX.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\MAKECHDT.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\NAMDYNCH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\NAMEMPCH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\NAMNH_CH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\NH4EMPCH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\STNAMEEN.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\STNAMEMO.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\STNAMEWD.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\VALDATCH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\VALDYNCH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\VALEMPCH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\VALNH_CH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\VALYR_CH.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\WYR2BRIX.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\WYR2STIX.C" />
+    <ClCompile Include="TC\CODE\CHINA_2\YRS4NHCH.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\CPDAINMO.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\CPDT2JD0.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\CPDTNAFT.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\CPDTNBEF.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\CPDTTODA.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\CPLEAPYR.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\CPMNTHNM.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\DAYBTWCP.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\DAYSINCP.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\DAYUNTCP.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\JD02CPDT.C" />
+    <ClCompile Include="TC\CODE\COPTIC_2\VALDATCP.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\DAYBTWEG.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\DAYSINEG.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\DAYUNTEG.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGDAINMO.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGDT2JD0.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGDTNAFT.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGDTNBEF.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGDTTODA.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGMNTHNE.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGMNTHNG.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\EGMNTHNL.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\JD02EGDT.C" />
+    <ClCompile Include="TC\CODE\EGYPT_2\VALDATEG.C" />
+    <ClCompile Include="TC\CODE\ETHIOP_2\ETDAINMO.C" />
+    <ClCompile Include="TC\CODE\ETHIOP_2\ETDT2JD0.C" />
+    <ClCompile Include="TC\CODE\ETHIOP_2\ETLEAPYR.C" />
+    <ClCompile Include="TC\CODE\ETHIOP_2\ETMNTHNM.C" />
+    <ClCompile Include="TC\CODE\ETHIOP_2\JD02ETDT.C" />
+    <ClCompile Include="TC\CODE\ETHIOP_2\VALDATET.C" />
+    <ClCompile Include="TC\CODE\FRC_2\DAYBTWFR.C" />
+    <ClCompile Include="TC\CODE\FRC_2\DAYSINFR.C" />
+    <ClCompile Include="TC\CODE\FRC_2\DAYUNTFR.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRC2JD0.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDA2DDA.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDA2DNM.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDAINMO.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDDA2DA.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDEDANM.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDTNAFT.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDTNBEF.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRDTTODA.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FREPAGNM.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRLEAPYR.C" />
+    <ClCompile Include="TC\CODE\FRC_2\FRMNTHNM.C" />
+    <ClCompile Include="TC\CODE\FRC_2\JD02FRC.C" />
+    <ClCompile Include="TC\CODE\FRC_2\VALDATFR.C" />
+    <ClCompile Include="TC\CODE\GLC_2\GLDAINMO.C" />
+    <ClCompile Include="TC\CODE\GLC_2\GLDAMOYR.C" />
+    <ClCompile Include="TC\CODE\GLC_2\GLDT2JD0.C" />
+    <ClCompile Include="TC\CODE\GLC_2\GLLEAPYR.C" />
+    <ClCompile Include="TC\CODE\GLC_2\GLMNTHAB.C" />
+    <ClCompile Include="TC\CODE\GLC_2\GLMNTHNM.C" />
+    <ClCompile Include="TC\CODE\GLC_2\JD02GLDT.C" />
+    <ClCompile Include="TC\CODE\GLC_2\VALDATGL.C" />
+    <ClCompile Include="TC\CODE\IFC_2\DN2IFDOW.C" />
+    <ClCompile Include="TC\CODE\IFC_2\GRP2IFDT.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFDAINMC.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFDAINMT.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFDT2DAN.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFDT2GRP.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFDT2JD0.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFLEAPYR.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFMNTHAB.C" />
+    <ClCompile Include="TC\CODE\IFC_2\IFMNTHNM.C" />
+    <ClCompile Include="TC\CODE\IFC_2\JD02IFDT.C" />
+    <ClCompile Include="TC\CODE\IFC_2\VALDATIF.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\DAYBTWIN.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\DAYSININ.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\DAYUNTIN.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\INDAINMO.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\INDT2JD0.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\INDTNAFT.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\INDTNBEF.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\INDTTODA.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\INLEAPYR.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\INMNTHNM.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\JD02INDT.C" />
+    <ClCompile Include="TC\CODE\INDIA_2\VALDATIN.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\DAYBTWIS.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\DAYSINIS.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\DAYUNTIS.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\EP_START.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\ISDAINMO.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\ISDT2JD0.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\ISDTNAFT.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\ISDTNBEF.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\ISDTTODA.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\ISLEAPYR.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\ISMNTHNM.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\JD02ISDT.C" />
+    <ClCompile Include="TC\CODE\ISLAM_2\VALDATIS.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\BIRTHPRO.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\END_FAST.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\FIR_FAST.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\ISNEWYR.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\N_ASCENT.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\N_ORDINA.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\N_POWER.C" />
+    <ClCompile Include="TC\CODE\ISLAM_3\PILGRIMA.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IBD2PER.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IBE2PER.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IDAT2YWD.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IDBL2DT.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IDBL2DUR.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IDE2PER.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IDT2DBL.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IDUR2DBL.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IFIRSTDA.C" />
+    <ClCompile Include="TC\CODE\ISO_2\ILASTDAY.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IWEEKNBR.C" />
+    <ClCompile Include="TC\CODE\ISO_2\IYWD2DAT.C" />
+    <ClCompile Include="TC\CODE\JALALI_2\JADAINMO.C" />
+    <ClCompile Include="TC\CODE\JALALI_2\JADT2JD0.C" />
+    <ClCompile Include="TC\CODE\JALALI_2\JALEAPYR.C" />
+    <ClCompile Include="TC\CODE\JALALI_2\JAMNTHAB.C" />
+    <ClCompile Include="TC\CODE\JALALI_2\JAMNTHNM.C" />
+    <ClCompile Include="TC\CODE\JALALI_2\JD02JADT.C" />
+    <ClCompile Include="TC\CODE\JALALI_2\VALDATJA.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\ADDLLUNS.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\ADDLUNAS.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\BAR_MITZ.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\DAYBTWJW.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\DAYSINJW.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\DAYUNTJW.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JD02JWDT.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWBIRTHD.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWCOMMYR.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWDA2DOW.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWDAINMO.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWDT2JD0.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWDTNAFT.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWDTNBEF.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWDTTODA.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWLEAPYR.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\JWMNTHNM.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\LENGTHYR.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\LLUN2LNG.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\MAKELLUN.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\MAKELUNA.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\MOLADTIL.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\MOLAD_TI.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\MULTLLUN.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\MULTLUNA.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\NORMLLUN.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\NORMLUNA.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\POSTPONE.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\POSTPONL.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\ROSHHASH.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\VALDATJW.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\YAHRZEIT.C" />
+    <ClCompile Include="TC\CODE\JEWISH_2\ZEROWEEK.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\FASTGEDA.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\FASTOFAV.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\FA_TEVET.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\FFIRBORN.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\F_ESTHER.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\F_TAMMUZ.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\HAM_ASAR.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\HANU_BEG.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\HANU_END.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\HOSHRABB.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\LAG_BAOM.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\PASS_BEG.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\PASS_END.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\PURIM.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\ROSH_BEG.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\SHAVUOTH.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\SHEM_ATZ.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\SHUPURIM.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\SIMTORAH.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\SUCC_BEG.C" />
+    <ClCompile Include="TC\CODE\JEWISH_3\YOMKIPPU.C" />
+    <ClCompile Include="TC\CODE\KHWARI_2\JD02KHDT.C" />
+    <ClCompile Include="TC\CODE\KHWARI_2\KHDAINMO.C" />
+    <ClCompile Include="TC\CODE\KHWARI_2\KHDT2JD0.C" />
+    <ClCompile Include="TC\CODE\KHWARI_2\VALDATKH.C" />
+    <ClCompile Include="TC\CODE\MACEDO_2\JD02MCDT.C" />
+    <ClCompile Include="TC\CODE\MACEDO_2\MCDAINMO.C" />
+    <ClCompile Include="TC\CODE\MACEDO_2\MCDT2JD0.C" />
+    <ClCompile Include="TC\CODE\MACEDO_2\MCLEAPYR.C" />
+    <ClCompile Include="TC\CODE\MACEDO_2\MCMNTHNM.C" />
+    <ClCompile Include="TC\CODE\MACEDO_2\VALDATMC.C" />
+    <ClCompile Include="TC\CODE\MARS_2\DAYBTWMA.C" />
+    <ClCompile Include="TC\CODE\MARS_2\DOWINDXM.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MADAINMO.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MADT2MD0.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MADTNAFT.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MADTNBEF.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MALEAPYR.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MAMNTHAB.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MAMNTHNM.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MARD_NUM.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MAYRTYPE.C" />
+    <ClCompile Include="TC\CODE\MARS_2\MD02MADT.C" />
+    <ClCompile Include="TC\CODE\MARS_2\VALDATMA.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\CRDT2LNG.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\DAT2MYDI.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\DAT2MYDT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\DAYSINMD.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\DAYUNTMD.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\DYBTWNMD.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\FMTCMBDT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\FMTCRDAT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\FMTHADAT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\FMTMYDTF.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\FMTMYDTR.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\FMTSCDAT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\HAAB2INT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\INT2HAAB.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\INT2SCDT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\JD02MYDT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\LNG2CRDT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\LODSCARY.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MAYDTEND.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MDNDAYAF.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MDNDAYBE.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MKCOMBDT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MKCRDATE.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MKHADATE.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MKMAYADT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MKSCDATE.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MYDT2DAT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MYDT2JD0.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\MYDTTODA.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\NORMCRSM.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\NORM_INT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\SCDAYNAM.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\SCDT2INT.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\UINALNAM.C" />
+    <ClCompile Include="TC\CODE\MAYA_2\VALCRDAT.C" />
+    <ClCompile Include="TC\CODE\NABONA_2\JD02NADT.C" />
+    <ClCompile Include="TC\CODE\NABONA_2\NADAINMO.C" />
+    <ClCompile Include="TC\CODE\NABONA_2\NADT2JD0.C" />
+    <ClCompile Include="TC\CODE\NABONA_2\NAMNTHNM.C" />
+    <ClCompile Include="TC\CODE\NABONA_2\VALDATNA.C" />
+    <ClCompile Include="TC\CODE\PERSIM_2\JD02PMDT.C" />
+    <ClCompile Include="TC\CODE\PERSIM_2\PMDAINMO.C" />
+    <ClCompile Include="TC\CODE\PERSIM_2\PMDT2JD0.C" />
+    <ClCompile Include="TC\CODE\PERSIM_2\PMMNTHNM.C" />
+    <ClCompile Include="TC\CODE\PERSIM_2\VALDATPM.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\DAN2PSDT.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\DAYBTWPS.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\DAYSINPS.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\DAYUNTPS.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\JD02PSDT.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSDAINMO.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSDAYNAM.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSDAYNUM.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSDT2JD0.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSDTNAFT.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSDTNBEF.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSDTTODA.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSLEAPYR.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\PSMNTHNM.C" />
+    <ClCompile Include="TC\CODE\PERSIS_2\VALDATPS.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\JD02PODT.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\PODAINMO.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\PODAYNAM.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\PODOWNDX.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\PODT2JD0.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\POLEAPYR.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\POMNTHNM.C" />
+    <ClCompile Include="TC\CODE\POSITIV2\VALDATPO.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\ARAB2ROM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DATE2JD0.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DAYSBTWN.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DAYSINMO.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DAYSMOYR.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DAYSSINC.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DAYSUNTL.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DOWABBR.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DOWINDEX.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DOWINDXJ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DOWNAME.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DTNDAYAF.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DTNDAYBE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\DTTM2JD.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMDTADMY.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMDTAMDY.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMDTAYMD.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMDTMDMY.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMDTNDMY.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMDTNMDY.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMDTNYMD.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMTTM12.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FMTTM24.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\FRAC2TM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\GRLEAPYR.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\HRDEC2TM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\IS_DOW.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\JD02DATE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\JD02GREG.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\JD02JULN.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\JDDTPART.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\JDTMPART.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\JULEAPYR.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\LONG_MOD.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\MAKEDATE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\MAKETIME.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\MONTHMIL.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\MONTHNAM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\MONTHTYP.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\TM12_2TM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\TM2FRAC.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\TM2HRDEC.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\TM2_TM12.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\VALDATGR.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\VALDATJU.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\VALTM_24.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\YEARTYPE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_2\YR2J0JD0.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\DOSDT2DT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\DOSTM2TM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\DT2DOSDT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\GETSDATE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\GETSTIME.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\SETSDATE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\SETSTIME.C" />
+    <ClCompile Include="TC\CODE\SCDTL_3\TM2DOSTM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\AGEINYRS.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\DOM_LTR.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\DOWCLOSE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTER.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTERGM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTERJM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTER_G.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTER_J.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTER_O.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTER_Q.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTRGO1.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EASTRGO2.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EPACT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EPACTGO1.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EPACTGO2.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EPACT_G.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\EPACT_J.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\GOLD_NUM.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\NFULWKND.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\NTHDOWAF.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\NTHDOWBE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\NTHDOWMO.C" />
+    <ClCompile Include="TC\CODE\SCDTL_4\NUM_DOWS.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DAMO_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DATE_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DATE_GE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DATE_GT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DATE_LE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DATE_LT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DATE_NE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\DAY_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\HOURS_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\MINS_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\MONTH_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\SECS_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\TIME_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\TIME_GE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\TIME_GT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\TIME_LE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\TIME_LT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\TIME_NE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_5\YEAR_EQ.C" />
+    <ClCompile Include="TC\CODE\SCDTL_6\GREG2JUL.C" />
+    <ClCompile Include="TC\CODE\SCDTL_6\GREP2JD0.C" />
+    <ClCompile Include="TC\CODE\SCDTL_6\JD02GREP.C" />
+    <ClCompile Include="TC\CODE\SCDTL_6\JD02JULP.C" />
+    <ClCompile Include="TC\CODE\SCDTL_6\JUL2GREG.C" />
+    <ClCompile Include="TC\CODE\SCDTL_6\JULP2JD0.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\DAT2DAYN.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\DATE2INT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\DATE2LNG.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\DAYN2DAT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\INT2DATE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\INT2TIME.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\LNG2DATE.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\LNG2TIME.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\TIME2INT.C" />
+    <ClCompile Include="TC\CODE\SCDTL_7\TIME2LNG.C" />
+    <ClCompile Include="TC\CODE\SYRIA_2\JD02SYDT.C" />
+    <ClCompile Include="TC\CODE\SYRIA_2\SYDAINMO.C" />
+    <ClCompile Include="TC\CODE\SYRIA_2\SYDT2JD0.C" />
+    <ClCompile Include="TC\CODE\SYRIA_2\SYLEAPYR.C" />
+    <ClCompile Include="TC\CODE\SYRIA_2\SYMNTHNM.C" />
+    <ClCompile Include="TC\CODE\SYRIA_2\VALDATSY.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\DN2WCDOW.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\GRP2WCDT.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\JD02WCDT.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\VALDATWC.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCDAINMC.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCDAINMT.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCDT2DAN.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCDT2GRP.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCDT2JD0.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCLEAPYR.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCMNTHAB.C" />
+    <ClCompile Include="TC\CODE\WORLDC_2\WCMNTHNM.C" />
+    <ClCompile Include="TC\CODE\ZOROAS_2\JD02ZODT.C" />
+    <ClCompile Include="TC\CODE\ZOROAS_2\VALDATZO.C" />
+    <ClCompile Include="TC\CODE\ZOROAS_2\ZODAINMO.C" />
+    <ClCompile Include="TC\CODE\ZOROAS_2\ZODAYNAM.C" />
+    <ClCompile Include="TC\CODE\ZOROAS_2\ZODT2JD0.C" />
+    <ClCompile Include="TC\CODE\ZOROAS_2\ZOMNTHNM.C" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

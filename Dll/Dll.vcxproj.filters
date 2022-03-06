@@ -14,4 +14,304 @@
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DATEINFO.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SCDTL_1.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SCDTL_2.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SCDTL_3.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SCDTL_4.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SCDTL_5.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SCDTL_6.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SCDTL_7.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="STRING1.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TIME_12.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TIMEINFO.H">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ARAB2ROM.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAMO_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAT2DAYN.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE_GE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE_GT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE_LE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE_LT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE_NE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE2INT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE2JD0.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DATE2LNG.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAY_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAYN2DAT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAYSBTWN.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAYSINMO.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAYSMOYR.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAYSSINC.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DAYSUNTL.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DOSDT2DT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DOSTM2TM.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DOWABBR.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DOWINDEX.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DOWINDXJ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DOWNAME.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DT2DOSDT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTNDAYAF.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTNDAYBE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTTM2JD.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMDTADMY.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMDTAMDY.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMDTAYMD.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMDTMDMY.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMDTNDMY.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMDTNMDY.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMDTNYMD.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMTTM12.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FMTTM24.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FRAC2TM.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GETSDATE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GETSTIME.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GRLEAPYR.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HOURS_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HRDEC2TM.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="INT2DATE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="INT2TIME.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IS_DOW.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JD02DATE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JD02GREG.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JD02JULN.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JDDTPART.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JDTMPART.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JULEAPYR.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LNG2DATE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LNG2TIME.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LONG_MOD.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MAKEDATE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MAKETIME.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MINS_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MONTH_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MONTHMIL.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MONTHNAM.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MONTHTYP.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SECS_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SETSDATE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SETSTIME.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="STRING1.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME_GE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME_GT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME_LE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME_LT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME_NE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME2INT.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TIME2LNG.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TM2_TM12.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TM2DOSTM.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TM2FRAC.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TM2HRDEC.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TM12_2TM.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VALDATGR.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VALDATJU.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VALTM_24.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="YEAR_EQ.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="YEARTYPE.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="YR2J0JD0.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SCDTL.DEF">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
 </Project>
