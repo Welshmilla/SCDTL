@@ -47,9 +47,9 @@ char * WINAPI month_name (int month_index)
 	the returned string.
 */
 
-int month_name_2 (int month_index, char *name)
+size_t month_name_2 (int month_index, char *name)
 {
-	int len = 0;
+	size_t len = 0;
 	char *pname;
 
 	pname = month_name( month_index );

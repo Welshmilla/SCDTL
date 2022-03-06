@@ -96,7 +96,7 @@ void WINAPI format_date_alpha_MDY (struct DATE_INFO *d, int bcad_ind, char *s)
 	the returned string.
 */
 
-int format_date_alpha_MDY_2 (struct DATE_INFO *d, int bcad_ind, char *s)
+size_t format_date_alpha_MDY_2 (struct DATE_INFO *d, int bcad_ind, char *s)
 {
 	format_date_alpha_MDY( d, bcad_ind, s );
 

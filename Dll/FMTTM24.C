@@ -49,7 +49,7 @@ void WINAPI format_time_24 (struct TIME_INFO *t, char sep, char *s)
 	the returned string.
 */
 
-int format_time_24_2 (struct TIME_INFO *t, char sep, char *s)
+size_t format_time_24_2 (struct TIME_INFO *t, char sep, char *s)
 {
 	format_time_24( t, sep, s );
 

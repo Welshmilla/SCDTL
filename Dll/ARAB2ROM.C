@@ -66,7 +66,8 @@ void arabic_to_roman (int n, char *buff)
 							 "LX", "LXX", "LXXX", "XC"};
 	char *units [10] = {".", "I", "II", "III", "IV", "V",
 							  "VI", "VII", "VIII", "IX"};
-	int m, i, length;
+	int m;
+	size_t i, length;
 
 	buff [0] = '\0';
 
@@ -127,7 +128,7 @@ void arabic_to_roman (int n, char *buff)
 	the returned string.
 */
 
-int arabic_to_roman_2 (int n, char *buff)
+size_t arabic_to_roman_2 (int n, char *buff)
 {
 	arabic_to_roman ( n, buff );
 

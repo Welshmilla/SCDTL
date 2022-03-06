@@ -66,7 +66,8 @@ void arabic_to_roman (int n, char *buff)
                       "LX", "LXX", "LXXX", "XC"};
    char *units [10] = {".", "I", "II", "III", "IV", "V", 
                        "VI", "VII", "VIII", "IX"};
-   int m, i, length;
+   int m;
+   size_t i, length;
 
    buff [0] = '\0';
       

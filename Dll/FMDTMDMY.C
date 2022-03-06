@@ -70,7 +70,7 @@ void WINAPI format_date_military (struct DATE_INFO *d, char *s)
 	the returned string.
 */
 
-int format_date_military_2 (struct DATE_INFO *d, char *s)
+size_t format_date_military_2 (struct DATE_INFO *d, char *s)
 {
 	format_date_military( d, s );
 

@@ -65,9 +65,9 @@ char *day_of_week_abbreviation (int day_index)
 	the returned string.
 */
 
-int day_of_week_abbreviation_2 (int day_index, char *dow_abbr)
+size_t day_of_week_abbreviation_2 (int day_index, char *dow_abbr)
 {
-	int len = 0;
+	size_t len = 0;
 	char *pabbr;
 
 	pabbr = day_of_week_abbreviation( day_index );

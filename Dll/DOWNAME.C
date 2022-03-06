@@ -58,7 +58,7 @@ char *day_of_week_name (int day_index)
 	the returned string.
 */
 
-int day_of_week_name_2 (int day_index, char *dow_name)
+size_t day_of_week_name_2 (int day_index, char *dow_name)
 {
 	int len = 0;
 	char *pname;
@@ -68,7 +68,7 @@ int day_of_week_name_2 (int day_index, char *dow_name)
 	if ( pname )
 	{
 		strcpy( dow_name, pname );
-		len = strlen( dow_name );
+		size_t len = strlen( dow_name );
 	}
 
 	return len;

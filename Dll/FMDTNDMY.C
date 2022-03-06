@@ -128,7 +128,7 @@ void WINAPI format_date_numeric_DMY (struct DATE_INFO *d, int leading_zeroes,
 	the returned string.
 */
 
-int format_date_numeric_DMY_2 (struct DATE_INFO *d, int leading_zeroes,
+size_t format_date_numeric_DMY_2 (struct DATE_INFO *d, int leading_zeroes,
 										int complete_year, char sep, char *s)
 {
 	format_date_numeric_DMY( d, leading_zeroes, complete_year, sep, s );

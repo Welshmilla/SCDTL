@@ -14,7 +14,7 @@
 */
 char *substring_end(char *pszSource, char *pszDest, unsigned int iCount)
 {
-	int	iTemp;
+	size_t iTemp;
 
 	*pszDest = '\0';
 	iTemp = strlen(pszSource);
