@@ -5,7 +5,7 @@
    |         All rights reserved.              |
    +-------------------------------------------+
    
-   Sets the system time using interrupt 0x21, function 0x2D (Set time). 
+   Sets the system time.
    The time assumes the use of a 24-hour clock.
 
    INPUTS:
@@ -25,8 +25,34 @@
    2. This routine does not validate the input.
 */
 
-#include <dos.h>
 #include "scdtl_1.h"
+
+#if defined (_WIN32)
+#include <windows.h>
+
+int set_system_time (struct TIME_INFO *t)
+{
+   SYSTEMTIME st;
+   BOOL fTimeSet;
+   int iRet;
+
+   GetLocalTime (&st);
+
+   st.wHour = t->hours;
+   st.wMinute = t->minutes;
+   st.wSecond = t->seconds;
+
+   fTimeSet = SetLocalTime (&st);
+
+   if (fTimeSet = TRUE)
+      iRet = 0;
+   else
+      iRet = 0xff;
+
+   return iRet;
+}
+#elif defined (_MSDOS)
+#include <dos.h>
 
 int set_system_time (struct TIME_INFO *t)
 {
@@ -46,3 +72,4 @@ int set_system_time (struct TIME_INFO *t)
    
    return (regs.h.al);
 }
+#endif

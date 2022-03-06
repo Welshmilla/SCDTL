@@ -5,8 +5,7 @@
    |         All rights reserved.              |
    +-------------------------------------------+
    
-   Obtains the DOS system date, using DOS interrupt 0x21, function 0x2A 
-   (Get date).   
+   Obtains the system date.
 
    INPUTS:
    1. None
@@ -14,14 +13,28 @@
    OUTPUTS:
    1. Returned by routine, a DATE_INFO structure containing the current 
       system date.
-
-   NOTES:
-   1. This function is defined for DOS systems only. It is NOT portable 
-      to non-DOS systems, in general.    
 */
 
-#include <dos.h>
 #include "scdtl_1.h"
+
+#if defined (_WIN32)
+#include <windows.h>
+
+struct DATE_INFO get_system_date (void)
+{
+   SYSTEMTIME st;
+   struct DATE_INFO d;
+
+   GetLocalTime (&st);
+
+   d.month = st.wMonth;
+   d.day = st.wDay;
+   d.year = st.wYear;
+
+   return d;
+}
+#elif defined (_MSDOS)
+#include <dos.h>
 
 struct DATE_INFO get_system_date (void)
 {
@@ -37,3 +50,4 @@ struct DATE_INFO get_system_date (void)
    
    return (d);
 }
+#endif

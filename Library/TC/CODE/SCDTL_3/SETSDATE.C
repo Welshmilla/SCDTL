@@ -5,7 +5,7 @@
    |         All rights reserved.              |
    +-------------------------------------------+
    
-   Sets the system date using DOS interrupt 0x21, function 0x2B (Set date). 
+   Sets the system date.
    The date must fall between 01 JAN 1980 and 31 DEC 2099.
 
    INPUTS:
@@ -20,12 +20,36 @@
       
    NOTES:
    1. The routine does not validate the input date.
-   
-   2. This routine is valid for DOS systems only.
 */
 
-#include <dos.h>
 #include "scdtl_1.h"
+
+#if defined (_WIN32)
+#include <windows.h>
+
+int set_system_date (struct DATE_INFO *d)
+{
+   SYSTEMTIME st;
+   BOOL fTimeSet;
+   int iRet;
+
+   GetLocalTime (&st);
+
+   st.wMonth = d->month;
+   st.wDay = d->day;
+   st.wYear = d->year;
+
+   fTimeSet = SetLocalTime (&st);
+
+   if (fTimeSet = TRUE)
+      iRet = 0;
+   else
+      iRet = 0xff;
+
+   return iRet;
+}
+#elif defined (_MSDOS)
+#include <dos.h>
 
 int set_system_date (struct DATE_INFO *d)
 {
@@ -44,3 +68,4 @@ int set_system_date (struct DATE_INFO *d)
    
    return (regs.h.al);
 }
+#endif

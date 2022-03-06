@@ -5,25 +5,42 @@
    |         All rights reserved.              |
    +-------------------------------------------+
    
-   Obtains the DOS system time, using interrupt 0x21, function 0x2C. 
+   Obtains the system time.
    The function assumes a 24-hour clock. 
 
    INPUTS:
    1. None
-   
+
    OUTPUTS:
-   1. return value, TIME_INFO structure, representing the time.
+   1. Returned by routine, a TIME_INFO structure containing the current
+      system time.
    
    NOTES:
    1. This function does not return hundredths of seconds, which is 
       generally discontinuous on PC compatibles, because the real-time 
       clock does not have accuracy to single hundredths of seconds.
-      
-   2. This routine is defined for DOS systems only.   
 */
 
-#include <dos.h>
 #include "scdtl_1.h"
+
+#if defined (_WIN32)
+#include <windows.h>
+
+struct TIME_INFO get_system_time (void)
+{
+   SYSTEMTIME st;
+   struct TIME_INFO t;
+
+   GetLocalTime (&st);
+
+   t.hours = st.wHour;
+   t.minutes = st.wMinute;
+   t.seconds = st.wSecond;
+
+   return t;
+}
+#elif defined (_MSDOS)
+#include <dos.h>
 
 struct TIME_INFO get_system_time (void)
 {
@@ -39,3 +56,4 @@ struct TIME_INFO get_system_time (void)
    
    return t;
 }
+#endif
