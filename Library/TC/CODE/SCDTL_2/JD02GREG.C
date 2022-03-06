@@ -43,13 +43,13 @@ struct DATE_INFO JD0_to_gregorian (double jd)
 
    q = floor (jd + 0.5) + 68569.0;
    n = floor (4 * q / 146097.0);
-   q -= floor ((146097.0 * n + 3) / 4);
+   q = q - floor ((146097.0 * n + 3) / 4);
    x = floor (4000 * (q + 1) / 1461001.0);
-   q -= floor (1461 * x / 4) + 31;
+   q = q - floor (1461 * x / 4) + 31;
    m = floor (80 * q / 2447);
    d = q - floor (2447 * m / 80);
    q = floor (m / 11);
-   m += 2 - 12 * q;
+   m = m + 2 - 12 * q;
    y = 100 * (n - 49) + x + q;
 
    date.year = (int) y;
