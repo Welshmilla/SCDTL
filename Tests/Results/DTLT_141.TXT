@@ -1,0 +1,145 @@
+Test of Islamic calendar day of observance functions.
+Test of days of observance for years A.H. 1411 - 1421.
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1411        Muharram   1   1990       July  24
+    Birth of Prophet   1411        Rabi'a I  12   1990    October   2
+     Night of Ascent   1411           Rajab  27   1991   February  12
+ Night of Ordination   1411         Sha'ban  15   1991      March   2
+First Day of Fasting   1411         Ramadan   1   1991      March  17
+      Night of Power   1411         Ramadan  27   1991      April  12
+         End of Fast   1411         Shawwal   1   1991      April  16
+          Pilgrimage   1411   Dhu al-Hijjah  10   1991       June  23
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1412        Muharram   1   1991       July  13
+    Birth of Prophet   1412        Rabi'a I  12   1991  September  21
+     Night of Ascent   1412           Rajab  27   1992   February   1
+ Night of Ordination   1412         Sha'ban  15   1992   February  19
+First Day of Fasting   1412         Ramadan   1   1992      March   5
+      Night of Power   1412         Ramadan  27   1992      March  31
+         End of Fast   1412         Shawwal   1   1992      April   4
+          Pilgrimage   1412   Dhu al-Hijjah  10   1992       June  11
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1413        Muharram   1   1992       July   2
+    Birth of Prophet   1413        Rabi'a I  12   1992  September  10
+     Night of Ascent   1413           Rajab  27   1993    January  21
+ Night of Ordination   1413         Sha'ban  15   1993   February   8
+First Day of Fasting   1413         Ramadan   1   1993   February  23
+      Night of Power   1413         Ramadan  27   1993      March  21
+         End of Fast   1413         Shawwal   1   1993      March  25
+          Pilgrimage   1413   Dhu al-Hijjah  10   1993       June   1
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1414        Muharram   1   1993       June  21
+    Birth of Prophet   1414        Rabi'a I  12   1993     August  30
+     Night of Ascent   1414           Rajab  27   1994    January  10
+ Night of Ordination   1414         Sha'ban  15   1994    January  28
+First Day of Fasting   1414         Ramadan   1   1994   February  12
+      Night of Power   1414         Ramadan  27   1994      March  10
+         End of Fast   1414         Shawwal   1   1994      March  14
+          Pilgrimage   1414   Dhu al-Hijjah  10   1994        May  21
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1415        Muharram   1   1994       June  10
+    Birth of Prophet   1415        Rabi'a I  12   1994     August  19
+     Night of Ascent   1415           Rajab  27   1994   December  30
+ Night of Ordination   1415         Sha'ban  15   1995    January  17
+First Day of Fasting   1415         Ramadan   1   1995   February   1
+      Night of Power   1415         Ramadan  27   1995   February  27
+         End of Fast   1415         Shawwal   1   1995      March   3
+          Pilgrimage   1415   Dhu al-Hijjah  10   1995        May  10
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1416        Muharram   1   1995        May  31
+    Birth of Prophet   1416        Rabi'a I  12   1995     August   9
+     Night of Ascent   1416           Rajab  27   1995   December  20
+ Night of Ordination   1416         Sha'ban  15   1996    January   7
+First Day of Fasting   1416         Ramadan   1   1996    January  22
+      Night of Power   1416         Ramadan  27   1996   February  17
+         End of Fast   1416         Shawwal   1   1996   February  21
+          Pilgrimage   1416   Dhu al-Hijjah  10   1996      April  29
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1417        Muharram   1   1996        May  19
+    Birth of Prophet   1417        Rabi'a I  12   1996       July  28
+     Night of Ascent   1417           Rajab  27   1996   December   8
+ Night of Ordination   1417         Sha'ban  15   1996   December  26
+First Day of Fasting   1417         Ramadan   1   1997    January  10
+      Night of Power   1417         Ramadan  27   1997   February   5
+         End of Fast   1417         Shawwal   1   1997   February   9
+          Pilgrimage   1417   Dhu al-Hijjah  10   1997      April  18
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1418        Muharram   1   1997        May   9
+    Birth of Prophet   1418        Rabi'a I  12   1997       July  18
+     Night of Ascent   1418           Rajab  27   1997   November  28
+ Night of Ordination   1418         Sha'ban  15   1997   December  16
+First Day of Fasting   1418         Ramadan   1   1997   December  31
+      Night of Power   1418         Ramadan  27   1998    January  26
+         End of Fast   1418         Shawwal   1   1998    January  30
+          Pilgrimage   1418   Dhu al-Hijjah  10   1998      April   8
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1419        Muharram   1   1998      April  28
+    Birth of Prophet   1419        Rabi'a I  12   1998       July   7
+     Night of Ascent   1419           Rajab  27   1998   November  17
+ Night of Ordination   1419         Sha'ban  15   1998   December   5
+First Day of Fasting   1419         Ramadan   1   1998   December  20
+      Night of Power   1419         Ramadan  27   1999    January  15
+         End of Fast   1419         Shawwal   1   1999    January  19
+          Pilgrimage   1419   Dhu al-Hijjah  10   1999      March  28
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1420        Muharram   1   1999      April  17
+    Birth of Prophet   1420        Rabi'a I  12   1999       June  26
+     Night of Ascent   1420           Rajab  27   1999   November   6
+ Night of Ordination   1420         Sha'ban  15   1999   November  24
+First Day of Fasting   1420         Ramadan   1   1999   December   9
+      Night of Power   1420         Ramadan  27   2000    January   4
+         End of Fast   1420         Shawwal   1   2000    January   8
+          Pilgrimage   1420   Dhu al-Hijjah  10   2000      March  16
+
+                       ----- Islamic Date -----   -- Western Date ---
+--- Name of Day ----   Year       Month     Day   Year    Month   Day
+--------------------   ---- --------------- ---   ---- ---------- ---
+
+    Islamic New Year   1421        Muharram   1   2000      April   6
+    Birth of Prophet   1421        Rabi'a I  12   2000       June  15
+     Night of Ascent   1421           Rajab  27   2000    October  26
+ Night of Ordination   1421         Sha'ban  15   2000   November  13
+First Day of Fasting   1421         Ramadan   1   2000   November  28
+      Night of Power   1421         Ramadan  27   2000   December  24
+         End of Fast   1421         Shawwal   1   2000   December  28
+          Pilgrimage   1421   Dhu al-Hijjah  10   2001      March   6

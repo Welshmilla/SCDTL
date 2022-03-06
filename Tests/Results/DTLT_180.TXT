@@ -1,0 +1,355 @@
+Test of Goddess Lunar Calendar (GLC) basic functions.
+
+1. Test of GLC date validation function.
+-- GLC Date ---
+Year  Month Day     Valid
+----- ----- ---     -----
+
+    0     0   0     No
+   -1     1   1     No
+    1    -1   1     No
+    1     1  -1     No
+    1     0   1     No
+    1     1   0     No
+    1    26   1     No
+    1     1  31     No
+    1     2  30     No
+    0    24  31     No
+    0    24  30     Yes
+    0    24  29     Yes
+    1    24  31     No
+    1    24  30     No
+    1    24  29     Yes
+    4    24  31     No
+    4    24  30     Yes
+    4    24  29     Yes
+   51    24  31     No
+   51    24  30     Yes
+   51    24  29     Yes
+  204    24  31     No
+  204    24  30     Yes
+  204    24  29     Yes
+ 2040    24  31     No
+ 2040    24  30     Yes
+ 2040    24  29     Yes
+32767    24  30     No
+32767    24  29     Yes
+
+2a. Test of GLC leap year function.
+GLC
+Year Class    Year Class    Year Class    Year Class
+---- ------   ---- ------   ---- ------   ---- ------
+
+   0  Leap       1 Common      2 Common      3 Common
+   4  Leap       5 Common      6 Common      7 Common
+   8  Leap       9 Common     10 Common     11 Common
+  12  Leap      13 Common     14 Common     15 Common
+  16  Leap      17 Common     18 Common     19 Common
+  20  Leap      21 Common     22 Common     23 Common
+  24  Leap      25 Common     26 Common     27 Common
+  28  Leap      29 Common     30 Common     31 Common
+  32  Leap      33 Common     34 Common     35 Common
+  36  Leap      37 Common     38 Common     39 Common
+  40  Leap      41 Common     42 Common     43 Common
+  44  Leap      45 Common     46 Common     47 Common
+  48  Leap      49 Common     50 Common     51  Leap 
+  52  Leap      53 Common     54 Common     55 Common
+  56  Leap      57 Common     58 Common     59 Common
+  60  Leap      61 Common     62 Common     63 Common
+  64  Leap      65 Common     66 Common     67 Common
+  68  Leap      69 Common     70 Common     71 Common
+  72  Leap      73 Common     74 Common     75 Common
+  76  Leap      77 Common     78 Common     79 Common
+  80  Leap      81 Common     82 Common     83 Common
+  84  Leap      85 Common     86 Common     87 Common
+  88  Leap      89 Common     90 Common     91 Common
+  92  Leap      93 Common     94 Common     95 Common
+  96  Leap      97 Common     98 Common     99 Common
+ 100  Leap     101 Common    102  Leap     103 Common
+ 104  Leap     105 Common    106 Common    107 Common
+ 108  Leap     109 Common    110 Common    111 Common
+ 112  Leap     113 Common    114 Common    115 Common
+ 116  Leap     117 Common    118 Common    119 Common
+ 120  Leap     121 Common    122 Common    123 Common
+ 124  Leap     125 Common    126 Common    127 Common
+ 128  Leap     129 Common    130 Common    131 Common
+ 132  Leap     133 Common    134 Common    135 Common
+ 136  Leap     137 Common    138 Common    139 Common
+ 140  Leap     141 Common    142 Common    143 Common
+ 144  Leap     145 Common    146 Common    147 Common
+ 148  Leap     149 Common    150 Common    151 Common
+ 152  Leap     153  Leap     154 Common    155 Common
+ 156  Leap     157 Common    158 Common    159 Common
+ 160  Leap     161 Common    162 Common    163 Common
+ 164  Leap     165 Common    166 Common    167 Common
+ 168  Leap     169 Common    170 Common    171 Common
+ 172  Leap     173 Common    174 Common    175 Common
+ 176  Leap     177 Common    178 Common    179 Common
+ 180  Leap     181 Common    182 Common    183 Common
+ 184  Leap     185 Common    186 Common    187 Common
+ 188  Leap     189 Common    190 Common    191 Common
+ 192  Leap     193 Common    194 Common    195 Common
+ 196  Leap     197 Common    198 Common    199 Common
+ 200  Leap     201 Common    202 Common    203 Common
+ 204  Leap     205 Common    206 Common    207 Common
+
+2b. Test of GLC leap year function - leap years.
+GLC
+Year  Class
+----- -----
+
+  400 Leap
+ 4000 Leap
+  510 Leap
+ 5100 Leap
+ 1020 Leap
+10200 Leap
+ 2040 Leap
+20400 Leap
+ 1530 Leap
+15300 Leap
+  255 Leap
+ 2550 Leap
+25500 Leap
+  306 Leap
+ 3060 Leap
+30600 Leap
+  357 Leap
+ 3570 Leap
+  408 Leap
+ 4080 Leap
+  459 Leap
+ 4590 Leap
+
+2c. Test of GLC leap year function - common years.
+GLC
+Year  Class
+----- -----
+
+ 2039 Common
+ 5099 Common
+32767 Common
+
+3. Test of GLC days in month for year function.
+ GLC Date     Days in
+Year  Month    Month
+----- -----   -------
+
+   -1     0         0
+   -1     1         0
+   -1     2         0
+   -1     3         0
+   -1     4         0
+   -1     5         0
+   -1     6         0
+   -1     7         0
+   -1     8         0
+   -1     9         0
+   -1    10         0
+   -1    11         0
+   -1    12         0
+   -1    13         0
+   -1    14         0
+   -1    15         0
+   -1    16         0
+   -1    17         0
+   -1    18         0
+   -1    19         0
+   -1    20         0
+   -1    21         0
+   -1    22         0
+   -1    23         0
+   -1    24         0
+   -1    25         0
+   -1    26         0
+
+    0     0         0
+    0     1        30
+    0     2        29
+    0     3        30
+    0     4        29
+    0     5        30
+    0     6        29
+    0     7        30
+    0     8        29
+    0     9        30
+    0    10        29
+    0    11        30
+    0    12        29
+    0    13        30
+    0    14        29
+    0    15        30
+    0    16        29
+    0    17        30
+    0    18        29
+    0    19        30
+    0    20        29
+    0    21        30
+    0    22        29
+    0    23        30
+    0    24        30
+    0    25        30
+    0    26         0
+
+    1     0         0
+    1     1        30
+    1     2        29
+    1     3        30
+    1     4        29
+    1     5        30
+    1     6        29
+    1     7        30
+    1     8        29
+    1     9        30
+    1    10        29
+    1    11        30
+    1    12        29
+    1    13        30
+    1    14        29
+    1    15        30
+    1    16        29
+    1    17        30
+    1    18        29
+    1    19        30
+    1    20        29
+    1    21        30
+    1    22        29
+    1    23        30
+    1    24        29
+    1    25        30
+    1    26         0
+
+
+4. Test of GLC days in month function.
+ GLC    Days in
+Month    Month
+-----   -------
+
+   -1         0
+    0         0
+    1        30
+    2        29
+    3        30
+    4        29
+    5        30
+    6        29
+    7        30
+    8        29
+    9        30
+   10        29
+   11        30
+   12        29
+   13        30
+   14        29
+   15        30
+   16        29
+   17        30
+   18        29
+   19        30
+   20        29
+   21        30
+   22        29
+   23        30
+   24        29
+   25        30
+   26         0
+
+5. Test of GLC month name function.
+ GLC
+Month    Month Name
+-----   ------------
+
+   -1         (null)
+    0         (null)
+    1        Artemis
+    2           Bast
+    3         Cybele
+    4          Durga
+    5           Eris
+    6          Freya
+    7           Gaea
+    8         Hathor
+    9        Ix Chel
+   10           Juno
+   11           Kali
+   12           Luna
+   13           Maat
+   14         Nisaba
+   15            Oya
+   16     Persephone
+   17       Quan Yin
+   18       Rhiannon
+   19      Saraswati
+   20           Tara
+   21           Usha
+   22          Venus
+   23   Waka-Hiru-Me
+   24   Xochiquetzal
+   25         Yemaya
+   26         (null)
+
+6. Test of GLC month name abbreviation function.
+ GLC
+Month   Abr
+-----   ---
+
+   -1   (null)
+    0   (null)
+    1   ART
+    2   BAS
+    3   CYB
+    4   DUR
+    5   ERI
+    6   FRE
+    7   GAE
+    8   HAT
+    9   IXC
+   10   JUN
+   11   KAL
+   12   LUN
+   13   MAA
+   14   NIS
+   15   OYA
+   16   PER
+   17   QUA
+   18   RHI
+   19   SAR
+   20   TAR
+   21   USH
+   22   VEN
+   23   WAK
+   24   XOC
+   25   YEM
+   26   (null)
+
+7. Test of GLC date to JD# conversion function.
+-- GLC Date ---
+Year  Month Day   Julian Day #
+----- ----- ---   ------------
+
+    0     0   0           0.00
+    0     1   1      237819.00
+ 2996    24  20     2450358.00
+ 2996    23  13     2450321.00
+ 2997     2  22     2450450.00
+ 3000     1   1     2452613.00
+ 3064     5  21     2500000.00
+32767    25  30    24429276.00
+32767    25  31           0.00
+
+8. Test of JD# to GLC date conversion function.
+               -- GLC Date ---
+Julian Day #   Year  Month Day
+------------   ----- ----- ---
+
+        0.00       0     0   0
+   237819.00       0     1   1
+  2450358.00    2996    24  20
+  2450321.00    2996    23  13
+  2450450.00    2997     2  22
+  2452613.00    3000     1   1
+  2500000.00    3064     5  21
+ 24429276.00   32767    25  30
+ 24429277.00       0     0   0
+
+End of GLC basic function tests.

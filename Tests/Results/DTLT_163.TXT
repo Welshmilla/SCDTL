@@ -1,0 +1,13 @@
+Exhaustive test of Alexandrian calendar conversions.
+1. Test of JD# / Alexandrian date conversion.
+Range information:
+Begin date Year     1 Month  1 Day  1  JD#    -284654
+End   date Year 32767 Month 13 Day  6  JD#   11683492
+- Input  -   -Alexan Date-         - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Alexandrian calendar round-trip conversion test.

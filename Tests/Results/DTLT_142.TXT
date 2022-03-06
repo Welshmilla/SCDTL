@@ -1,0 +1,93 @@
+Holidays in the Netherlands, A.D. 1995 - 2000
+
+           Year - 1995
+
+      Name         Year     Month      Day
+----------------   ----   ----------   ---
+
+        New Year   1995      January     1
+     Good Friday   1995        April    14
+   Easter Monday   1995        April    17
+Queen's Birthday   1995        April    30
+  Liberation Day   1995          May     5
+   Ascension Day   1995          May    25
+     Whit Monday   1995         June     5
+     Prinsjesdag   1995    September    19
+       Christmas   1995     December    25
+      Boxing Day   1995     December    26
+
+           Year - 1996
+
+      Name         Year     Month      Day
+----------------   ----   ----------   ---
+
+        New Year   1996      January     1
+     Good Friday   1996        April     5
+   Easter Monday   1996        April     8
+Queen's Birthday   1996        April    30
+   Ascension Day   1996          May    16
+     Whit Monday   1996          May    27
+     Prinsjesdag   1996    September    17
+       Christmas   1996     December    25
+      Boxing Day   1996     December    26
+
+           Year - 1997
+
+      Name         Year     Month      Day
+----------------   ----   ----------   ---
+
+        New Year   1997      January     1
+     Good Friday   1997        March    28
+   Easter Monday   1997        March    31
+Queen's Birthday   1997        April    30
+   Ascension Day   1997          May     8
+     Whit Monday   1997          May    19
+     Prinsjesdag   1997    September    16
+       Christmas   1997     December    25
+      Boxing Day   1997     December    26
+
+           Year - 1998
+
+      Name         Year     Month      Day
+----------------   ----   ----------   ---
+
+        New Year   1998      January     1
+     Good Friday   1998        April    10
+   Easter Monday   1998        April    13
+Queen's Birthday   1998        April    30
+   Ascension Day   1998          May    21
+     Whit Monday   1998         June     1
+     Prinsjesdag   1998    September    15
+       Christmas   1998     December    25
+      Boxing Day   1998     December    26
+
+           Year - 1999
+
+      Name         Year     Month      Day
+----------------   ----   ----------   ---
+
+        New Year   1999      January     1
+     Good Friday   1999        April     2
+   Easter Monday   1999        April     5
+Queen's Birthday   1999        April    30
+   Ascension Day   1999          May    13
+     Whit Monday   1999          May    24
+     Prinsjesdag   1999    September    21
+       Christmas   1999     December    25
+      Boxing Day   1999     December    26
+
+           Year - 2000
+
+      Name         Year     Month      Day
+----------------   ----   ----------   ---
+
+        New Year   2000      January     1
+     Good Friday   2000        April    21
+   Easter Monday   2000        April    24
+Queen's Birthday   2000        April    30
+  Liberation Day   2000          May     5
+   Ascension Day   2000         June     1
+     Whit Monday   2000         June    12
+     Prinsjesdag   2000    September    19
+       Christmas   2000     December    25
+      Boxing Day   2000     December    26

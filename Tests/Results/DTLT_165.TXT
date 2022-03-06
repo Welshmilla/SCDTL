@@ -1,0 +1,55 @@
+Tests of '8870' rule for determining birth dates.
+Test 1. Correct calculations.
+Death Date       Age      Birth Date
+Year Mo Da   Year Mo Da   Year Mo Da
+---- -- --   ---- -- --   ---- -- --
+
+1818  8 11     84 10 22   1733  9 19
+1879  5 19     84  5  0   1794 12 19
+1900  1  1     99  1  1   1800 11 30
+1809 12 22     63  6  5   1746  6 16
+
+Test 2. Incorrect calculations - uniform month.
+Death Date       Age      Birth Date
+Year Mo Da   Year Mo Da   Year Mo Da
+---- -- --   ---- -- --   ---- -- --
+
+1800  8  1      0  0  2   1800  7 29
+1904  3  1      0  0  1   1904  3  1
+1903  3  1      0  0  1   1903  3  2
+
+Test 3. Test of zero in age units.
+Death Date       Age      Birth Date
+Year Mo Da   Year Mo Da   Year Mo Da
+---- -- --   ---- -- --   ---- -- --
+
+1800  1  1      1  1  0   1798 12  1
+1800  1  1      1  0  1   1798 12 30
+1800  1  1      0  1  1   1799 11 30
+1800  1  1      0  0  1   1799 12 30
+1800  1  1      0  1  0   1799 12  1
+1800  1  1      1  0  0   1798 12 31
+1800  1  1      0  0  0   1799 12 31
+
+Test 4. Test of un-normalized age units.
+Death Date       Age        Birth Date
+Year Mo Da   Year Mo  Da    Year Mo Da
+---- -- --   ---- --- ---   ---- -- --
+
+1800  1  1      0   0 100   1799 12  1
+1800  1  1      0   0 360   1799 10 10
+1800  1  1      0   0 365   1799 10  5
+1800  1  1      0   0 366   1799 10  4
+1800  1  1      0  36   0   1804  5  1
+1800  1  1    200   0   0   1599 12 31
+
+Test 5. Test of negative age units.
+Death Date       Age      Birth Date
+Year Mo Da   Year Mo Da   Year Mo Da
+---- -- --   ---- -- --   ---- -- --
+
+1700  1  1      0  0 -1      0  0  0
+1700  1  1      0 -1  0      0  0  0
+1700  1  1     -1  0  0      0  0  0
+
+End of 'rule_8870 ()' function tests.

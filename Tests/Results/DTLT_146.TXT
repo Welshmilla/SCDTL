@@ -1,0 +1,65 @@
+Numerical accuracy tests for floating point arithmetic.
+
+1. Test of rounding error accumulation.
+
+ 1   0.333333
+ 2   0.333333
+ 3   0.333333
+ 4   0.333333
+ 5   0.333333
+ 6   0.333333
+ 7   0.333333
+ 8   0.333333
+ 9   0.333333
+10   0.333333
+11   0.333333
+12   0.333333
+13   0.333332
+14   0.333321
+15   0.333245
+16   0.332718
+17   0.329033
+18   0.303396
+19   0.131837
+20   -0.711733
+21   2.847340
+22   74.813457
+23   50447.293717
+24   22904415436.578205
+25   4721510218445162020000.000000
+
+2. Test of repeated squares.
+
+Iteration :  1  Value : 1.000000
+Iteration :  2  Value : 1.000000
+Iteration :  3  Value : 1.000001
+Iteration :  4  Value : 1.000002
+Iteration :  5  Value : 1.000003
+Iteration :  6  Value : 1.000006
+Iteration :  7  Value : 1.000013
+Iteration :  8  Value : 1.000026
+Iteration :  9  Value : 1.000051
+Iteration : 10  Value : 1.000102
+Iteration : 11  Value : 1.000205
+Iteration : 12  Value : 1.000410
+Iteration : 13  Value : 1.000820
+Iteration : 14  Value : 1.001640
+Iteration : 15  Value : 1.003282
+Iteration : 16  Value : 1.006575
+Iteration : 17  Value : 1.013193
+Iteration : 18  Value : 1.026561
+Iteration : 19  Value : 1.053828
+Iteration : 20  Value : 1.110552
+Iteration : 21  Value : 1.233327
+Iteration : 22  Value : 1.521095
+Iteration : 23  Value : 2.313730
+Iteration : 24  Value : 5.353345
+Iteration : 25  Value : 28.658298
+Iteration : 26  Value : 821.298043
+Iteration : 27  Value : 674530.475522
+
+3. Test for internal accuracy.
+
+Mantissa bits : 64   Significant digits : 19.265920
+
+End of floating point numerical accuracy tests.

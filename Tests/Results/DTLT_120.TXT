@@ -1,0 +1,75 @@
+Test of month type routine.
+1. Test of month validation.
+                Day of Wk   Month
+Year    Month   on  Day 1   Type    Valid
+-----   -----   ---------   -----   -----
+
+ 1995       0    Thursday       0      No
+ 1995       1      Sunday       1     Yes
+ 1995       2   Wednesday       4     Yes
+ 1995       3   Wednesday       4     Yes
+ 1995       4    Saturday       7     Yes
+ 1995       5      Monday       2     Yes
+ 1995       6    Thursday       5     Yes
+ 1995       7    Saturday       7     Yes
+ 1995       8     Tuesday       3     Yes
+ 1995       9      Friday       6     Yes
+ 1995      10      Sunday       1     Yes
+ 1995      11   Wednesday       4     Yes
+ 1995      12      Friday       6     Yes
+ 1995      13      Monday       0      No
+
+2. Test of February.
+                Day of Wk   Month
+Year    Month   on  Day 1   Type    Valid
+-----   -----   ---------   -----   -----
+
+ 1800       2    Saturday       7     Yes
+ 1804       2   Wednesday       4     Yes
+  703       2    Thursday       5     Yes
+  704       2      Friday       6     Yes
+
+3. Test of B.C. dates - common year.
+                Day of Wk   Month
+Year    Month   on  Day 1   Type    Valid
+-----   -----   ---------   -----   -----
+
+   -3       1      Monday       2     Yes
+   -3       2    Thursday       5     Yes
+   -3       3    Thursday       5     Yes
+   -3       4      Sunday       1     Yes
+   -3       5     Tuesday       3     Yes
+   -3       6      Friday       6     Yes
+   -3       7      Sunday       1     Yes
+   -3       8   Wednesday       4     Yes
+   -3       9    Saturday       7     Yes
+   -3      10      Monday       2     Yes
+   -3      11    Thursday       5     Yes
+   -3      12    Saturday       7     Yes
+
+4. Test of B.C. dates - leap year.
+                Day of Wk   Month
+Year    Month   on  Day 1   Type    Valid
+-----   -----   ---------   -----   -----
+
+    0       1    Thursday       5     Yes
+    0       2      Sunday       1     Yes
+    0       3      Monday       2     Yes
+    0       4    Thursday       5     Yes
+    0       5    Saturday       7     Yes
+    0       6     Tuesday       3     Yes
+    0       7    Thursday       5     Yes
+    0       8      Sunday       1     Yes
+    0       9   Wednesday       4     Yes
+    0      10      Friday       6     Yes
+    0      11      Monday       2     Yes
+    0      12   Wednesday       4     Yes
+
+5. Test of October 1582.
+                Day of Wk   Month
+Year    Month   on  Day 1   Type    Valid
+-----   -----   ---------   -----   -----
+
+ 1582      10      Monday       2     Yes
+
+End of month type routine tests.

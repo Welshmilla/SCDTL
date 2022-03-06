@@ -1,0 +1,136 @@
+Holidays in Upper Slobovia, A.D. 1990 - 2000.
+
+             Year - 1990
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Washing Day            1990        April    24
+Income Tax Day         1990        April    25
+All Sole's Day         1990         July    29
+Defenestration         1990       August     6
+Flea Day               1990    September    17
+Zorch of Zipp          1990    September    19
+Antieaster             1990      October    12
+
+             Year - 1991
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Washing Day            1991        April    23
+Income Tax Day         1991        April    25
+All Sole's Day         1991         July    28
+Defenestration         1991       August     5
+Flea Day               1991    September    17
+Zorch of Zipp          1991    September    18
+Antieaster             1991    September    27
+
+             Year - 1992
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Income Tax Day         1992        April    25
+Washing Day            1992        April    28
+All Sole's Day         1992       August     2
+Defenestration         1992       August     3
+Zorch of Zipp          1992    September    16
+Flea Day               1992    September    17
+Antieaster             1992      October    16
+
+             Year - 1993
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Income Tax Day         1993        April    25
+Washing Day            1993        April    27
+All Sole's Day         1993       August     1
+Defenestration         1993       August     2
+E.P.'s Birthday        1993       August     4
+Zorch of Zipp          1993    September    15
+Flea Day               1993    September    17
+Antieaster             1993      October     8
+
+             Year - 1994
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Income Tax Day         1994        April    25
+Washing Day            1994        April    26
+All Sole's Day         1994         July    31
+Defenestration         1994       August     1
+Flea Day               1994    September    17
+Zorch of Zipp          1994    September    21
+Antieaster             1994    September    30
+
+             Year - 1995
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Income Tax Day         1995        April    25
+Washing Day            1995        April    25
+All Sole's Day         1995         July    30
+Defenestration         1995       August     7
+Flea Day               1995    September    17
+Zorch of Zipp          1995    September    20
+Antieaster             1995      October    13
+
+             Year - 1996
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Washing Day            1996        April    23
+Income Tax Day         1996        April    25
+All Sole's Day         1996         July    28
+Defenestration         1996       August     5
+Flea Day               1996    September    17
+Zorch of Zipp          1996    September    18
+Antieaster             1996      October     4
+
+             Year - 1997
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Washing Day            1997        April    22
+Income Tax Day         1997        April    25
+All Sole's Day         1997       August     3
+Defenestration         1997       August     4
+Flea Day               1997    September    17
+Zorch of Zipp          1997    September    17
+Antieaster             1997    September    26
+
+             Year - 1998
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Income Tax Day         1998        April    25
+Washing Day            1998        April    28
+All Sole's Day         1998       August     2
+Defenestration         1998       August     3
+Zorch of Zipp          1998    September    16
+Flea Day               1998    September    17
+Antieaster             1998      October     9
+
+             Year - 1999
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Income Tax Day         1999        April    25
+Washing Day            1999        April    27
+All Sole's Day         1999       August     1
+Defenestration         1999       August     2
+Zorch of Zipp          1999    September    15
+Flea Day               1999    September    17
+Antieaster             1999      October     1
+
+             Year - 2000
+      Name             Year     Month      Day
+--------------------   ----   ----------   ---
+
+Income Tax Day         2000        April    25
+Washing Day            2000        April    25
+All Sole's Day         2000         July    30
+Defenestration         2000       August     7
+Flea Day               2000    September    17
+Zorch of Zipp          2000    September    20
+Antieaster             2000      October    20
+
+End of Upper Slobovian holiday report.

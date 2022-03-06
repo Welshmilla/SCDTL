@@ -1,0 +1,413 @@
+
+Test 1. Hours and minutes to time zone index.
+                  Neg    Calculated
+Hours   Minutes   Ind       Index  
+-----   -------   ---   -----------
+    0         0     0            0
+    0        15     0            1
+    0        30     0            2
+    0        45     0            3
+    1         0     0            4
+    1        15     0            5
+    1        30     0            6
+    1        45     0            7
+    2         0     0            8
+    2        15     0            9
+    2        30     0           10
+    2        45     0           11
+    3         0     0           12
+    3        15     0           13
+    3        30     0           14
+    3        45     0           15
+    4         0     0           16
+    4        15     0           17
+    4        30     0           18
+    4        45     0           19
+    5         0     0           20
+    5        15     0           21
+    5        30     0           22
+    5        45     0           23
+    6         0     0           24
+    6        15     0           25
+    6        30     0           26
+    6        45     0           27
+    7         0     0           28
+    7        15     0           29
+    7        30     0           30
+    7        45     0           31
+    8         0     0           32
+    8        15     0           33
+    8        30     0           34
+    8        45     0           35
+    9         0     0           36
+    9        15     0           37
+    9        30     0           38
+    9        45     0           39
+   10         0     0           40
+   10        15     0           41
+   10        30     0           42
+   10        45     0           43
+   11         0     0           44
+   11        15     0           45
+   11        30     0           46
+   11        45     0           47
+   12         0     0           48
+   12        15     0           49
+   12        30     0           50
+   12        45     0           51
+   13         0     0           52
+   13        15     0           53
+   13        30     0           54
+   13        45     0           55
+   14         0     0           56
+   14        15     0           57
+   14        30     0           58
+   14        45     0           59
+   15         0     0           60
+   15        15     0           61
+   15        30     0           62
+   15        45     0           63
+
+    0         0    -1            0
+    0        15    -1           64
+    0        30    -1           65
+    0        45    -1           66
+    1         0    -1           67
+    1        15    -1           68
+    1        30    -1           69
+    1        45    -1           70
+    2         0    -1           71
+    2        15    -1           72
+    2        30    -1           73
+    2        45    -1           74
+    3         0    -1           75
+    3        15    -1           76
+    3        30    -1           77
+    3        45    -1           78
+    4         0    -1           79
+    4        15    -1           80
+    4        30    -1           81
+    4        45    -1           82
+    5         0    -1           83
+    5        15    -1           84
+    5        30    -1           85
+    5        45    -1           86
+    6         0    -1           87
+    6        15    -1           88
+    6        30    -1           89
+    6        45    -1           90
+    7         0    -1           91
+    7        15    -1           92
+    7        30    -1           93
+    7        45    -1           94
+    8         0    -1           95
+    8        15    -1           96
+    8        30    -1           97
+    8        45    -1           98
+    9         0    -1           99
+    9        15    -1          100
+    9        30    -1          101
+    9        45    -1          102
+   10         0    -1          103
+   10        15    -1          104
+   10        30    -1          105
+   10        45    -1          106
+   11         0    -1          107
+   11        15    -1          108
+   11        30    -1          109
+   11        45    -1          110
+   12         0    -1          111
+   12        15    -1          112
+   12        30    -1          113
+   12        45    -1          114
+   13         0    -1          115
+   13        15    -1          116
+   13        30    -1          117
+   13        45    -1          118
+   14         0    -1          119
+   14        15    -1          120
+   14        30    -1          121
+   14        45    -1          122
+   15         0    -1          123
+   15        15    -1          124
+   15        30    -1          125
+   15        45    -1          126
+
+Test 2. Invalid hours and minutes.
+                  Neg    Calculated
+Hours   Minutes   Ind       Index  
+-----   -------   ---   -----------
+   16         0     0           -1
+    0        60     0           -1
+   -1         0     0           -1
+    0        -1     0           -1
+
+Test 3. Time zone names and abbreviations - standard.
+                  Neg   Zone    Zone          Zone
+Hours   Minutes   Ind   Index   Abbr          Name
+-----   -------   ---   -----   ----   -----------------------------------
+    0         0     0       0    GMT               Greenwich Meridian Time
+    0        15     0       1    UNK                                   UNK
+    0        30     0       2    UNK                                   UNK
+    0        45     0       3    UNK                                   UNK
+    1         0     0       4    CET                 Central European Time
+    1        15     0       5    UNK                                   UNK
+    1        30     0       6    UNK                                   UNK
+    1        45     0       7    UNK                                   UNK
+    2         0     0       8    ACT                  African Central Time
+    2        15     0       9    UNK                                   UNK
+    2        30     0      10    UNK                                   UNK
+    2        45     0      11    UNK                                   UNK
+    3         0     0      12    AET                  African Eastern Time
+    3        15     0      13    UNK                                   UNK
+    3        30     0      14    IRT                 Iranian Standard Time
+    3        45     0      15    UNK                                   UNK
+    4         0     0      16    OST                   Omani Standard Time
+    4        15     0      17    UNK                                   UNK
+    4        30     0      18    AFT                 Afghani Standard Time
+    4        45     0      19    UNK                                   UNK
+    5         0     0      20    PKT               Pakistani Standard Time
+    5        15     0      21    UNK                                   UNK
+    5        30     0      22    IST                  Indian Standard Time
+    5        45     0      23    NST                Nepalese Standard Time
+    6         0     0      24    WST        Western Siberian Standard Time
+    6        15     0      25    UNK                                   UNK
+    6        30     0      26    MMT                 Myanmar Standard Time
+    6        45     0      27    UNK                                   UNK
+    7         0     0      28    TST                    Thai Standard Time
+    7        15     0      29    UNK                                   UNK
+    7        30     0      30    UNK                                   UNK
+    7        45     0      31    UNK                                   UNK
+    8         0     0      32    CHT               China Sea Standard Time
+    8        15     0      33    UNK                                   UNK
+    8        30     0      34    UNK                                   UNK
+    8        45     0      35    UNK                                   UNK
+    9         0     0      36    JST                Japanese Standard Time
+    9        15     0      37    UNK                                   UNK
+    9        30     0      38    CAT      Central Australian Standard Time
+    9        45     0      39    UNK                                   UNK
+   10         0     0      40    EAT      Eastern Australian Standard Time
+   10        15     0      41    UNK                                   UNK
+   10        30     0      42    LHT        Lord Howe Island Standard Time
+   10        45     0      43    UNK                                   UNK
+   11         0     0      44    MFT   Micronesian Federated Standard Time
+   11        15     0      45    UNK                                   UNK
+   11        30     0      46    NIT          Norfolk Island Standard Time
+   11        45     0      47    UNK                                   UNK
+   12         0     0      48    NZT             New Zealand Standard Time
+   12        15     0      49    UNK                                   UNK
+   12        30     0      50    UNK                                   UNK
+   12        45     0      51    CTT          Chatham Island Standard Time
+   13         0     0      52    TGT                   Tonga Standard Time
+   13        15     0      53    UNK                                   UNK
+   13        30     0      54    UNK                                   UNK
+   13        45     0      55    UNK                                   UNK
+   14         0     0      56    UNK                                   UNK
+   14        15     0      57    UNK                                   UNK
+   14        30     0      58    UNK                                   UNK
+   14        45     0      59    UNK                                   UNK
+   15         0     0      60    UNK                                   UNK
+   15        15     0      61    UNK                                   UNK
+   15        30     0      62    UNK                                   UNK
+   15        45     0      63    UNK                                   UNK
+
+    0         0    -1       0    GMT               Greenwich Meridian Time
+    0        15    -1      64    UNK                                   UNK
+    0        30    -1      65    UNK                                   UNK
+    0        45    -1      66    UNK                                   UNK
+    1         0    -1      67    AZT                  Azores Standard Time
+    1        15    -1      68    UNK                                   UNK
+    1        30    -1      69    UNK                                   UNK
+    1        45    -1      70    UNK                                   UNK
+    2         0    -1      71    MAT            Mid Atlantic Standard Time
+    2        15    -1      72    UNK                                   UNK
+    2        30    -1      73    UNK                                   UNK
+    2        45    -1      74    UNK                                   UNK
+    3         0    -1      75    BCT       Brazilian Coastal Standard Time
+    3        15    -1      76    UNK                                   UNK
+    3        30    -1      77    UNK                                   UNK
+    3        45    -1      78    UNK                                   UNK
+    4         0    -1      79    AST                Atlantic Standard Time
+    4        15    -1      80    UNK                                   UNK
+    4        30    -1      81    UNK                                   UNK
+    4        45    -1      82    UNK                                   UNK
+    5         0    -1      83    EST                 Eastern Standard Time
+    5        15    -1      84    UNK                                   UNK
+    5        30    -1      85    UNK                                   UNK
+    5        45    -1      86    UNK                                   UNK
+    6         0    -1      87    CST                 Central Standard Time
+    6        15    -1      88    UNK                                   UNK
+    6        30    -1      89    UNK                                   UNK
+    6        45    -1      90    UNK                                   UNK
+    7         0    -1      91    MST                Mountain Standard Time
+    7        15    -1      92    UNK                                   UNK
+    7        30    -1      93    UNK                                   UNK
+    7        45    -1      94    UNK                                   UNK
+    8         0    -1      95    PST                 Pacific Standard Time
+    8        15    -1      96    UNK                                   UNK
+    8        30    -1      97    PIT         Pitcairn Island Standard Time
+    8        45    -1      98    UNK                                   UNK
+    9         0    -1      99    AKT                 Alaskan Standard Time
+    9        15    -1     100    UNK                                   UNK
+    9        30    -1     101    MQT        Marquesas Island Standard Time
+    9        45    -1     102    UNK                                   UNK
+   10         0    -1     103    HST                Hawaiian Standard Time
+   10        15    -1     104    UNK                                   UNK
+   10        30    -1     105    UNK                                   UNK
+   10        45    -1     106    UNK                                   UNK
+   11         0    -1     107    SST                  Samoan Standard Time
+   11        15    -1     108    UNK                                   UNK
+   11        30    -1     109    UNK                                   UNK
+   11        45    -1     110    UNK                                   UNK
+   12         0    -1     111    UNK                                   UNK
+   12        15    -1     112    UNK                                   UNK
+   12        30    -1     113    UNK                                   UNK
+   12        45    -1     114    UNK                                   UNK
+   13         0    -1     115    UNK                                   UNK
+   13        15    -1     116    UNK                                   UNK
+   13        30    -1     117    UNK                                   UNK
+   13        45    -1     118    UNK                                   UNK
+   14         0    -1     119    UNK                                   UNK
+   14        15    -1     120    UNK                                   UNK
+   14        30    -1     121    UNK                                   UNK
+   14        45    -1     122    UNK                                   UNK
+   15         0    -1     123    UNK                                   UNK
+   15        15    -1     124    UNK                                   UNK
+   15        30    -1     125    UNK                                   UNK
+   15        45    -1     126    UNK                                   UNK
+
+Test 4. Time zone names and abbreviations - advanced.
+                  Neg   Zone    Zone          Zone
+Hours   Minutes   Ind   Index   Abbr          Name
+-----   -------   ---   -----   ----   -----------------------------------
+    0         0     0       0    AZA                  Azores Advanced Time
+    0        15     0       1    UNK                                   UNK
+    0        30     0       2    UNK                                   UNK
+    0        45     0       3    UNK                                   UNK
+    1         0     0       4    GMA      Greenwich Meridian Advanced Time
+    1        15     0       5    UNK                                   UNK
+    1        30     0       6    UNK                                   UNK
+    1        45     0       7    UNK                                   UNK
+    2         0     0       8    CEA        Central European Advanced Time
+    2        15     0       9    UNK                                   UNK
+    2        30     0      10    UNK                                   UNK
+    2        45     0      11    UNK                                   UNK
+    3         0     0      12    ACA         African Central Advanced Time
+    3        15     0      13    UNK                                   UNK
+    3        30     0      14    UNK                                   UNK
+    3        45     0      15    UNK                                   UNK
+    4         0     0      16    IQA                   Iraqi Advanced Time
+    4        15     0      17    UNK                                   UNK
+    4        30     0      18    UNK                                   UNK
+    4        45     0      19    UNK                                   UNK
+    5         0     0      20    GGA                Georgian Advanced Time
+    5        15     0      21    UNK                                   UNK
+    5        30     0      22    UNK                                   UNK
+    5        45     0      23    UNK                                   UNK
+    6         0     0      24    TMA                Turkmeni Advanced Time
+    6        15     0      25    UNK                                   UNK
+    6        30     0      26    UNK                                   UNK
+    6        45     0      27    UNK                                   UNK
+    7         0     0      28    TJA             Tajikistani Advanced Time
+    7        15     0      29    UNK                                   UNK
+    7        30     0      30    UNK                                   UNK
+    7        45     0      31    UNK                                   UNK
+    8         0     0      32    WMA       Western Mongolian Advanced Time
+    8        15     0      33    UNK                                   UNK
+    8        30     0      34    UNK                                   UNK
+    8        45     0      35    UNK                                   UNK
+    9         0     0      36    CHA                 Chinese Advanced Time
+    9        15     0      37    UNK                                   UNK
+    9        30     0      38    UNK                                   UNK
+    9        45     0      39    UNK                                   UNK
+   10         0     0      40    EMA       Eastern Mongolian Advanced Time
+   10        15     0      41    UNK                                   UNK
+   10        30     0      42    CAA      Central Australian Advanced Time
+   10        45     0      43    UNK                                   UNK
+   11         0     0      44    EAA      Eastern Australian Advanced Time
+   11        15     0      45    UNK                                   UNK
+   11        30     0      46    LHA        Lord Howe Island Advanced Time
+   11        45     0      47    UNK                                   UNK
+   12         0     0      48    VAA                 Vanuatu Advanced Time
+   12        15     0      49    UNK                                   UNK
+   12        30     0      50    UNK                                   UNK
+   12        45     0      51    UNK                                   UNK
+   13         0     0      52    NZA             New Zealand Advanced Time
+   13        15     0      53    UNK                                   UNK
+   13        30     0      54    UNK                                   UNK
+   13        45     0      55    CIA          Chatham Island Advanced Time
+   14         0     0      56    ADA                  Anadyr Advanced Time
+   14        15     0      57    UNK                                   UNK
+   14        30     0      58    UNK                                   UNK
+   14        45     0      59    UNK                                   UNK
+   15         0     0      60    UNK                                   UNK
+   15        15     0      61    UNK                                   UNK
+   15        30     0      62    UNK                                   UNK
+   15        45     0      63    UNK                                   UNK
+
+    0         0    -1       0    AZA                  Azores Advanced Time
+    0        15    -1      64    UNK                                   UNK
+    0        30    -1      65    UNK                                   UNK
+    0        45    -1      66    UNK                                   UNK
+    1         0    -1      67    SGA    South Georgia Island Advanced Time
+    1        15    -1      68    UNK                                   UNK
+    1        30    -1      69    NFA            Newfoundland Advanced Time
+    1        45    -1      70    UNK                                   UNK
+    2         0    -1      71    BCA       Brazilian Coastal Advanced Time
+    2        15    -1      72    UNK                                   UNK
+    2        30    -1      73    UNK                                   UNK
+    2        45    -1      74    UNK                                   UNK
+    3         0    -1      75    ADT         Atlantic Dalight Savings Time
+    3        15    -1      76    UNK                                   UNK
+    3        30    -1      77    UNK                                   UNK
+    3        45    -1      78    UNK                                   UNK
+    4         0    -1      79    EDT         Eastern Daylight Savings Time
+    4        15    -1      80    UNK                                   UNK
+    4        30    -1      81    UNK                                   UNK
+    4        45    -1      82    UNK                                   UNK
+    5         0    -1      83    CDT         Central Daylight Savings Time
+    5        15    -1      84    UNK                                   UNK
+    5        30    -1      85    UNK                                   UNK
+    5        45    -1      86    UNK                                   UNK
+    6         0    -1      87    MDT        Mountain Daylight Savings Time
+    6        15    -1      88    UNK                                   UNK
+    6        30    -1      89    UNK                                   UNK
+    6        45    -1      90    UNK                                   UNK
+    7         0    -1      91    PDT         Pacific Daylight Savings Time
+    7        15    -1      92    UNK                                   UNK
+    7        30    -1      93    UNK                                   UNK
+    7        45    -1      94    UNK                                   UNK
+    8         0    -1      95    ALA         Alaskan Daylight Savings Time
+    8        15    -1      96    UNK                                   UNK
+    8        30    -1      97    UNK                                   UNK
+    8        45    -1      98    UNK                                   UNK
+    9         0    -1      99    HDT        Hawaiian Daylight Savings Time
+    9        15    -1     100    UNK                                   UNK
+    9        30    -1     101    UNK                                   UNK
+    9        45    -1     102    UNK                                   UNK
+   10         0    -1     103    UNK                                   UNK
+   10        15    -1     104    UNK                                   UNK
+   10        30    -1     105    UNK                                   UNK
+   10        45    -1     106    UNK                                   UNK
+   11         0    -1     107    UNK                                   UNK
+   11        15    -1     108    UNK                                   UNK
+   11        30    -1     109    UNK                                   UNK
+   11        45    -1     110    UNK                                   UNK
+   12         0    -1     111    UNK                                   UNK
+   12        15    -1     112    UNK                                   UNK
+   12        30    -1     113    UNK                                   UNK
+   12        45    -1     114    UNK                                   UNK
+   13         0    -1     115    UNK                                   UNK
+   13        15    -1     116    UNK                                   UNK
+   13        30    -1     117    UNK                                   UNK
+   13        45    -1     118    UNK                                   UNK
+   14         0    -1     119    UNK                                   UNK
+   14        15    -1     120    UNK                                   UNK
+   14        30    -1     121    UNK                                   UNK
+   14        45    -1     122    UNK                                   UNK
+   15         0    -1     123    UNK                                   UNK
+   15        15    -1     124    UNK                                   UNK
+   15        30    -1     125    UNK                                   UNK
+   15        45    -1     126    UNK                                   UNK
+
+End of time zone function tests.

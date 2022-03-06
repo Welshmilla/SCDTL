@@ -1,0 +1,185 @@
+Test Maya date calculation and display routines.
+
+1. Constants for Maya / Western date conversions.
+
+Offset used     : 584283
+Date for offset : 06 SEP -3113
+
+2. Tests for date correlation.
+
+          Maya Date                  Western Date
+------------------------------------ ------------
+
+00.00.00.00.00  4 Ahau      8 Cumhu  06 SEP -3113
+02.00.00.00.00  2 Ahau      3 Uayeb  07 MAR -2324
+07.16.03.02.13  6 Ben      16 Xul    08 DEC -35
+07.19.15.07.12 12 Eb        0 Ceh    04 MAR 37
+08.06.02.04.17  8 Caban     0 Kankin 13 MAR 162
+08.12.14.08.15 13 Men       3 Zip    06 JUL 292
+08.14.03.01.12  1 Eb        0 Yaxkin 14 SEP 320
+09.01.01.10.10  4 Oc       18 Kayab  17 MAR 457
+09.08.00.00.00  5 Ahau      3 Chen   20 AUG 593
+09.12.00.00.00 10 Ahau      8 Yaxkin 26 JUN 672
+09.13.00.00.00  8 Ahau      8 Uo     13 MAR 692
+09.15.12.06.09  7 Muluc     2 Kankin 21 OCT 743
+09.19.00.00.00  9 Ahau     18 Mol    22 JUN 810
+10.01.00.00.00  5 Ahau      3 Kayab  24 NOV 849
+10.03.00.00.00  1 Ahau      3 Yaxkin 28 APR 889
+10.03.17.12.01  5 Imix     19 Kankin 27 SEP 906
+10.08.00.00.00  4 Ahau     13 Cumhu  20 NOV 987
+13.00.00.00.00  4 Ahau      3 Kankin 21 DEC 2012
+
+
+3. Tests of Maya date routines.
+
+System date:
+12.19.01.06.03  8 Akbal    16 Xul    01 AUG 1994
+
+4. Tests of N days after a date.
+Date 1     : 00.00.00.00.00  4 Ahau      8 Cumhu 
+Date 2     : 09.12.10.05.12  4 Eb       10 Yax   
+Difference :  1386112.0
+
+Date 1     : 09.18.05.00.00  4 Ahau     13 Ceh   
+Date 2     : 09.18.10.00.00 10 Ahau      8 Zac   
+Difference :     1800.0
+
+
+5. Tests of N days before a date.
+Date 1     : 09.15.00.00.00  4 Ahau     13 Yax   
+Date 2     : 00.00.00.00.00  4 Ahau      8 Cumhu 
+Difference :  1404000.0
+
+Date 1     : 09.12.10.00.00  9 Ahau     18 Zotz  
+Date 2     : 09.12.05.00.00  3 Ahau      3 Xul   
+Difference :     1800.0
+
+
+6. Tests of days between dates.
+Date 1     : 01.18.05.04.00  1 Ahau     13 Mac   
+Date 2     : 01.18.05.03.06 13 Cimi     19 Ceh   
+Difference :       14.0 days
+
+
+7. Tests of alternate initial date.
+Stela C, Quirigua.
+Date assuming normal initial date.
+ 4 Ahau      8 Cumhu  13.00.00.00.00  4 Ahau      3 Kankin
+Date assuming alternate initial date.
+ 4 Ahau      8 Zotz   13.00.00.00.00  4 Ahau      8 Cumhu 
+
+Temple of the Cross, Palenque.
+Date assuming normal initial date.
+ 4 Ahau      8 Cumhu  12.19.13.04.00  8 Ahau     13 Pop   
+Date assuming alternate initial date.
+ 4 Ahau      8 Zotz   12.19.13.04.00  8 Ahau     18 Tzec  
+
+
+8. Test of adding secondary series to dates.
+Date 1 : 09.00.19.02.04  2 Kan       2 Yax   
+Plus   : 00.15.01.16.05
+Date 2 : 09.16.01.00.09  7 Muluc    17 Tzec  
+
+Date 1 : 09.12.02.00.16  5 Cib      14 Yaxkin
+Plus   : 00.00.12.09.15
+Date 2 : 09.12.14.10.11  9 Chuen     9 Kankin
+
+
+Test of subtracting series from dates.
+Date 1 : 09.18.15.00.00  3 Ahau      3 Yax   
+Less   : 00.00.00.10.10
+Date 2 : 09.18.14.07.10  1 Oc       18 Kayab 
+
+Date 1 : 09.15.05.00.00 10 Ahau      8 Chen  
+Less   : 00.00.11.13.03
+Date 2 : 09.14.13.04.17 12 Caban     5 Kayab 
+
+
+9. Bishop Landa test.
+16 JUL 1540 = 11.16.00.12.17 10 Caban     0 Pop   
+16 JUL 1541 = 11.16.01.13.02 11 Ik        0 Pop   
+16 JUL 1542 = 11.16.02.13.07 12 Manik     0 Pop   
+16 JUL 1543 = 11.16.03.13.12 13 Eb        0 Pop   
+16 JUL 1544 = 11.16.04.13.18  2 Eznab     1 Pop   
+16 JUL 1545 = 11.16.05.14.03  3 Akbal     1 Pop   
+16 JUL 1546 = 11.16.06.14.08  4 Lamat     1 Pop   
+16 JUL 1547 = 11.16.07.14.13  5 Ben       1 Pop   
+16 JUL 1548 = 11.16.08.14.19  7 Cauac     2 Pop   
+16 JUL 1549 = 11.16.09.15.04  8 Kan       2 Pop   
+16 JUL 1550 = 11.16.10.15.09  9 Muluc     2 Pop   
+16 JUL 1551 = 11.16.11.15.14 10 Ix        2 Pop   
+16 JUL 1552 = 11.16.12.16.00 12 Ahau      3 Pop   
+16 JUL 1553 = 11.16.13.16.05 13 Chicchan  3 Pop   
+16 JUL 1554 = 11.16.14.16.10  1 Oc        3 Pop   
+16 JUL 1555 = 11.16.15.16.15  2 Men       3 Pop   
+16 JUL 1556 = 11.16.16.17.01  4 Imix      4 Pop   
+16 JUL 1557 = 11.16.17.17.06  5 Cimi      4 Pop   
+16 JUL 1558 = 11.16.18.17.11  6 Chuen     4 Pop   
+16 JUL 1559 = 11.16.19.17.16  7 Cib       4 Pop   
+16 JUL 1560 = 11.17.01.00.02  9 Ik        5 Pop   
+16 JUL 1561 = 11.17.02.00.07 10 Manik     5 Pop   
+16 JUL 1562 = 11.17.03.00.12 11 Eb        5 Pop   
+16 JUL 1563 = 11.17.04.00.17 12 Caban     5 Pop   
+16 JUL 1564 = 11.17.05.01.03  1 Akbal     6 Pop   
+16 JUL 1565 = 11.17.06.01.08  2 Lamat     6 Pop   
+16 JUL 1566 = 11.17.07.01.13  3 Ben       6 Pop   
+
+10. Test of Thompson correlation.
+
+31 AUG 1551 = 11.16.12.00.00  4 Ahau      8 Zip   
+25 AUG 1552 = 11.16.13.00.00 13 Ahau      3 Zip   
+20 AUG 1553 = 11.16.14.00.00  9 Ahau     18 Uo    
+16 JUL 1553 = 11.16.13.16.05 13 Chicchan  3 Pop   
+13 AUG 1521 = 11.15.01.09.05  1 Chicchan  3 Uo    
+Days between last 2 dates :    11660.0
+
+11. Test of Table XVII page 239 in Morley.
+
+          Maya Date                  Western Date
+------------------------------------ ------------
+
+09.14.13.04.17 12 Caban     5 Kayab  27 DEC 724
+09.15.00.00.00  4 Ahau     13 Yax    16 AUG 731
+09.15.05.00.00 10 Ahau      8 Chen   20 JUL 736
+09.15.06.14.06  6 Cimi      4 Tzec   27 APR 738
+09.15.09.14.06  7 Cimi      9 Zotz   11 APR 741
+09.15.10.00.00  3 Ahau      3 Mol    24 JUN 741
+09.16.05.00.00  8 Ahau      8 Zotz   06 APR 756
+09.16.10.00.00  1 Ahau      3 Zip    11 MAR 761
+09.16.11.13.01 11 Imix     19 Muan   22 NOV 762
+09.17.00.00.00 13 Ahau     18 Cumhu  18 JAN 771
+09.17.15.00.00  5 Ahau      3 Muan   31 OCT 785
+
+12. Test of Goodman table data in Morley.
+
+          Maya Date                  Western Date
+------------------------------------ ------------
+
+09.00.16.05.09  1 Muluc     2 Kankin 02 JAN 452
+09.03.09.00.09  1 Muluc     2 Kankin 20 DEC 503
+09.06.01.13.09  1 Muluc     2 Kankin 07 DEC 555
+09.08.14.08.09  1 Muluc     2 Kankin 24 NOV 607
+09.11.07.03.09  1 Muluc     2 Kankin 11 NOV 659
+09.13.19.16.09  1 Muluc     2 Kankin 29 OCT 711
+09.16.12.11.09  1 Muluc     2 Kankin 16 OCT 763
+09.19.05.06.09  1 Muluc     2 Kankin 03 OCT 815
+
+09.01.09.11.17 12 Caban     5 Kayab  02 MAR 465
+09.04.02.06.17 12 Caban     5 Kayab  17 FEB 517
+09.06.15.01.17 12 Caban     5 Kayab  04 FEB 569
+09.09.07.14.17 12 Caban     5 Kayab  22 JAN 621
+09.12.00.09.17 12 Caban     5 Kayab  09 JAN 673
+09.14.13.04.17 12 Caban     5 Kayab  27 DEC 724
+09.17.05.17.17 12 Caban     5 Kayab  14 DEC 776
+09.19.18.12.17 12 Caban     5 Kayab  01 DEC 828
+
+09.00.08.11.00  1 Ahau      8 Zip    03 JUN 444
+09.03.01.06.00  1 Ahau      8 Zip    21 MAY 496
+09.05.14.01.00  1 Ahau      8 Zip    08 MAY 548
+09.08.06.14.00  1 Ahau      8 Zip    25 APR 600
+09.10.19.09.00  1 Ahau      8 Zip    12 APR 652
+09.13.12.04.00  1 Ahau      8 Zip    30 MAR 704
+09.16.04.17.00  1 Ahau      8 Zip    17 MAR 756
+09.18.17.12.00  1 Ahau      8 Zip    04 MAR 808
+
+End of Maya calendar tests.

@@ -1,0 +1,1713 @@
+Tests of basic functions for Comte's Positivist calendar.
+Test 1. Positivist leap year.
+Year    Class
+-----   ------
+
+ 1000   Common
+ 1582   Common
+ 1583   Common
+ 1584   Leap
+ 1588   Leap
+ 1592   Leap
+ 1596   Leap
+ 1600   Leap
+ 1601   Common
+ 1700   Common
+ 1800   Common
+ 1900   Common
+ 2000   Leap
+32764   Leap
+32767   Common
+
+Test 2. Test of DOW index function.
+Positivist Date    DOW
+Year  Month Day   Index   DOW Name
+----- ----- ---   -----   ---------
+
+ 1877     1   1       1      Monday
+ 1877     1   2       2     Tuesday
+ 1877     1   3       3   Wednesday
+ 1877     1   4       4    Thursday
+ 1877     1   5       5      Friday
+ 1877     1   6       6    Saturday
+ 1877     1   7       0      Sunday
+ 1877     1   8       1      Monday
+
+ 2000     1   1       1      Monday
+ 2000     2   1       1      Monday
+ 2000     3   1       1      Monday
+ 2000     4   1       1      Monday
+ 2000     5   1       1      Monday
+ 2000     6   1       1      Monday
+ 2000     7   1       1      Monday
+ 2000     8   1       1      Monday
+ 2000     9   1       1      Monday
+ 2000    10   1       1      Monday
+ 2000    11   1       1      Monday
+ 2000    12   1       1      Monday
+ 2000    13   1       1      Monday
+ 2000    14   1       7   Compl day
+ 2000    15   1       8    Leap day
+
+ 1582    10  25      -1       Error
+ 1601     2  29      -1       Error
+ 1600    14   1       7   Compl day
+ 1600    14   2      -1       Error
+ 1600    15   1       8    Leap day
+ 1600    15   2      -1       Error
+ 1600    16   1      -1       Error
+32767    14   1       7   Compl day
+
+Test 3. Test of date validation function.
+Positivist Date   Date
+Year  Month Day   Valid
+----- ----- ---   -----
+
+ 1877     1  -1    No
+ 1877     1   0    No
+ 1877     1   1   Yes
+ 1877     1   2   Yes
+ 1877     1   3   Yes
+ 1877     1   4   Yes
+ 1877     1   5   Yes
+ 1877     1   6   Yes
+ 1877     1   7   Yes
+ 1877     1   8   Yes
+ 1877     1   9   Yes
+ 1877     1  10   Yes
+ 1877     1  11   Yes
+ 1877     1  12   Yes
+ 1877     1  13   Yes
+ 1877     1  14   Yes
+ 1877     1  15   Yes
+ 1877     1  16   Yes
+ 1877     1  17   Yes
+ 1877     1  18   Yes
+ 1877     1  19   Yes
+ 1877     1  20   Yes
+ 1877     1  21   Yes
+ 1877     1  22   Yes
+ 1877     1  23   Yes
+ 1877     1  24   Yes
+ 1877     1  25   Yes
+ 1877     1  26   Yes
+ 1877     1  27   Yes
+ 1877     1  28   Yes
+ 1877     1  29    No
+
+ 2000    -1   1    No
+ 2000     0   1    No
+ 2000     1   1   Yes
+ 2000     2   1   Yes
+ 2000     3   1   Yes
+ 2000     4   1   Yes
+ 2000     5   1   Yes
+ 2000     6   1   Yes
+ 2000     7   1   Yes
+ 2000     8   1   Yes
+ 2000     9   1   Yes
+ 2000    10   1   Yes
+ 2000    11   1   Yes
+ 2000    12   1   Yes
+ 2000    13   1   Yes
+ 2000    14   1   Yes
+ 2000    15   1   Yes
+
+ 2001    -1   1    No
+ 2001     0   1    No
+ 2001     1   1   Yes
+ 2001     2   1   Yes
+ 2001     3   1   Yes
+ 2001     4   1   Yes
+ 2001     5   1   Yes
+ 2001     6   1   Yes
+ 2001     7   1   Yes
+ 2001     8   1   Yes
+ 2001     9   1   Yes
+ 2001    10   1   Yes
+ 2001    11   1   Yes
+ 2001    12   1   Yes
+ 2001    13   1   Yes
+ 2001    14   1   Yes
+ 2001    15   1    No
+
+ 1582     9   1    No
+ 1582    10  25    No
+ 1582    10  26   Yes
+ 1582    11   1   Yes
+ 1582    12   1   Yes
+ 1582    13   1   Yes
+ 1582    13  28   Yes
+ 1582    14   1   Yes
+ 1582    15   1    No
+ 1900    16   1    No
+ 1982    13  29    No
+ 1991    15   1    No
+-2000     1   1    No
+ 1877    14   2    No
+
+32764    15   1   Yes
+32767    14   1   Yes
+
+Test 4. Test days-in-month function.
+Month   Days
+-----   ----
+
+   -1      0
+    0      0
+    1     28
+    2     28
+    3     28
+    4     28
+    5     28
+    6     28
+    7     28
+    8     28
+    9     28
+   10     28
+   11     28
+   12     28
+   13     28
+   14      1
+   15      1
+   16      0
+
+Test 5. Month names.
+Month   Name
+-----   --------------------
+
+   -1                 (null)
+    0                 (null)
+    1                  Moses
+    2                  Homer
+    3              Aristotle
+    4             Archimedes
+    5                 Caesar
+    6             Saint Paul
+    7            Charlemagne
+    8                  Dante
+    9              Gutenberg
+   10            Shakespeare
+   11              Descartes
+   12            Frederic II
+   13                 Bichat
+   14                 (null)
+   15                 (null)
+   16                 (null)
+
+Test 6. Day names.
+Common year - 1999.
+Month   Day   Name
+-----   ---   ------------------------------
+
+    1     1                       Prometheus
+    1     2                         Hercules
+    1     3                          Orpheus
+    1     4                          Ulysses
+    1     5                         Lycurgus
+    1     6                          Romulus
+    1     7                             Numa
+    1     8                            Belus
+    1     9                        Sesostris
+    1    10                             Menu
+    1    11                            Cyrus
+    1    12                        Zoroaster
+    1    13                       The Druids
+    1    14                           Buddah
+    1    15                            Fo Hi
+    1    16                          Lao Tze
+    1    17                         Meng Tze
+    1    18               Theocrats of Tibet
+    1    19               Theocrats of Japan
+    1    20                       Mano-Capac
+    1    21                        Confucius
+    1    22                          Abraham
+    1    23                           Samuel
+    1    24                          Solomon
+    1    25                           Isaiah
+    1    26           Saint John the Baptist
+    1    27                Haroun-al-Raschid
+    1    28                         Muhammad
+    2     1                           Hesiod
+    2     2                         Tyrtaeus
+    2     3                         Anacreon
+    2     4                           Pindar
+    2     5                        Sophocles
+    2     6                       Theocritus
+    2     7                        Aeschylus
+    2     8                           Scopas
+    2     9                           Zeuxis
+    2    10                          Ictinus
+    2    11                       Praxiteles
+    2    12                         Lysippus
+    2    13                          Apelles
+    2    14                          Phidias
+    2    15                            Aesop
+    2    16                          Plautus
+    2    17                          Terence
+    2    18                         Phaedrus
+    2    19                          Juvenal
+    2    20                           Lucian
+    2    21                     Aristophanes
+    2    22                           Ennius
+    2    23                        Lucretius
+    2    24                           Horace
+    2    25                         Tibullus
+    2    26                             Ovid
+    2    27                            Lucan
+    2    28                           Virgil
+    3     1                      Anaximander
+    3     2                       Anaximenes
+    3     3                       Heraclitus
+    3     4                       Anaxagoras
+    3     5                       Democritus
+    3     6                        Herodotus
+    3     7                           Thales
+    3     8                            Solon
+    3     9                       Xenophanes
+    3    10                       Empodocles
+    3    11                       Thucydides
+    3    12                         Archytas
+    3    13              Appolonius of Tyana
+    3    14                       Pythagoras
+    3    15                       Aristippus
+    3    16                      Antisthenes
+    3    17                             Zeno
+    3    18                           Cicero
+    3    19                        Epictetus
+    3    20                          Tacitus
+    3    21                         Socrates
+    3    22                       Xenocrates
+    3    23              Philo of Alexandria
+    3    24        Saint John the Evangelist
+    3    25                     Saint Justin
+    3    26      Saint Clement of Alexandria
+    3    27                           Origen
+    3    28                            Plato
+    4     1                     Theophrastus
+    4     2                       Herophilus
+    4     3                     Erasistratus
+    4     4                           Celsus
+    4     5                            Galen
+    4     6                         Avicenna
+    4     7                      Hippocrates
+    4     8                           Euclid
+    4     9                        Aristaeus
+    4    10           Theodosius of Bithynia
+    4    11                             Hero
+    4    12                           Pappus
+    4    13                       Diophantus
+    4    14                       Apollonius
+    4    15                          Eudoxus
+    4    16                          Pytheas
+    4    17                      Aristarchus
+    4    18                     Eratosthenes
+    4    19                          Ptolemy
+    4    20                      Albategnius
+    4    21                       Hipparchus
+    4    22                            Varro
+    4    23                        Columella
+    4    24                        Vitruvius
+    4    25                           Strabo
+    4    26                        Frontinus
+    4    27                         Plutarch
+    4    28                  Pliny the Elder
+    5     1                        Miltiades
+    5     2                         Leonidas
+    5     3                        Aristides
+    5     4                            Cimon
+    5     5                         Xenophon
+    5     6                          Phocion
+    5     7                     Themistocles
+    5     8                         Pericles
+    5     9                           Philip
+    5    10                      Demosthenes
+    5    11                    Ptolemy Lagus
+    5    12                      Philopoemen
+    5    13                         Polybius
+    5    14                        Alexander
+    5    15                    Junius Brutus
+    5    16                         Camillus
+    5    17                        Fabricius
+    5    18                         Hannibal
+    5    19                  Paulus Aemilius
+    5    20                           Marius
+    5    21                           Scipio
+    5    22                         Augustus
+    5    23                        Vespasian
+    5    24                          Hadrian
+    5    25                         Antonius
+    5    26                         Papinian
+    5    27                Alexander Severns
+    5    28                           Trajan
+    6     1                       Saint Luke
+    6     2                    Saint Cyprian
+    6     3                  Saint Athansius
+    6     4                     Saint Jerome
+    6     5                    Saint Ambrose
+    6     6                     Saint Monica
+    6     7                  Saint Augustine
+    6     8                      Constantine
+    6     9                       Theodosius
+    6    10                 Saint Chrysostom
+    6    11                  Saint Pulcheria
+    6    12         Saint Genevieve of Paris
+    6    13          Saint Gregory the Great
+    6    14                       Hildebrand
+    6    15                   Saint Benedict
+    6    16                   Saint Boniface
+    6    17         Saint Isidore of Seville
+    6    18                         Lanfranc
+    6    19                          Heloise
+    6    20    Architects of the Middle Ages
+    6    21                    Saint Bernard
+    6    22             Saint Francis Xavier
+    6    23           Saint Charles Borromeo
+    6    24                    Saint Theresa
+    6    25            Saint Vincent de Paul
+    6    26                       Bourdalone
+    6    27                     William Penn
+    6    28                          Bossuet
+    7     1              Theodoric the Great
+    7     2                           Pelayo
+    7     3                   Otho the Great
+    7     4                      Saint Henry
+    7     5                          Villers
+    7     6              Don John of Austria
+    7     7                           Alfred
+    7     8                   Charles Martel
+    7     9                           El Cid
+    7    10                        Richard I
+    7    11                      Joan of Arc
+    7    12                      Albuquerque
+    7    13                           Bayard
+    7    14                          Godfrey
+    7    15            Saint Louis the Great
+    7    16                          Gerbert
+    7    17                 Peter the Hermit
+    7    18                            Suger
+    7    19                    Alexander III
+    7    20          Saint Francis of Assisi
+    7    21                     Innocent III
+    7    22                   Saint Clotilde
+    7    23                   Saint Bathilda
+    7    24         Saint Stephen of Hungary
+    7    25       Saint Elizabeth of Hungary
+    7    26              Blanche of Castille
+    7    27              Saint Ferdinand III
+    7    28                      Saint Louis
+    8     1                   The Troubadors
+    8     2                         Bocaccio
+    8     3                         Rabelais
+    8     4                        Cervantes
+    8     5                      La Fontaine
+    8     6                           De Foe
+    8     7                          Ariosto
+    8     8                Leonardo da Vinci
+    8     9                     Michelangelo
+    8    10                          Holbein
+    8    11                          Poussin
+    8    12                        Velasquez
+    8    13                          Teniers
+    8    14                          Raphael
+    8    15                        Froissart
+    8    16                          Camoens
+    8    17            The Spanish Romancers
+    8    18                    Chateaubriand
+    8    19                     Walter Scott
+    8    20                          Manzoni
+    8    21                            Tasso
+    8    22                         Petrarca
+    8    23                  Thomas a Kempis
+    8    24              Madame De Lafayette
+    8    25                          Fenelon
+    8    26                        Klopstock
+    8    27                            Byron
+    8    28                           Milton
+    9     1                       Marco Polo
+    9     2                    Jacques Coeur
+    9     3                    Vasco de Gama
+    9     4                           Napier
+    9     5                         Lacaille
+    9     6                             Cook
+    9     7                         Columbus
+    9     8                Benvenuto Cellini
+    9     9                         Amontons
+    9    10                         Harrison
+    9    11                          Dollond
+    9    12                        Arkwright
+    9    13                            Conte
+    9    14                        Vaucanson
+    9    15                           Stevin
+    9    16                         Mariotte
+    9    17                            Papin
+    9    18                            Black
+    9    19                         Jouffroy
+    9    20                           Dalton
+    9    21                             Watt
+    9    22               Bernard de Palissy
+    9    23                      Guglielmini
+    9    24               Duhamel du Monceau
+    9    25                         Saussure
+    9    26                          Coulomb
+    9    27                           Carnot
+    9    28                      Montgolfier
+   10     1                    Lopez de Vega
+   10     2                           Moreto
+   10     3                            Rojas
+   10     4                            Otway
+   10     5                          Lessing
+   10     6                           Goethe
+   10     7                         Calderon
+   10     8                            Tirso
+   10     9                           Vondel
+   10    10                           Racine
+   10    11                         Voltaire
+   10    12                       Metastasio
+   10    13                         Schiller
+   10    14                        Corneille
+   10    15                          Alarcon
+   10    16             Madame de Motteville
+   10    17                Madame de Sevigne
+   10    18                           Lesage
+   10    19                  Madame de Stael
+   10    20                         Fielding
+   10    21                          Moliere
+   10    22                        Pergolese
+   10    23                         Sacchini
+   10    24                            Gluck
+   10    25                        Beethoven
+   10    26                          Rossini
+   10    27                          Bellini
+   10    28                           Mozart
+   11     1                  Albertus Magnus
+   11     2                      Roger Bacon
+   11     3               Saint Bonneventura
+   11     4                            Ramus
+   11     5                        Montaigne
+   11     6                       Campenella
+   11     7             Saint Thomas Aquinas
+   11     8                           Hobbes
+   11     9                           Pascal
+   11    10                            Locke
+   11    11                     Vauvenargues
+   11    12                          Diderot
+   11    13                          Cabanis
+   11    14                       Lord Bacon
+   11    15                          Grotius
+   11    16                       Fontenelle
+   11    17                             Vico
+   11    18                            Feret
+   11    19                      Montesquieu
+   11    20                           Boffon
+   11    21                          Leibniz
+   11    22                        Robertson
+   11    23                       Adam Smith
+   11    24                             Kant
+   11    25                        Condorcet
+   11    26                Joseph de Maistre
+   11    27                            Hegel
+   11    28                             Hume
+   12     1                  Marie de Molina
+   12     2        Cosmo de Medici the Elder
+   12     3              Philippe de Comines
+   12     4             Isabella of Castille
+   12     5                        Charles V
+   12     6                         Henri IV
+   12     7                         Louis XI
+   12     8                        L'Hopital
+   12     9                       Barneveldt
+   12    10                Gustavus Adolphus
+   12    11                          De Witt
+   12    12                           Ruyter
+   12    13                      William III
+   12    14               William the Silent
+   12    15                          Ximenes
+   12    16                            Sully
+   12    17                          Mazarin
+   12    18                          Colbert
+   12    19                         D'Aranda
+   12    20                           Turgot
+   12    21                        Richelieu
+   12    22                           Sidney
+   12    23                         Franklin
+   12    24                       Washington
+   12    25                        Jefferson
+   12    26                          Bolivar
+   12    27                          Francia
+   12    28                         Cromwell
+   13     1                       Copernicus
+   13     2                           Kepler
+   13     3                         Huyghens
+   13     4                 James Bernouilli
+   13     5                          Bradley
+   13     6                            Volta
+   13     7                          Galileo
+   13     8                            Vieta
+   13     9                           Wallis
+   13    10                         Clairaut
+   13    11                            Euler
+   13    12                       D'Alembert
+   13    13                         Lagrange
+   13    14                           Newton
+   13    15                         Bergmann
+   13    16                        Priestley
+   13    17                        Cavendish
+   13    18                   Guyton Morveau
+   13    19                       Berthollet
+   13    20                        Berzelius
+   13    21                        Lavoisier
+   13    22                           Harvey
+   13    23                        Boerhaave
+   13    24                         Linnaeus
+   13    25                           Haller
+   13    26                          Lamarck
+   13    27                        Broussais
+   13    28                             Gall
+   14     1         Festival of All the Dead
+
+Leap year - 2000.
+Month   Day   Name
+-----   ---   ------------------------------
+
+    1     1                           Calmus
+    1     2                          Theseus
+    1     3                         Tiresias
+    1     4                          Ulysses
+    1     5                         Lycurgus
+    1     6                          Romulus
+    1     7                             Numa
+    1     8                        Semiramus
+    1     9                        Sesostris
+    1    10                             Menu
+    1    11                            Cyrus
+    1    12                        Zoroaster
+    1    13                           Ossian
+    1    14                           Buddah
+    1    15                            Fo Hi
+    1    16                          Lao Tze
+    1    17                         Meng Tze
+    1    18               Theocrats of Tibet
+    1    19               Theocrats of Japan
+    1    20                       Mano-Capac
+    1    21                       Tamehameha
+    1    22                           Joseph
+    1    23                           Samuel
+    1    24                            David
+    1    25                           Isaiah
+    1    26           Saint John the Baptist
+    1    27                Haroun-al-Raschid
+    1    28                      Abderrahman
+    2     1                           Hesiod
+    2     2                           Sappho
+    2     3                         Anacreon
+    2     4                           Pindar
+    2     5                        Euripides
+    2     6                           Longus
+    2     7                        Aeschylus
+    2     8                           Scopas
+    2     9                           Zeuxis
+    2    10                          Ictinus
+    2    11                       Praxiteles
+    2    12                         Lysippus
+    2    13                          Apelles
+    2    14                          Phidias
+    2    15                           Pilpay
+    2    16                          Plautus
+    2    17                         Menander
+    2    18                         Phaedrus
+    2    19                          Juvenal
+    2    20                           Lucian
+    2    21                     Aristophanes
+    2    22                           Ennius
+    2    23                        Lucretius
+    2    24                           Horace
+    2    25                         Tibullus
+    2    26                             Ovid
+    2    27                            Lucan
+    2    28                           Virgil
+    3     1                      Anaximander
+    3     2                       Anaximenes
+    3     3                       Heraclitus
+    3     4                       Anaxagoras
+    3     5                        Leucippus
+    3     6                        Herodotus
+    3     7                           Thales
+    3     8                            Solon
+    3     9                       Xenophanes
+    3    10                       Empodocles
+    3    11                       Thucydides
+    3    12                        Philolaus
+    3    13              Appolonius of Tyana
+    3    14                       Pythagoras
+    3    15                       Aristippus
+    3    16                      Antisthenes
+    3    17                             Zeno
+    3    18                Pliny the Younger
+    3    19                           Arrian
+    3    20                          Tacitus
+    3    21                         Socrates
+    3    22                       Xenocrates
+    3    23              Philo of Alexandria
+    3    24        Saint John the Evangelist
+    3    25                    Saint Irenaus
+    3    26      Saint Clement of Alexandria
+    3    27                       Tertullian
+    3    28                            Plato
+    4     1                     Theophrastus
+    4     2                       Herophilus
+    4     3                     Erasistratus
+    4     4                           Celsus
+    4     5                            Galen
+    4     6                        Averrhoes
+    4     7                      Hippocrates
+    4     8                           Euclid
+    4     9                        Aristaeus
+    4    10           Theodosius of Bithynia
+    4    11                        Clesibius
+    4    12                           Pappus
+    4    13                       Diophantus
+    4    14                       Apollonius
+    4    15                           Aratus
+    4    16                         Nearchus
+    4    17                          Berosus
+    4    18                        Sosigenes
+    4    19                          Ptolemy
+    4    20                      Nasir-Eddin
+    4    21                       Hipparchus
+    4    22                            Varro
+    4    23                        Columella
+    4    24                        Vitruvius
+    4    25                           Strabo
+    4    26                        Frontinus
+    4    27                         Plutarch
+    4    28                  Pliny the Elder
+    5     1                        Miltiades
+    5     2                         Leonidas
+    5     3                        Aristides
+    5     4                            Cimon
+    5     5                         Xenophon
+    5     6                      Epaminondas
+    5     7                     Themistocles
+    5     8                         Pericles
+    5     9                           Philip
+    5    10                      Demosthenes
+    5    11                    Ptolemy Lagus
+    5    12                      Philopoemen
+    5    13                         Polybius
+    5    14                        Alexander
+    5    15                    Junius Brutus
+    5    16                      Cincinnatus
+    5    17                          Regulus
+    5    18                         Hannibal
+    5    19                  Paulus Aemilius
+    5    20                      The Gracchi
+    5    21                           Scipio
+    5    22                         Maecenas
+    5    23                            Titus
+    5    24                            Nerra
+    5    25                  Marcus Aurelius
+    5    26                           Ulpian
+    5    27                           Aetius
+    5    28                           Trajan
+    6     1                      Saint James
+    6     2                    Saint Cyprian
+    6     3                  Saint Athansius
+    6     4                     Saint Jerome
+    6     5                    Saint Ambrose
+    6     6                     Saint Monica
+    6     7                  Saint Augustine
+    6     8                      Constantine
+    6     9                       Theodosius
+    6    10                      Saint Basil
+    6    11                          Marcian
+    6    12         Saint Genevieve of Paris
+    6    13          Saint Gregory the Great
+    6    14                       Hildebrand
+    6    15                    Saint Anthony
+    6    16                     Saint Austin
+    6    17                      Saint Bruno
+    6    18                     Saint Anselm
+    6    19                         Beatrice
+    6    20          Saint Benedict the Less
+    6    21                    Saint Bernard
+    6    22                  Ignatius Loyola
+    6    23               Frederick Borromeo
+    6    24              Catherine of Sienna
+    6    25                  Abbe de V. Epee
+    6    26                    Claude Fleury
+    6    27                       George Fox
+    6    28                          Bossuet
+    7     1              Theodoric the Great
+    7     2                           Pelayo
+    7     3                 Henry the Fowler
+    7     4                      Saint Henry
+    7     5                      La Vallette
+    7     6                    John Sobieski
+    7     7                           Alfred
+    7     8                   Charles Martel
+    7     9                          Tancred
+    7    10                          Saladin
+    7    11                           Marina
+    7    12               Sir Walter Raleigh
+    7    13                           Bayard
+    7    14                          Godfrey
+    7    15                           Leo IV
+    7    16                     Peter Damian
+    7    17                 Peter the Hermit
+    7    18                    Saint Eligius
+    7    19                           Becket
+    7    20                    Saint Dominic
+    7    21                     Innocent III
+    7    22                   Saint Clotilde
+    7    23        Saint Mathilda of Tuscany
+    7    24                 Matthew Corvinus
+    7    25       Saint Elizabeth of Hungary
+    7    26              Blanche of Castille
+    7    27                        Alfonso X
+    7    28                      Saint Louis
+    8     1                   The Troubadors
+    8     2                          Chaucer
+    8     3                            Swift
+    8     4                        Cervantes
+    8     5                            Burns
+    8     6                        Goldsmith
+    8     7                          Ariosto
+    8     8                           Titian
+    8     9                    Paul Veronese
+    8    10                        Rembrandt
+    8    11                          Lesueur
+    8    12                          Murillo
+    8    13                           Rubens
+    8    14                          Raphael
+    8    15                        Joinville
+    8    16                          Spenser
+    8    17            The Spanish Romancers
+    8    18                    Chateaubriand
+    8    19            James Fenimore Cooper
+    8    20                          Manzoni
+    8    21                            Tasso
+    8    22                         Petrarca
+    8    23      Louis of Granada and Bunyan
+    8    24                  Madame de Stael
+    8    25           Saint Francis of Sales
+    8    26                          Gessner
+    8    27       Elisa Mercoeur and Shelley
+    8    28                           Milton
+    9     1                          Chardin
+    9     2                          Gresham
+    9     3                         Magellan
+    9     4                           Briggs
+    9     5                         Delambre
+    9     6                           Tasman
+    9     7                         Columbus
+    9     8                Benvenuto Cellini
+    9     9                       Wheatstone
+    9    10                     Pierre Leroy
+    9    11                           Graham
+    9    12                         Jacquard
+    9    13                            Conte
+    9    14                        Vaucanson
+    9    15                       Torricelli
+    9    16                            Boyle
+    9    17                        Worcester
+    9    18                            Black
+    9    19                           Fulton
+    9    20                        Thilorier
+    9    21                             Watt
+    9    22               Bernard de Palissy
+    9    23                           Riquet
+    9    24                        Bourgelat
+    9    25                          Bouguer
+    9    26                            Borda
+    9    27                           Vauban
+    9    28                      Montgolfier
+   10     1                        Montalvan
+   10     2                Guillem de Castro
+   10     3                          Guevara
+   10     4                            Otway
+   10     5                          Lessing
+   10     6                           Goethe
+   10     7                         Calderon
+   10     8                            Tirso
+   10     9                           Vondel
+   10    10                           Racine
+   10    11                         Voltaire
+   10    12                          Alfieri
+   10    13                         Schiller
+   10    14                        Corneille
+   10    15                          Alarcon
+   10    16                    Madame Roland
+   10    17                     Lady Montagu
+   10    18                           Sterne
+   10    19                    Miss Edgworth
+   10    20                       Richardson
+   10    21                          Moliere
+   10    22                       Palestrina
+   10    23                           Gretry
+   10    24                            Lully
+   10    25                           Handel
+   10    26                            Weber
+   10    27                        Donizetti
+   10    28                           Mozart
+   11     1                John of Salisbury
+   11     2                    Raymond Lully
+   11     3                          Joachim
+   11     4                The Cardinal Cusa
+   11     5                          Erasmus
+   11     6                  Sir Thomas More
+   11     7             Saint Thomas Aquinas
+   11     8                          Spinoza
+   11     9                   Giordano Bruno
+   11    10                       Malbranche
+   11    11                Madame de Lambert
+   11    12                           Duclos
+   11    13                     George Leroy
+   11    14                       Lord Bacon
+   11    15                            Cujas
+   11    16                       Maupertuis
+   11    17                           Herder
+   11    18                      Winckelmann
+   11    19                      D'Aguesseau
+   11    20                             Oken
+   11    21                          Leibniz
+   11    22                           Gibbon
+   11    23                          Dunoyer
+   11    24                           Fichte
+   11    25                         Ferguson
+   11    26                           Bonald
+   11    27                   Sophie Germain
+   11    28                             Hume
+   12     1                  Marie de Molina
+   12     2        Cosmo de Medici the Elder
+   12     3                     Guicciardini
+   12     4             Isabella of Castille
+   12     5                         Sixtus V
+   12     6                         Henri IV
+   12     7                         Louis XI
+   12     8                        L'Hopital
+   12     9                       Barneveldt
+   12    10                Gustavus Adolphus
+   12    11                          De Witt
+   12    12                           Ruyter
+   12    13                      William III
+   12    14               William the Silent
+   12    15                          Ximenes
+   12    16                       Oxenstiern
+   12    17                          Wolpole
+   12    18                        Louis XIV
+   12    19                           Pombal
+   12    20                      Camponmanes
+   12    21                        Richelieu
+   12    22                          Lambert
+   12    23                          Hampden
+   12    24                        Kosciusko
+   12    25                          Madison
+   12    26             Toussaint L'Overture
+   12    27                          Francia
+   12    28                         Cromwell
+   13     1                      Tycho Brahe
+   13     2                           Halley
+   13     3                         Varignon
+   13     4                  John Bernouilli
+   13     5                            Romer
+   13     6                          Sauveur
+   13     7                          Galileo
+   13     8                         Harriott
+   13     9                           Fermat
+   13    10                          Poinsot
+   13    11                            Monge
+   13    12                Daniel Bernouilli
+   13    13                   Joseph Fourier
+   13    14                           Newton
+   13    15                          Scheele
+   13    16                             Davy
+   13    17                        Cavendish
+   13    18                         Geoffroy
+   13    19                       Berthollet
+   13    20                           Ritter
+   13    21                        Lavoisier
+   13    22         Charles Bell and Barthez
+   13    23                            Stahl
+   13    24               Bernard de Jussieu
+   13    25                      Vicq d'Azyr
+   13    26                       Blainville
+   13    27                         Margagni
+   13    28                             Gall
+   14     1         Festival of All the Dead
+   15     1           Festival of Holy Women
+
+Test 7. Test Julian Day # to date conversion function.
+                  Gregorian        Positivist
+Julian Day #   Year  Month Day   Year  Month Day
+------------   ----- ----- ---   ----- ----- ---
+
+   2299160.0    1582    10   4       0     0   0
+   2299161.0    1582    10  15    1582    10  26
+   2299162.0    1582    10  16    1582    10  27
+   2299163.0    1582    10  17    1582    10  28
+   2299164.0    1582    10  18    1582    11   1
+   2299165.0    1582    10  19    1582    11   2
+   2299166.0    1582    10  20    1582    11   3
+   2299167.0    1582    10  21    1582    11   4
+   2299168.0    1582    10  22    1582    11   5
+   2299169.0    1582    10  23    1582    11   6
+   2299170.0    1582    10  24    1582    11   7
+   2299171.0    1582    10  25    1582    11   8
+
+   2450084.0    1996     1   1    1996     1   1
+   2450085.0    1996     1   2    1996     1   2
+   2450086.0    1996     1   3    1996     1   3
+   2450087.0    1996     1   4    1996     1   4
+   2450088.0    1996     1   5    1996     1   5
+   2450089.0    1996     1   6    1996     1   6
+   2450090.0    1996     1   7    1996     1   7
+   2450091.0    1996     1   8    1996     1   8
+   2450092.0    1996     1   9    1996     1   9
+   2450093.0    1996     1  10    1996     1  10
+   2450094.0    1996     1  11    1996     1  11
+   2450095.0    1996     1  12    1996     1  12
+   2450096.0    1996     1  13    1996     1  13
+   2450097.0    1996     1  14    1996     1  14
+   2450098.0    1996     1  15    1996     1  15
+   2450099.0    1996     1  16    1996     1  16
+   2450100.0    1996     1  17    1996     1  17
+   2450101.0    1996     1  18    1996     1  18
+   2450102.0    1996     1  19    1996     1  19
+   2450103.0    1996     1  20    1996     1  20
+   2450104.0    1996     1  21    1996     1  21
+   2450105.0    1996     1  22    1996     1  22
+   2450106.0    1996     1  23    1996     1  23
+   2450107.0    1996     1  24    1996     1  24
+   2450108.0    1996     1  25    1996     1  25
+   2450109.0    1996     1  26    1996     1  26
+   2450110.0    1996     1  27    1996     1  27
+   2450111.0    1996     1  28    1996     1  28
+   2450112.0    1996     1  29    1996     2   1
+   2450113.0    1996     1  30    1996     2   2
+   2450114.0    1996     1  31    1996     2   3
+   2450115.0    1996     2   1    1996     2   4
+   2450116.0    1996     2   2    1996     2   5
+   2450117.0    1996     2   3    1996     2   6
+   2450118.0    1996     2   4    1996     2   7
+   2450119.0    1996     2   5    1996     2   8
+   2450120.0    1996     2   6    1996     2   9
+   2450121.0    1996     2   7    1996     2  10
+   2450122.0    1996     2   8    1996     2  11
+   2450123.0    1996     2   9    1996     2  12
+   2450124.0    1996     2  10    1996     2  13
+   2450125.0    1996     2  11    1996     2  14
+   2450126.0    1996     2  12    1996     2  15
+   2450127.0    1996     2  13    1996     2  16
+   2450128.0    1996     2  14    1996     2  17
+   2450129.0    1996     2  15    1996     2  18
+   2450130.0    1996     2  16    1996     2  19
+   2450131.0    1996     2  17    1996     2  20
+   2450132.0    1996     2  18    1996     2  21
+   2450133.0    1996     2  19    1996     2  22
+   2450134.0    1996     2  20    1996     2  23
+   2450135.0    1996     2  21    1996     2  24
+   2450136.0    1996     2  22    1996     2  25
+   2450137.0    1996     2  23    1996     2  26
+   2450138.0    1996     2  24    1996     2  27
+   2450139.0    1996     2  25    1996     2  28
+   2450140.0    1996     2  26    1996     3   1
+   2450141.0    1996     2  27    1996     3   2
+   2450142.0    1996     2  28    1996     3   3
+   2450143.0    1996     2  29    1996     3   4
+   2450144.0    1996     3   1    1996     3   5
+   2450145.0    1996     3   2    1996     3   6
+   2450146.0    1996     3   3    1996     3   7
+   2450147.0    1996     3   4    1996     3   8
+   2450148.0    1996     3   5    1996     3   9
+   2450149.0    1996     3   6    1996     3  10
+   2450150.0    1996     3   7    1996     3  11
+   2450151.0    1996     3   8    1996     3  12
+   2450152.0    1996     3   9    1996     3  13
+   2450153.0    1996     3  10    1996     3  14
+   2450154.0    1996     3  11    1996     3  15
+   2450155.0    1996     3  12    1996     3  16
+   2450156.0    1996     3  13    1996     3  17
+   2450157.0    1996     3  14    1996     3  18
+   2450158.0    1996     3  15    1996     3  19
+   2450159.0    1996     3  16    1996     3  20
+   2450160.0    1996     3  17    1996     3  21
+   2450161.0    1996     3  18    1996     3  22
+   2450162.0    1996     3  19    1996     3  23
+   2450163.0    1996     3  20    1996     3  24
+   2450164.0    1996     3  21    1996     3  25
+   2450165.0    1996     3  22    1996     3  26
+   2450166.0    1996     3  23    1996     3  27
+   2450167.0    1996     3  24    1996     3  28
+   2450168.0    1996     3  25    1996     4   1
+   2450169.0    1996     3  26    1996     4   2
+   2450170.0    1996     3  27    1996     4   3
+   2450171.0    1996     3  28    1996     4   4
+   2450172.0    1996     3  29    1996     4   5
+   2450173.0    1996     3  30    1996     4   6
+   2450174.0    1996     3  31    1996     4   7
+   2450175.0    1996     4   1    1996     4   8
+   2450176.0    1996     4   2    1996     4   9
+   2450177.0    1996     4   3    1996     4  10
+   2450178.0    1996     4   4    1996     4  11
+   2450179.0    1996     4   5    1996     4  12
+   2450180.0    1996     4   6    1996     4  13
+   2450181.0    1996     4   7    1996     4  14
+   2450182.0    1996     4   8    1996     4  15
+   2450183.0    1996     4   9    1996     4  16
+   2450184.0    1996     4  10    1996     4  17
+   2450185.0    1996     4  11    1996     4  18
+   2450186.0    1996     4  12    1996     4  19
+   2450187.0    1996     4  13    1996     4  20
+   2450188.0    1996     4  14    1996     4  21
+   2450189.0    1996     4  15    1996     4  22
+   2450190.0    1996     4  16    1996     4  23
+   2450191.0    1996     4  17    1996     4  24
+   2450192.0    1996     4  18    1996     4  25
+   2450193.0    1996     4  19    1996     4  26
+   2450194.0    1996     4  20    1996     4  27
+   2450195.0    1996     4  21    1996     4  28
+   2450196.0    1996     4  22    1996     5   1
+   2450197.0    1996     4  23    1996     5   2
+   2450198.0    1996     4  24    1996     5   3
+   2450199.0    1996     4  25    1996     5   4
+   2450200.0    1996     4  26    1996     5   5
+   2450201.0    1996     4  27    1996     5   6
+   2450202.0    1996     4  28    1996     5   7
+   2450203.0    1996     4  29    1996     5   8
+   2450204.0    1996     4  30    1996     5   9
+   2450205.0    1996     5   1    1996     5  10
+   2450206.0    1996     5   2    1996     5  11
+   2450207.0    1996     5   3    1996     5  12
+   2450208.0    1996     5   4    1996     5  13
+   2450209.0    1996     5   5    1996     5  14
+   2450210.0    1996     5   6    1996     5  15
+   2450211.0    1996     5   7    1996     5  16
+   2450212.0    1996     5   8    1996     5  17
+   2450213.0    1996     5   9    1996     5  18
+   2450214.0    1996     5  10    1996     5  19
+   2450215.0    1996     5  11    1996     5  20
+   2450216.0    1996     5  12    1996     5  21
+   2450217.0    1996     5  13    1996     5  22
+   2450218.0    1996     5  14    1996     5  23
+   2450219.0    1996     5  15    1996     5  24
+   2450220.0    1996     5  16    1996     5  25
+   2450221.0    1996     5  17    1996     5  26
+   2450222.0    1996     5  18    1996     5  27
+   2450223.0    1996     5  19    1996     5  28
+   2450224.0    1996     5  20    1996     6   1
+   2450225.0    1996     5  21    1996     6   2
+   2450226.0    1996     5  22    1996     6   3
+   2450227.0    1996     5  23    1996     6   4
+   2450228.0    1996     5  24    1996     6   5
+   2450229.0    1996     5  25    1996     6   6
+   2450230.0    1996     5  26    1996     6   7
+   2450231.0    1996     5  27    1996     6   8
+   2450232.0    1996     5  28    1996     6   9
+   2450233.0    1996     5  29    1996     6  10
+   2450234.0    1996     5  30    1996     6  11
+   2450235.0    1996     5  31    1996     6  12
+   2450236.0    1996     6   1    1996     6  13
+   2450237.0    1996     6   2    1996     6  14
+   2450238.0    1996     6   3    1996     6  15
+   2450239.0    1996     6   4    1996     6  16
+   2450240.0    1996     6   5    1996     6  17
+   2450241.0    1996     6   6    1996     6  18
+   2450242.0    1996     6   7    1996     6  19
+   2450243.0    1996     6   8    1996     6  20
+   2450244.0    1996     6   9    1996     6  21
+   2450245.0    1996     6  10    1996     6  22
+   2450246.0    1996     6  11    1996     6  23
+   2450247.0    1996     6  12    1996     6  24
+   2450248.0    1996     6  13    1996     6  25
+   2450249.0    1996     6  14    1996     6  26
+   2450250.0    1996     6  15    1996     6  27
+   2450251.0    1996     6  16    1996     6  28
+   2450252.0    1996     6  17    1996     7   1
+   2450253.0    1996     6  18    1996     7   2
+   2450254.0    1996     6  19    1996     7   3
+   2450255.0    1996     6  20    1996     7   4
+   2450256.0    1996     6  21    1996     7   5
+   2450257.0    1996     6  22    1996     7   6
+   2450258.0    1996     6  23    1996     7   7
+   2450259.0    1996     6  24    1996     7   8
+   2450260.0    1996     6  25    1996     7   9
+   2450261.0    1996     6  26    1996     7  10
+   2450262.0    1996     6  27    1996     7  11
+   2450263.0    1996     6  28    1996     7  12
+   2450264.0    1996     6  29    1996     7  13
+   2450265.0    1996     6  30    1996     7  14
+   2450266.0    1996     7   1    1996     7  15
+   2450267.0    1996     7   2    1996     7  16
+   2450268.0    1996     7   3    1996     7  17
+   2450269.0    1996     7   4    1996     7  18
+   2450270.0    1996     7   5    1996     7  19
+   2450271.0    1996     7   6    1996     7  20
+   2450272.0    1996     7   7    1996     7  21
+   2450273.0    1996     7   8    1996     7  22
+   2450274.0    1996     7   9    1996     7  23
+   2450275.0    1996     7  10    1996     7  24
+   2450276.0    1996     7  11    1996     7  25
+   2450277.0    1996     7  12    1996     7  26
+   2450278.0    1996     7  13    1996     7  27
+   2450279.0    1996     7  14    1996     7  28
+   2450280.0    1996     7  15    1996     8   1
+   2450281.0    1996     7  16    1996     8   2
+   2450282.0    1996     7  17    1996     8   3
+   2450283.0    1996     7  18    1996     8   4
+   2450284.0    1996     7  19    1996     8   5
+   2450285.0    1996     7  20    1996     8   6
+   2450286.0    1996     7  21    1996     8   7
+   2450287.0    1996     7  22    1996     8   8
+   2450288.0    1996     7  23    1996     8   9
+   2450289.0    1996     7  24    1996     8  10
+   2450290.0    1996     7  25    1996     8  11
+   2450291.0    1996     7  26    1996     8  12
+   2450292.0    1996     7  27    1996     8  13
+   2450293.0    1996     7  28    1996     8  14
+   2450294.0    1996     7  29    1996     8  15
+   2450295.0    1996     7  30    1996     8  16
+   2450296.0    1996     7  31    1996     8  17
+   2450297.0    1996     8   1    1996     8  18
+   2450298.0    1996     8   2    1996     8  19
+   2450299.0    1996     8   3    1996     8  20
+   2450300.0    1996     8   4    1996     8  21
+   2450301.0    1996     8   5    1996     8  22
+   2450302.0    1996     8   6    1996     8  23
+   2450303.0    1996     8   7    1996     8  24
+   2450304.0    1996     8   8    1996     8  25
+   2450305.0    1996     8   9    1996     8  26
+   2450306.0    1996     8  10    1996     8  27
+   2450307.0    1996     8  11    1996     8  28
+   2450308.0    1996     8  12    1996     9   1
+   2450309.0    1996     8  13    1996     9   2
+   2450310.0    1996     8  14    1996     9   3
+   2450311.0    1996     8  15    1996     9   4
+   2450312.0    1996     8  16    1996     9   5
+   2450313.0    1996     8  17    1996     9   6
+   2450314.0    1996     8  18    1996     9   7
+   2450315.0    1996     8  19    1996     9   8
+   2450316.0    1996     8  20    1996     9   9
+   2450317.0    1996     8  21    1996     9  10
+   2450318.0    1996     8  22    1996     9  11
+   2450319.0    1996     8  23    1996     9  12
+   2450320.0    1996     8  24    1996     9  13
+   2450321.0    1996     8  25    1996     9  14
+   2450322.0    1996     8  26    1996     9  15
+   2450323.0    1996     8  27    1996     9  16
+   2450324.0    1996     8  28    1996     9  17
+   2450325.0    1996     8  29    1996     9  18
+   2450326.0    1996     8  30    1996     9  19
+   2450327.0    1996     8  31    1996     9  20
+   2450328.0    1996     9   1    1996     9  21
+   2450329.0    1996     9   2    1996     9  22
+   2450330.0    1996     9   3    1996     9  23
+   2450331.0    1996     9   4    1996     9  24
+   2450332.0    1996     9   5    1996     9  25
+   2450333.0    1996     9   6    1996     9  26
+   2450334.0    1996     9   7    1996     9  27
+   2450335.0    1996     9   8    1996     9  28
+   2450336.0    1996     9   9    1996    10   1
+   2450337.0    1996     9  10    1996    10   2
+   2450338.0    1996     9  11    1996    10   3
+   2450339.0    1996     9  12    1996    10   4
+   2450340.0    1996     9  13    1996    10   5
+   2450341.0    1996     9  14    1996    10   6
+   2450342.0    1996     9  15    1996    10   7
+   2450343.0    1996     9  16    1996    10   8
+   2450344.0    1996     9  17    1996    10   9
+   2450345.0    1996     9  18    1996    10  10
+   2450346.0    1996     9  19    1996    10  11
+   2450347.0    1996     9  20    1996    10  12
+   2450348.0    1996     9  21    1996    10  13
+   2450349.0    1996     9  22    1996    10  14
+   2450350.0    1996     9  23    1996    10  15
+   2450351.0    1996     9  24    1996    10  16
+   2450352.0    1996     9  25    1996    10  17
+   2450353.0    1996     9  26    1996    10  18
+   2450354.0    1996     9  27    1996    10  19
+   2450355.0    1996     9  28    1996    10  20
+   2450356.0    1996     9  29    1996    10  21
+   2450357.0    1996     9  30    1996    10  22
+   2450358.0    1996    10   1    1996    10  23
+   2450359.0    1996    10   2    1996    10  24
+   2450360.0    1996    10   3    1996    10  25
+   2450361.0    1996    10   4    1996    10  26
+   2450362.0    1996    10   5    1996    10  27
+   2450363.0    1996    10   6    1996    10  28
+   2450364.0    1996    10   7    1996    11   1
+   2450365.0    1996    10   8    1996    11   2
+   2450366.0    1996    10   9    1996    11   3
+   2450367.0    1996    10  10    1996    11   4
+   2450368.0    1996    10  11    1996    11   5
+   2450369.0    1996    10  12    1996    11   6
+   2450370.0    1996    10  13    1996    11   7
+   2450371.0    1996    10  14    1996    11   8
+   2450372.0    1996    10  15    1996    11   9
+   2450373.0    1996    10  16    1996    11  10
+   2450374.0    1996    10  17    1996    11  11
+   2450375.0    1996    10  18    1996    11  12
+   2450376.0    1996    10  19    1996    11  13
+   2450377.0    1996    10  20    1996    11  14
+   2450378.0    1996    10  21    1996    11  15
+   2450379.0    1996    10  22    1996    11  16
+   2450380.0    1996    10  23    1996    11  17
+   2450381.0    1996    10  24    1996    11  18
+   2450382.0    1996    10  25    1996    11  19
+   2450383.0    1996    10  26    1996    11  20
+   2450384.0    1996    10  27    1996    11  21
+   2450385.0    1996    10  28    1996    11  22
+   2450386.0    1996    10  29    1996    11  23
+   2450387.0    1996    10  30    1996    11  24
+   2450388.0    1996    10  31    1996    11  25
+   2450389.0    1996    11   1    1996    11  26
+   2450390.0    1996    11   2    1996    11  27
+   2450391.0    1996    11   3    1996    11  28
+   2450392.0    1996    11   4    1996    12   1
+   2450393.0    1996    11   5    1996    12   2
+   2450394.0    1996    11   6    1996    12   3
+   2450395.0    1996    11   7    1996    12   4
+   2450396.0    1996    11   8    1996    12   5
+   2450397.0    1996    11   9    1996    12   6
+   2450398.0    1996    11  10    1996    12   7
+   2450399.0    1996    11  11    1996    12   8
+   2450400.0    1996    11  12    1996    12   9
+   2450401.0    1996    11  13    1996    12  10
+   2450402.0    1996    11  14    1996    12  11
+   2450403.0    1996    11  15    1996    12  12
+   2450404.0    1996    11  16    1996    12  13
+   2450405.0    1996    11  17    1996    12  14
+   2450406.0    1996    11  18    1996    12  15
+   2450407.0    1996    11  19    1996    12  16
+   2450408.0    1996    11  20    1996    12  17
+   2450409.0    1996    11  21    1996    12  18
+   2450410.0    1996    11  22    1996    12  19
+   2450411.0    1996    11  23    1996    12  20
+   2450412.0    1996    11  24    1996    12  21
+   2450413.0    1996    11  25    1996    12  22
+   2450414.0    1996    11  26    1996    12  23
+   2450415.0    1996    11  27    1996    12  24
+   2450416.0    1996    11  28    1996    12  25
+   2450417.0    1996    11  29    1996    12  26
+   2450418.0    1996    11  30    1996    12  27
+   2450419.0    1996    12   1    1996    12  28
+   2450420.0    1996    12   2    1996    13   1
+   2450421.0    1996    12   3    1996    13   2
+   2450422.0    1996    12   4    1996    13   3
+   2450423.0    1996    12   5    1996    13   4
+   2450424.0    1996    12   6    1996    13   5
+   2450425.0    1996    12   7    1996    13   6
+   2450426.0    1996    12   8    1996    13   7
+   2450427.0    1996    12   9    1996    13   8
+   2450428.0    1996    12  10    1996    13   9
+   2450429.0    1996    12  11    1996    13  10
+   2450430.0    1996    12  12    1996    13  11
+   2450431.0    1996    12  13    1996    13  12
+   2450432.0    1996    12  14    1996    13  13
+   2450433.0    1996    12  15    1996    13  14
+   2450434.0    1996    12  16    1996    13  15
+   2450435.0    1996    12  17    1996    13  16
+   2450436.0    1996    12  18    1996    13  17
+   2450437.0    1996    12  19    1996    13  18
+   2450438.0    1996    12  20    1996    13  19
+   2450439.0    1996    12  21    1996    13  20
+   2450440.0    1996    12  22    1996    13  21
+   2450441.0    1996    12  23    1996    13  22
+   2450442.0    1996    12  24    1996    13  23
+   2450443.0    1996    12  25    1996    13  24
+   2450444.0    1996    12  26    1996    13  25
+   2450445.0    1996    12  27    1996    13  26
+   2450446.0    1996    12  28    1996    13  27
+   2450447.0    1996    12  29    1996    13  28
+   2450448.0    1996    12  30    1996    14   1
+   2450449.0    1996    12  31    1996    15   1
+   2450450.0    1997     1   1    1997     1   1
+
+Test 8. Test date to Julian Day # conversion function.
+  Positivist                        Gregorian
+Year  Month Day   Julian Day #   Year  Month Day
+----- ----- ---   ------------   ----- ----- ---
+
+ 1582    10  25            0.0   -4712     1   1
+ 1582    10  26      2299161.0    1582    10  15
+ 1582    10  27      2299162.0    1582    10  16
+ 1582    10  28      2299163.0    1582    10  17
+ 1582    11   1      2299164.0    1582    10  18
+ 1582    11   2      2299165.0    1582    10  19
+ 1582    11   3      2299166.0    1582    10  20
+ 1582    11   4      2299167.0    1582    10  21
+ 1582    11   5      2299168.0    1582    10  22
+ 1582    11   6      2299169.0    1582    10  23
+ 1582    11   7      2299170.0    1582    10  24
+ 1582    11   8      2299171.0    1582    10  25
+ 1582    11   9      2299172.0    1582    10  26
+
+ 1996     1   1      2450084.0    1996     1   1
+ 1996     1   2      2450085.0    1996     1   2
+ 1996     1   3      2450086.0    1996     1   3
+ 1996     1   4      2450087.0    1996     1   4
+ 1996     1   5      2450088.0    1996     1   5
+ 1996     1   6      2450089.0    1996     1   6
+ 1996     1   7      2450090.0    1996     1   7
+ 1996     1   8      2450091.0    1996     1   8
+ 1996     1   9      2450092.0    1996     1   9
+ 1996     1  10      2450093.0    1996     1  10
+ 1996     1  11      2450094.0    1996     1  11
+ 1996     1  12      2450095.0    1996     1  12
+ 1996     1  13      2450096.0    1996     1  13
+ 1996     1  14      2450097.0    1996     1  14
+ 1996     1  15      2450098.0    1996     1  15
+ 1996     1  16      2450099.0    1996     1  16
+ 1996     1  17      2450100.0    1996     1  17
+ 1996     1  18      2450101.0    1996     1  18
+ 1996     1  19      2450102.0    1996     1  19
+ 1996     1  20      2450103.0    1996     1  20
+ 1996     1  21      2450104.0    1996     1  21
+ 1996     1  22      2450105.0    1996     1  22
+ 1996     1  23      2450106.0    1996     1  23
+ 1996     1  24      2450107.0    1996     1  24
+ 1996     1  25      2450108.0    1996     1  25
+ 1996     1  26      2450109.0    1996     1  26
+ 1996     1  27      2450110.0    1996     1  27
+ 1996     1  28      2450111.0    1996     1  28
+ 1996     2   1      2450112.0    1996     1  29
+ 1996     2   2      2450113.0    1996     1  30
+ 1996     2   3      2450114.0    1996     1  31
+ 1996     2   4      2450115.0    1996     2   1
+ 1996     2   5      2450116.0    1996     2   2
+ 1996     2   6      2450117.0    1996     2   3
+ 1996     2   7      2450118.0    1996     2   4
+ 1996     2   8      2450119.0    1996     2   5
+ 1996     2   9      2450120.0    1996     2   6
+ 1996     2  10      2450121.0    1996     2   7
+ 1996     2  11      2450122.0    1996     2   8
+ 1996     2  12      2450123.0    1996     2   9
+ 1996     2  13      2450124.0    1996     2  10
+ 1996     2  14      2450125.0    1996     2  11
+ 1996     2  15      2450126.0    1996     2  12
+ 1996     2  16      2450127.0    1996     2  13
+ 1996     2  17      2450128.0    1996     2  14
+ 1996     2  18      2450129.0    1996     2  15
+ 1996     2  19      2450130.0    1996     2  16
+ 1996     2  20      2450131.0    1996     2  17
+ 1996     2  21      2450132.0    1996     2  18
+ 1996     2  22      2450133.0    1996     2  19
+ 1996     2  23      2450134.0    1996     2  20
+ 1996     2  24      2450135.0    1996     2  21
+ 1996     2  25      2450136.0    1996     2  22
+ 1996     2  26      2450137.0    1996     2  23
+ 1996     2  27      2450138.0    1996     2  24
+ 1996     2  28      2450139.0    1996     2  25
+ 1996     3   1      2450140.0    1996     2  26
+ 1996     3   2      2450141.0    1996     2  27
+ 1996     3   3      2450142.0    1996     2  28
+ 1996     3   4      2450143.0    1996     2  29
+ 1996     3   5      2450144.0    1996     3   1
+ 1996     3   6      2450145.0    1996     3   2
+ 1996     3   7      2450146.0    1996     3   3
+ 1996     3   8      2450147.0    1996     3   4
+ 1996     3   9      2450148.0    1996     3   5
+ 1996     3  10      2450149.0    1996     3   6
+ 1996     3  11      2450150.0    1996     3   7
+ 1996     3  12      2450151.0    1996     3   8
+ 1996     3  13      2450152.0    1996     3   9
+ 1996     3  14      2450153.0    1996     3  10
+ 1996     3  15      2450154.0    1996     3  11
+ 1996     3  16      2450155.0    1996     3  12
+ 1996     3  17      2450156.0    1996     3  13
+ 1996     3  18      2450157.0    1996     3  14
+ 1996     3  19      2450158.0    1996     3  15
+ 1996     3  20      2450159.0    1996     3  16
+ 1996     3  21      2450160.0    1996     3  17
+ 1996     3  22      2450161.0    1996     3  18
+ 1996     3  23      2450162.0    1996     3  19
+ 1996     3  24      2450163.0    1996     3  20
+ 1996     3  25      2450164.0    1996     3  21
+ 1996     3  26      2450165.0    1996     3  22
+ 1996     3  27      2450166.0    1996     3  23
+ 1996     3  28      2450167.0    1996     3  24
+ 1996     4   1      2450168.0    1996     3  25
+ 1996     4   2      2450169.0    1996     3  26
+ 1996     4   3      2450170.0    1996     3  27
+ 1996     4   4      2450171.0    1996     3  28
+ 1996     4   5      2450172.0    1996     3  29
+ 1996     4   6      2450173.0    1996     3  30
+ 1996     4   7      2450174.0    1996     3  31
+ 1996     4   8      2450175.0    1996     4   1
+ 1996     4   9      2450176.0    1996     4   2
+ 1996     4  10      2450177.0    1996     4   3
+ 1996     4  11      2450178.0    1996     4   4
+ 1996     4  12      2450179.0    1996     4   5
+ 1996     4  13      2450180.0    1996     4   6
+ 1996     4  14      2450181.0    1996     4   7
+ 1996     4  15      2450182.0    1996     4   8
+ 1996     4  16      2450183.0    1996     4   9
+ 1996     4  17      2450184.0    1996     4  10
+ 1996     4  18      2450185.0    1996     4  11
+ 1996     4  19      2450186.0    1996     4  12
+ 1996     4  20      2450187.0    1996     4  13
+ 1996     4  21      2450188.0    1996     4  14
+ 1996     4  22      2450189.0    1996     4  15
+ 1996     4  23      2450190.0    1996     4  16
+ 1996     4  24      2450191.0    1996     4  17
+ 1996     4  25      2450192.0    1996     4  18
+ 1996     4  26      2450193.0    1996     4  19
+ 1996     4  27      2450194.0    1996     4  20
+ 1996     4  28      2450195.0    1996     4  21
+ 1996     5   1      2450196.0    1996     4  22
+ 1996     5   2      2450197.0    1996     4  23
+ 1996     5   3      2450198.0    1996     4  24
+ 1996     5   4      2450199.0    1996     4  25
+ 1996     5   5      2450200.0    1996     4  26
+ 1996     5   6      2450201.0    1996     4  27
+ 1996     5   7      2450202.0    1996     4  28
+ 1996     5   8      2450203.0    1996     4  29
+ 1996     5   9      2450204.0    1996     4  30
+ 1996     5  10      2450205.0    1996     5   1
+ 1996     5  11      2450206.0    1996     5   2
+ 1996     5  12      2450207.0    1996     5   3
+ 1996     5  13      2450208.0    1996     5   4
+ 1996     5  14      2450209.0    1996     5   5
+ 1996     5  15      2450210.0    1996     5   6
+ 1996     5  16      2450211.0    1996     5   7
+ 1996     5  17      2450212.0    1996     5   8
+ 1996     5  18      2450213.0    1996     5   9
+ 1996     5  19      2450214.0    1996     5  10
+ 1996     5  20      2450215.0    1996     5  11
+ 1996     5  21      2450216.0    1996     5  12
+ 1996     5  22      2450217.0    1996     5  13
+ 1996     5  23      2450218.0    1996     5  14
+ 1996     5  24      2450219.0    1996     5  15
+ 1996     5  25      2450220.0    1996     5  16
+ 1996     5  26      2450221.0    1996     5  17
+ 1996     5  27      2450222.0    1996     5  18
+ 1996     5  28      2450223.0    1996     5  19
+ 1996     6   1      2450224.0    1996     5  20
+ 1996     6   2      2450225.0    1996     5  21
+ 1996     6   3      2450226.0    1996     5  22
+ 1996     6   4      2450227.0    1996     5  23
+ 1996     6   5      2450228.0    1996     5  24
+ 1996     6   6      2450229.0    1996     5  25
+ 1996     6   7      2450230.0    1996     5  26
+ 1996     6   8      2450231.0    1996     5  27
+ 1996     6   9      2450232.0    1996     5  28
+ 1996     6  10      2450233.0    1996     5  29
+ 1996     6  11      2450234.0    1996     5  30
+ 1996     6  12      2450235.0    1996     5  31
+ 1996     6  13      2450236.0    1996     6   1
+ 1996     6  14      2450237.0    1996     6   2
+ 1996     6  15      2450238.0    1996     6   3
+ 1996     6  16      2450239.0    1996     6   4
+ 1996     6  17      2450240.0    1996     6   5
+ 1996     6  18      2450241.0    1996     6   6
+ 1996     6  19      2450242.0    1996     6   7
+ 1996     6  20      2450243.0    1996     6   8
+ 1996     6  21      2450244.0    1996     6   9
+ 1996     6  22      2450245.0    1996     6  10
+ 1996     6  23      2450246.0    1996     6  11
+ 1996     6  24      2450247.0    1996     6  12
+ 1996     6  25      2450248.0    1996     6  13
+ 1996     6  26      2450249.0    1996     6  14
+ 1996     6  27      2450250.0    1996     6  15
+ 1996     6  28      2450251.0    1996     6  16
+ 1996     7   1      2450252.0    1996     6  17
+ 1996     7   2      2450253.0    1996     6  18
+ 1996     7   3      2450254.0    1996     6  19
+ 1996     7   4      2450255.0    1996     6  20
+ 1996     7   5      2450256.0    1996     6  21
+ 1996     7   6      2450257.0    1996     6  22
+ 1996     7   7      2450258.0    1996     6  23
+ 1996     7   8      2450259.0    1996     6  24
+ 1996     7   9      2450260.0    1996     6  25
+ 1996     7  10      2450261.0    1996     6  26
+ 1996     7  11      2450262.0    1996     6  27
+ 1996     7  12      2450263.0    1996     6  28
+ 1996     7  13      2450264.0    1996     6  29
+ 1996     7  14      2450265.0    1996     6  30
+ 1996     7  15      2450266.0    1996     7   1
+ 1996     7  16      2450267.0    1996     7   2
+ 1996     7  17      2450268.0    1996     7   3
+ 1996     7  18      2450269.0    1996     7   4
+ 1996     7  19      2450270.0    1996     7   5
+ 1996     7  20      2450271.0    1996     7   6
+ 1996     7  21      2450272.0    1996     7   7
+ 1996     7  22      2450273.0    1996     7   8
+ 1996     7  23      2450274.0    1996     7   9
+ 1996     7  24      2450275.0    1996     7  10
+ 1996     7  25      2450276.0    1996     7  11
+ 1996     7  26      2450277.0    1996     7  12
+ 1996     7  27      2450278.0    1996     7  13
+ 1996     7  28      2450279.0    1996     7  14
+ 1996     8   1      2450280.0    1996     7  15
+ 1996     8   2      2450281.0    1996     7  16
+ 1996     8   3      2450282.0    1996     7  17
+ 1996     8   4      2450283.0    1996     7  18
+ 1996     8   5      2450284.0    1996     7  19
+ 1996     8   6      2450285.0    1996     7  20
+ 1996     8   7      2450286.0    1996     7  21
+ 1996     8   8      2450287.0    1996     7  22
+ 1996     8   9      2450288.0    1996     7  23
+ 1996     8  10      2450289.0    1996     7  24
+ 1996     8  11      2450290.0    1996     7  25
+ 1996     8  12      2450291.0    1996     7  26
+ 1996     8  13      2450292.0    1996     7  27
+ 1996     8  14      2450293.0    1996     7  28
+ 1996     8  15      2450294.0    1996     7  29
+ 1996     8  16      2450295.0    1996     7  30
+ 1996     8  17      2450296.0    1996     7  31
+ 1996     8  18      2450297.0    1996     8   1
+ 1996     8  19      2450298.0    1996     8   2
+ 1996     8  20      2450299.0    1996     8   3
+ 1996     8  21      2450300.0    1996     8   4
+ 1996     8  22      2450301.0    1996     8   5
+ 1996     8  23      2450302.0    1996     8   6
+ 1996     8  24      2450303.0    1996     8   7
+ 1996     8  25      2450304.0    1996     8   8
+ 1996     8  26      2450305.0    1996     8   9
+ 1996     8  27      2450306.0    1996     8  10
+ 1996     8  28      2450307.0    1996     8  11
+ 1996     9   1      2450308.0    1996     8  12
+ 1996     9   2      2450309.0    1996     8  13
+ 1996     9   3      2450310.0    1996     8  14
+ 1996     9   4      2450311.0    1996     8  15
+ 1996     9   5      2450312.0    1996     8  16
+ 1996     9   6      2450313.0    1996     8  17
+ 1996     9   7      2450314.0    1996     8  18
+ 1996     9   8      2450315.0    1996     8  19
+ 1996     9   9      2450316.0    1996     8  20
+ 1996     9  10      2450317.0    1996     8  21
+ 1996     9  11      2450318.0    1996     8  22
+ 1996     9  12      2450319.0    1996     8  23
+ 1996     9  13      2450320.0    1996     8  24
+ 1996     9  14      2450321.0    1996     8  25
+ 1996     9  15      2450322.0    1996     8  26
+ 1996     9  16      2450323.0    1996     8  27
+ 1996     9  17      2450324.0    1996     8  28
+ 1996     9  18      2450325.0    1996     8  29
+ 1996     9  19      2450326.0    1996     8  30
+ 1996     9  20      2450327.0    1996     8  31
+ 1996     9  21      2450328.0    1996     9   1
+ 1996     9  22      2450329.0    1996     9   2
+ 1996     9  23      2450330.0    1996     9   3
+ 1996     9  24      2450331.0    1996     9   4
+ 1996     9  25      2450332.0    1996     9   5
+ 1996     9  26      2450333.0    1996     9   6
+ 1996     9  27      2450334.0    1996     9   7
+ 1996     9  28      2450335.0    1996     9   8
+ 1996    10   1      2450336.0    1996     9   9
+ 1996    10   2      2450337.0    1996     9  10
+ 1996    10   3      2450338.0    1996     9  11
+ 1996    10   4      2450339.0    1996     9  12
+ 1996    10   5      2450340.0    1996     9  13
+ 1996    10   6      2450341.0    1996     9  14
+ 1996    10   7      2450342.0    1996     9  15
+ 1996    10   8      2450343.0    1996     9  16
+ 1996    10   9      2450344.0    1996     9  17
+ 1996    10  10      2450345.0    1996     9  18
+ 1996    10  11      2450346.0    1996     9  19
+ 1996    10  12      2450347.0    1996     9  20
+ 1996    10  13      2450348.0    1996     9  21
+ 1996    10  14      2450349.0    1996     9  22
+ 1996    10  15      2450350.0    1996     9  23
+ 1996    10  16      2450351.0    1996     9  24
+ 1996    10  17      2450352.0    1996     9  25
+ 1996    10  18      2450353.0    1996     9  26
+ 1996    10  19      2450354.0    1996     9  27
+ 1996    10  20      2450355.0    1996     9  28
+ 1996    10  21      2450356.0    1996     9  29
+ 1996    10  22      2450357.0    1996     9  30
+ 1996    10  23      2450358.0    1996    10   1
+ 1996    10  24      2450359.0    1996    10   2
+ 1996    10  25      2450360.0    1996    10   3
+ 1996    10  26      2450361.0    1996    10   4
+ 1996    10  27      2450362.0    1996    10   5
+ 1996    10  28      2450363.0    1996    10   6
+ 1996    11   1      2450364.0    1996    10   7
+ 1996    11   2      2450365.0    1996    10   8
+ 1996    11   3      2450366.0    1996    10   9
+ 1996    11   4      2450367.0    1996    10  10
+ 1996    11   5      2450368.0    1996    10  11
+ 1996    11   6      2450369.0    1996    10  12
+ 1996    11   7      2450370.0    1996    10  13
+ 1996    11   8      2450371.0    1996    10  14
+ 1996    11   9      2450372.0    1996    10  15
+ 1996    11  10      2450373.0    1996    10  16
+ 1996    11  11      2450374.0    1996    10  17
+ 1996    11  12      2450375.0    1996    10  18
+ 1996    11  13      2450376.0    1996    10  19
+ 1996    11  14      2450377.0    1996    10  20
+ 1996    11  15      2450378.0    1996    10  21
+ 1996    11  16      2450379.0    1996    10  22
+ 1996    11  17      2450380.0    1996    10  23
+ 1996    11  18      2450381.0    1996    10  24
+ 1996    11  19      2450382.0    1996    10  25
+ 1996    11  20      2450383.0    1996    10  26
+ 1996    11  21      2450384.0    1996    10  27
+ 1996    11  22      2450385.0    1996    10  28
+ 1996    11  23      2450386.0    1996    10  29
+ 1996    11  24      2450387.0    1996    10  30
+ 1996    11  25      2450388.0    1996    10  31
+ 1996    11  26      2450389.0    1996    11   1
+ 1996    11  27      2450390.0    1996    11   2
+ 1996    11  28      2450391.0    1996    11   3
+ 1996    12   1      2450392.0    1996    11   4
+ 1996    12   2      2450393.0    1996    11   5
+ 1996    12   3      2450394.0    1996    11   6
+ 1996    12   4      2450395.0    1996    11   7
+ 1996    12   5      2450396.0    1996    11   8
+ 1996    12   6      2450397.0    1996    11   9
+ 1996    12   7      2450398.0    1996    11  10
+ 1996    12   8      2450399.0    1996    11  11
+ 1996    12   9      2450400.0    1996    11  12
+ 1996    12  10      2450401.0    1996    11  13
+ 1996    12  11      2450402.0    1996    11  14
+ 1996    12  12      2450403.0    1996    11  15
+ 1996    12  13      2450404.0    1996    11  16
+ 1996    12  14      2450405.0    1996    11  17
+ 1996    12  15      2450406.0    1996    11  18
+ 1996    12  16      2450407.0    1996    11  19
+ 1996    12  17      2450408.0    1996    11  20
+ 1996    12  18      2450409.0    1996    11  21
+ 1996    12  19      2450410.0    1996    11  22
+ 1996    12  20      2450411.0    1996    11  23
+ 1996    12  21      2450412.0    1996    11  24
+ 1996    12  22      2450413.0    1996    11  25
+ 1996    12  23      2450414.0    1996    11  26
+ 1996    12  24      2450415.0    1996    11  27
+ 1996    12  25      2450416.0    1996    11  28
+ 1996    12  26      2450417.0    1996    11  29
+ 1996    12  27      2450418.0    1996    11  30
+ 1996    12  28      2450419.0    1996    12   1
+ 1996    13   1      2450420.0    1996    12   2
+ 1996    13   2      2450421.0    1996    12   3
+ 1996    13   3      2450422.0    1996    12   4
+ 1996    13   4      2450423.0    1996    12   5
+ 1996    13   5      2450424.0    1996    12   6
+ 1996    13   6      2450425.0    1996    12   7
+ 1996    13   7      2450426.0    1996    12   8
+ 1996    13   8      2450427.0    1996    12   9
+ 1996    13   9      2450428.0    1996    12  10
+ 1996    13  10      2450429.0    1996    12  11
+ 1996    13  11      2450430.0    1996    12  12
+ 1996    13  12      2450431.0    1996    12  13
+ 1996    13  13      2450432.0    1996    12  14
+ 1996    13  14      2450433.0    1996    12  15
+ 1996    13  15      2450434.0    1996    12  16
+ 1996    13  16      2450435.0    1996    12  17
+ 1996    13  17      2450436.0    1996    12  18
+ 1996    13  18      2450437.0    1996    12  19
+ 1996    13  19      2450438.0    1996    12  20
+ 1996    13  20      2450439.0    1996    12  21
+ 1996    13  21      2450440.0    1996    12  22
+ 1996    13  22      2450441.0    1996    12  23
+ 1996    13  23      2450442.0    1996    12  24
+ 1996    13  24      2450443.0    1996    12  25
+ 1996    13  25      2450444.0    1996    12  26
+ 1996    13  26      2450445.0    1996    12  27
+ 1996    13  27      2450446.0    1996    12  28
+ 1996    13  28      2450447.0    1996    12  29
+ 1996    14   1      2450448.0    1996    12  30
+ 1996    15   1      2450449.0    1996    12  31
+ 1997     1   1      2450450.0    1997     1   1
+
+End of tests of basic functions for Positivist calendar.

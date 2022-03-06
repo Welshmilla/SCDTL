@@ -1,0 +1,116 @@
+1. Test last year All Soul's Day moved to 3 November.
+
+             Today :   07 AUG 1995      Monday
+         Last time :   03 NOV 1986      Monday
+
+2. Test next year All Soul's Day moves to 3 November.
+
+         Next time :   03 NOV 1997      Monday
+
+3. Test dates of All Soul's Day in the 20th century.
+
+       Day Name           Date       Day of week
+--------------------   -----------   -----------
+
+        All Soul Day   02 NOV 1901    Saturday
+        All Soul Day   03 NOV 1902      Monday
+        All Soul Day   02 NOV 1903      Monday
+        All Soul Day   02 NOV 1904   Wednesday
+        All Soul Day   02 NOV 1905    Thursday
+        All Soul Day   02 NOV 1906      Friday
+        All Soul Day   02 NOV 1907    Saturday
+        All Soul Day   02 NOV 1908      Monday
+        All Soul Day   02 NOV 1909     Tuesday
+        All Soul Day   02 NOV 1910   Wednesday
+        All Soul Day   02 NOV 1911    Thursday
+        All Soul Day   02 NOV 1912    Saturday
+        All Soul Day   03 NOV 1913      Monday
+        All Soul Day   02 NOV 1914      Monday
+        All Soul Day   02 NOV 1915     Tuesday
+        All Soul Day   02 NOV 1916    Thursday
+        All Soul Day   02 NOV 1917      Friday
+        All Soul Day   02 NOV 1918    Saturday
+        All Soul Day   03 NOV 1919      Monday
+        All Soul Day   02 NOV 1920     Tuesday
+        All Soul Day   02 NOV 1921   Wednesday
+        All Soul Day   02 NOV 1922    Thursday
+        All Soul Day   02 NOV 1923      Friday
+        All Soul Day   03 NOV 1924      Monday
+        All Soul Day   02 NOV 1925      Monday
+        All Soul Day   02 NOV 1926     Tuesday
+        All Soul Day   02 NOV 1927   Wednesday
+        All Soul Day   02 NOV 1928      Friday
+        All Soul Day   02 NOV 1929    Saturday
+        All Soul Day   03 NOV 1930      Monday
+        All Soul Day   02 NOV 1931      Monday
+        All Soul Day   02 NOV 1932   Wednesday
+        All Soul Day   02 NOV 1933    Thursday
+        All Soul Day   02 NOV 1934      Friday
+        All Soul Day   02 NOV 1935    Saturday
+        All Soul Day   02 NOV 1936      Monday
+        All Soul Day   02 NOV 1937     Tuesday
+        All Soul Day   02 NOV 1938   Wednesday
+        All Soul Day   02 NOV 1939    Thursday
+        All Soul Day   02 NOV 1940    Saturday
+        All Soul Day   03 NOV 1941      Monday
+        All Soul Day   02 NOV 1942      Monday
+        All Soul Day   02 NOV 1943     Tuesday
+        All Soul Day   02 NOV 1944    Thursday
+        All Soul Day   02 NOV 1945      Friday
+        All Soul Day   02 NOV 1946    Saturday
+        All Soul Day   03 NOV 1947      Monday
+        All Soul Day   02 NOV 1948     Tuesday
+        All Soul Day   02 NOV 1949   Wednesday
+        All Soul Day   02 NOV 1950    Thursday
+        All Soul Day   02 NOV 1951      Friday
+        All Soul Day   03 NOV 1952      Monday
+        All Soul Day   02 NOV 1953      Monday
+        All Soul Day   02 NOV 1954     Tuesday
+        All Soul Day   02 NOV 1955   Wednesday
+        All Soul Day   02 NOV 1956      Friday
+        All Soul Day   02 NOV 1957    Saturday
+        All Soul Day   03 NOV 1958      Monday
+        All Soul Day   02 NOV 1959      Monday
+        All Soul Day   02 NOV 1960   Wednesday
+        All Soul Day   02 NOV 1961    Thursday
+        All Soul Day   02 NOV 1962      Friday
+        All Soul Day   02 NOV 1963    Saturday
+        All Soul Day   02 NOV 1964      Monday
+        All Soul Day   02 NOV 1965     Tuesday
+        All Soul Day   02 NOV 1966   Wednesday
+        All Soul Day   02 NOV 1967    Thursday
+        All Soul Day   02 NOV 1968    Saturday
+        All Soul Day   03 NOV 1969      Monday
+        All Soul Day   02 NOV 1970      Monday
+        All Soul Day   02 NOV 1971     Tuesday
+        All Soul Day   02 NOV 1972    Thursday
+        All Soul Day   02 NOV 1973      Friday
+        All Soul Day   02 NOV 1974    Saturday
+        All Soul Day   03 NOV 1975      Monday
+        All Soul Day   02 NOV 1976     Tuesday
+        All Soul Day   02 NOV 1977   Wednesday
+        All Soul Day   02 NOV 1978    Thursday
+        All Soul Day   02 NOV 1979      Friday
+        All Soul Day   03 NOV 1980      Monday
+        All Soul Day   02 NOV 1981      Monday
+        All Soul Day   02 NOV 1982     Tuesday
+        All Soul Day   02 NOV 1983   Wednesday
+        All Soul Day   02 NOV 1984      Friday
+        All Soul Day   02 NOV 1985    Saturday
+        All Soul Day   03 NOV 1986      Monday
+        All Soul Day   02 NOV 1987      Monday
+        All Soul Day   02 NOV 1988   Wednesday
+        All Soul Day   02 NOV 1989    Thursday
+        All Soul Day   02 NOV 1990      Friday
+        All Soul Day   02 NOV 1991    Saturday
+        All Soul Day   02 NOV 1992      Monday
+        All Soul Day   02 NOV 1993     Tuesday
+        All Soul Day   02 NOV 1994   Wednesday
+        All Soul Day   02 NOV 1995    Thursday
+        All Soul Day   02 NOV 1996    Saturday
+        All Soul Day   03 NOV 1997      Monday
+        All Soul Day   02 NOV 1998      Monday
+        All Soul Day   02 NOV 1999     Tuesday
+        All Soul Day   02 NOV 2000    Thursday
+
+End of test of All Soul Day.

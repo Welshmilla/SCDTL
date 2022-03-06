@@ -1,0 +1,14 @@
+Demo of ISO week number routine.
+     Statistics on week number for 01 January for
+     the dates A.D. 1601 to A.D. 2000.
+
+Number of years with 01 January in week.
+
+Week 1  :  228
+Week 52 :  101
+Week 53 :   71
+Unknown :    0
+          ----
+Total   :  400
+
+End of ISO week number statistics demo.

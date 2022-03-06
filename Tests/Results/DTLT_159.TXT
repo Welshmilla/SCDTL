@@ -1,0 +1,132 @@
+Some Gregorian calendar cycles.
+
+Test 1. Determine the magic numbers within one century.
+
+Elapsed      Day      Magic
+ Quads    Remainder   Number
+-------   ---------   ------
+
+      0           0        0
+      1         366     1827
+      1         730     2191
+      2        1096     4018
+      4         365     6209
+      5         731     8036
+      5        1095     8400
+      7           0    10227
+      8         366    12054
+      8         730    12418
+      9        1096    14245
+     11         365    16436
+     12         731    18263
+     12        1095    18627
+     14           0    20454
+     15         366    22281
+     15         730    22645
+     16        1096    24472
+     18         365    26663
+     19         731    28490
+     19        1095    28854
+     21           0    30681
+     22         366    32508
+     22         730    32872
+     23        1096    34699
+
+Test 2. Birth and death of one 50-year cycle, by years.
+-------Source----------   ---------Target--------    DOW 
+    Date         DOW          Date         DOW      Match
+-----------   ---------   -----------   ---------   -----
+
+01 JAN 1799     Tuesday   01 JAN 1849      Monday    No
+01 JAN 1803    Saturday   01 JAN 1853    Saturday    Yes
+01 JAN 1807    Thursday   01 JAN 1857    Thursday    Yes
+01 JAN 1811     Tuesday   01 JAN 1861     Tuesday    Yes
+01 JAN 1815      Sunday   01 JAN 1865      Sunday    Yes
+01 JAN 1819      Friday   01 JAN 1869      Friday    Yes
+01 JAN 1823   Wednesday   01 JAN 1873   Wednesday    Yes
+01 JAN 1827      Monday   01 JAN 1877      Monday    Yes
+01 JAN 1831    Saturday   01 JAN 1881    Saturday    Yes
+01 JAN 1835    Thursday   01 JAN 1885    Thursday    Yes
+01 JAN 1839     Tuesday   01 JAN 1889     Tuesday    Yes
+01 JAN 1843      Sunday   01 JAN 1893      Sunday    Yes
+01 JAN 1847      Friday   01 JAN 1897      Friday    Yes
+01 JAN 1851   Wednesday   01 JAN 1901     Tuesday    No
+
+Test 3. Same cycle, showing day difference.
+----Source-------   -----Target------       Day
+    Date      DOW      Date       DOW   Difference
+-----------   ---   -----------   ---   ----------
+
+01 JAN 1799   Tue   01 JAN 1849   Mon      18262.0
+01 JAN 1803   Sat   01 JAN 1853   Sat      18263.0
+01 JAN 1807   Thu   01 JAN 1857   Thu      18263.0
+01 JAN 1811   Tue   01 JAN 1861   Tue      18263.0
+01 JAN 1815   Sun   01 JAN 1865   Sun      18263.0
+01 JAN 1819   Fri   01 JAN 1869   Fri      18263.0
+01 JAN 1823   Wed   01 JAN 1873   Wed      18263.0
+01 JAN 1827   Mon   01 JAN 1877   Mon      18263.0
+01 JAN 1831   Sat   01 JAN 1881   Sat      18263.0
+01 JAN 1835   Thu   01 JAN 1885   Thu      18263.0
+01 JAN 1839   Tue   01 JAN 1889   Tue      18263.0
+01 JAN 1843   Sun   01 JAN 1893   Sun      18263.0
+01 JAN 1847   Fri   01 JAN 1897   Fri      18263.0
+01 JAN 1851   Wed   01 JAN 1901   Tue      18262.0
+
+Test 4. Same cycle, showing dates when match begins/ends.
+------ DOWs Match -------   --- DOWs Do Not Match ---
+Source Date   Target Date   Source Date   Target Date
+-----------   -----------   -----------   -----------
+
+                            01 JAN 1799   01 JAN 1849
+                            28 FEB 1802   28 FEB 1852
+01 MAR 1802   01 MAR 1852
+29 FEB 1804   - INVALID -
+                            01 MAR 1804   01 MAR 1854
+                            28 FEB 1806   28 FEB 1856
+01 MAR 1806   01 MAR 1856
+29 FEB 1808   - INVALID -
+                            01 MAR 1808   01 MAR 1858
+                            28 FEB 1810   28 FEB 1860
+01 MAR 1810   01 MAR 1860
+29 FEB 1812   - INVALID -
+                            01 MAR 1812   01 MAR 1862
+                            28 FEB 1814   28 FEB 1864
+01 MAR 1814   01 MAR 1864
+29 FEB 1816   - INVALID -
+                            01 MAR 1816   01 MAR 1866
+                            28 FEB 1818   28 FEB 1868
+01 MAR 1818   01 MAR 1868
+29 FEB 1820   - INVALID -
+                            01 MAR 1820   01 MAR 1870
+                            28 FEB 1822   28 FEB 1872
+01 MAR 1822   01 MAR 1872
+29 FEB 1824   - INVALID -
+                            01 MAR 1824   01 MAR 1874
+                            28 FEB 1826   28 FEB 1876
+01 MAR 1826   01 MAR 1876
+29 FEB 1828   - INVALID -
+                            01 MAR 1828   01 MAR 1878
+                            28 FEB 1830   28 FEB 1880
+01 MAR 1830   01 MAR 1880
+29 FEB 1832   - INVALID -
+                            01 MAR 1832   01 MAR 1882
+                            28 FEB 1834   28 FEB 1884
+01 MAR 1834   01 MAR 1884
+29 FEB 1836   - INVALID -
+                            01 MAR 1836   01 MAR 1886
+                            28 FEB 1838   28 FEB 1888
+01 MAR 1838   01 MAR 1888
+29 FEB 1840   - INVALID -
+                            01 MAR 1840   01 MAR 1890
+                            28 FEB 1842   28 FEB 1892
+01 MAR 1842   01 MAR 1892
+29 FEB 1844   - INVALID -
+                            01 MAR 1844   01 MAR 1894
+                            28 FEB 1846   28 FEB 1896
+01 MAR 1846   01 MAR 1896
+29 FEB 1848   - INVALID -
+                            01 MAR 1848   01 MAR 1898
+                            31 DEC 1851   31 DEC 1901
+
+
+End of Gregorian calendar cycle tests.

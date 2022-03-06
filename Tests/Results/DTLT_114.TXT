@@ -1,0 +1,12 @@
+Exhaustive test of Martian calendar conversions.
+
+1. Test of MD# / Martian date conversion.
+Test of MD# 1 through 21908000.
+- Input  -   -- Martian Date ---   - Output -
+   MD0       Year    Month   Day      MD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Martian calendar round-trip conversion test.

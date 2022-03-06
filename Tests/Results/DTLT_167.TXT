@@ -1,0 +1,12 @@
+Exhaustive test of Jalali calendar conversions.
+
+1. Test of JD# / Jalali date conversion.
+Test of JD# 1948320 through 13916218.
+- Input  -   -- Jalali Date ---    - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Jalali calendar round-trip conversion test.

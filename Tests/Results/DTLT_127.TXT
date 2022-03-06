@@ -1,0 +1,13 @@
+Exhaustive test of Persian mobile calendar conversions.
+1. Test of JD# / Persian mobile date conversion.
+Range information:
+Begin date Year     1 Month  1 Day  1  JD#    1952063
+End   date Year 32767 Month 13 Day 30  JD#   13912017
+- Input  -   -Persim Date-         - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Persian mobile calendar round-trip conversion test.

@@ -1,0 +1,16 @@
+
+Occurrences of the 13th of the Month by Day of the Week
+In the 400-year Period from A.D. 1601 to A.D. 2000
+
+Index   Day of Week   Occurrences
+-----   -----------   -----------
+
+  0         Sunday        687
+  1         Monday        685
+  2        Tuesday        685
+  3      Wednesday        687
+  4       Thursday        684
+  5         Friday        688
+  6       Saturday        684
+
+Sum : 4800

@@ -1,0 +1,26 @@
+
+Test of Fliegel and van Flandern conversion routines.
+
+1. Show 29 FEB 200 and 29 FEB 300 should exist and do not.
+The errors leave years between with a 0 offset from actual.
+------ Date ------      DSB          A1968       (D - A) 
+Year   Month   Day   Julian Day   Julian Day   Difference
+----   -----   ---   ----------   ----------   ----------
+
+ 200     02     26    1794164.0      1794165           -1
+ 200     02     27    1794165.0      1794166           -1
+ 200     02     28    1794166.0      1794167           -1
+ 200     02     29    1794167.0      1794168           -1
+ 200     03     01    1794168.0      1794168            0
+ 200     03     02    1794169.0      1794169            0
+ 200     03     03    1794170.0      1794170            0
+
+ 300     02     26    1830689.0      1830689            0
+ 300     02     27    1830690.0      1830690            0
+ 300     02     28    1830691.0      1830691            0
+ 300     02     29    1830692.0      1830692            0
+ 300     03     01    1830693.0      1830692            1
+ 300     03     02    1830694.0      1830693            1
+ 300     03     03    1830695.0      1830694            1
+
+End of Fliegel and van Flandern conversion tests.

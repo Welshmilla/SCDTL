@@ -1,0 +1,63 @@
+1. Test of selected Easter cycle dates for 1995.
+
+Feast Name             Date - 1995   Day of Week
+--------------------   -----------   -----------
+
+       Collop Monday   27 FEB 1995      Monday
+      Shrove Tuesday   28 FEB 1995     Tuesday
+       Ash Wednesday   01 MAR 1995   Wednesday
+        Chalk Sunday   05 MAR 1995      Sunday
+         Palm Sunday   09 APR 1995      Sunday
+     Maundy Thursday   13 APR 1995    Thursday
+         Good Friday   14 APR 1995      Friday
+              Easter   16 APR 1995      Sunday
+         Hock Monday   24 APR 1995      Monday
+               Rousa   10 MAY 1995   Wednesday
+            Repotine   13 MAY 1995    Saturday
+           Ascension   25 MAY 1995    Thursday
+           Pentecost   04 JUN 1995      Sunday
+           Whitmundy   05 JUN 1995      Monday
+             Trinity   11 JUN 1995      Sunday
+      Corpus Christi   15 JUN 1995    Thursday
+
+2. Test of selected Nth-DOW rule dates for 1995.
+
+Feast Name             Date - 1995   Day of Week
+--------------------   -----------   -----------
+
+ Hurling Silver Ball   06 FEB 1995      Monday
+        Thanksgiving   23 NOV 1995    Thursday
+
+3. Test of selected last-DOW rule dates for 1995.
+
+Feast Name             Date - 1995   Day of Week
+--------------------   -----------   -----------
+
+      Christ King RC   29 OCT 1995      Sunday
+      Blue Fish Nets   20 AUG 1995      Sunday
+
+4. Test of closest-DOW rule date for 1995.
+
+Feast Name             Date - 1995   Day of Week
+--------------------   -----------   -----------
+
+              Advent   03 DEC 1995      Sunday
+
+5. Test of selected Nth-DOW-after rule dates for 1995.
+
+Feast Name             Date - 1995   Day of Week
+--------------------   -----------   -----------
+
+         Holy Family   08 JAN 1995      Sunday
+           Tutti Men   25 APR 1995     Tuesday
+        Fixed Easter   09 APR 1995      Sunday
+
+6. Test of selected Nth-DOW-before rule dates for 1995.
+
+Feast Name             Date - 1995   Day of Week
+--------------------   -----------   -----------
+
+         Kinderzeche   15 JUL 1995    Saturday
+         Sinterklass   02 DEC 1995    Saturday
+
+End of test of movable feast days.

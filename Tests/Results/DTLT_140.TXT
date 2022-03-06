@@ -1,0 +1,14 @@
+Exhaustive test, International Fixed Calendar conversions.
+1. Test of JD# / IFC date conversion.
+Range information:
+Begin date Year  1583 Month  1 Day  1  JD#    2299239
+End   date Year 32767 Month 13 Day 29  JD#   13689325
+
+- Input  -   ---- IFC Date -----   - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of IFC round-trip conversion test.

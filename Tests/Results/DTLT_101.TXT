@@ -1,0 +1,11 @@
+
+Test of time_to_fraction and fraction_to_time functions.
+
+1. Test exception report - input and output not equal.
+--Input--                      -Output-
+---Time--                      --Time--
+ Hr Mn Sc      Fraction        Hr Mn Sc
+ -- -- --   ----------------   -- -- --
+
+
+End of test of time_to_fraction and fraction_to_time.

@@ -1,0 +1,65 @@
+
+Test of date_to_JD0 function.
+
+1. Test of Gregorian-Julian calendar interface.
+
+Calendar date      Julian Day
+----------------   ----------
+
+October  1, 1582   2299157.00
+October  2, 1582   2299158.00
+October  3, 1582   2299159.00
+October  4, 1582   2299160.00
+October  5, 1582   2299161.00
+October  6, 1582   2299161.00
+October  7, 1582   2299161.00
+October  8, 1582   2299161.00
+October  9, 1582   2299161.00
+October 10, 1582   2299161.00
+October 11, 1582   2299161.00
+October 12, 1582   2299161.00
+October 13, 1582   2299161.00
+October 14, 1582   2299161.00
+October 15, 1582   2299161.00
+October 16, 1582   2299162.00
+October 17, 1582   2299163.00
+October 18, 1582   2299164.00
+October 19, 1582   2299165.00
+October 20, 1582   2299166.00
+October 21, 1582   2299167.00
+October 22, 1582   2299168.00
+October 23, 1582   2299169.00
+October 24, 1582   2299170.00
+October 25, 1582   2299171.00
+October 26, 1582   2299172.00
+October 27, 1582   2299173.00
+October 28, 1582   2299174.00
+October 29, 1582   2299175.00
+October 30, 1582   2299176.00
+October 31, 1582   2299177.00
+
+
+2. Test of beginning of Julian Day sequence.
+
+Year    Month   Day   Julian Day
+-----   -----   ---   ----------
+
+-4713   12   25       -7.00
+-4713   12   26       -6.00
+-4713   12   27       -5.00
+-4713   12   28       -4.00
+-4713   12   29       -3.00
+-4713   12   30       -2.00
+-4713   12   31       -1.00
+-4712    1    1        0.00
+-4712    1    2        1.00
+-4712    1    3        2.00
+-4712    1    4        3.00
+-4712    1    5        4.00
+-4712    1    6        5.00
+-4712    1    7        6.00
+-4712    1    8        7.00
+-4712    1    9        8.00
+
+
+End of test of date_to_JD0 function.

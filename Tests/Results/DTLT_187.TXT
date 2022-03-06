@@ -1,0 +1,1923 @@
+Test of Chinese calendar functions using standard indices.
+Test 1. Test of dynasty names.
+Dynasty   Name
+-------   --------------------
+
+      0                 (null)
+      1         Yu-hsiung Shih
+      2         Chi-t'ien Shih
+      3          Kao-yang Shih
+      4          Kao-hsin Shih
+      5        T'ao-t'ang Shih
+      6             Yu-yu Shih
+      7                   Hsia
+      8                  Shang
+      9                    Yin
+     10                   Chou
+     11                  Ts'in
+     12            Western Han
+     13                   Hsin
+     14            Eastern Han
+     15                Shu Han
+     16                    Wei
+     17           Western Tsin
+     18           Eastern Tsin
+     19                   Sung
+     20                   Ts'i
+     21                  Liang
+     22                  Ch'en
+     23                    Sui
+     24                  T'ang
+     25               P. Liang
+     26               P. T'ang
+     27                P. Tsin
+     28                 P. Han
+     29                P. Chou
+     30          Northern Sung
+     31          Southern Sung
+     32                   Yuan
+     33                   Ming
+     34                 Ts'ing
+     35               Republic
+     36                 (null)
+
+Test 2. Test of number of emperors for each dynasty.
+Dynasty   Number
+-------   ------
+
+      0        0
+      1        1
+      2        1
+      3        1
+      4        2
+      5        1
+      6        1
+      7       18
+      8       17
+      9       12
+     10       35
+     11        5
+     12       14
+     13        1
+     14       12
+     15        2
+     16        1
+     17        4
+     18       11
+     19        7
+     20        5
+     21        4
+     22        5
+     23        3
+     24       23
+     25        2
+     26        4
+     27        2
+     28        2
+     29        2
+     30        9
+     31        9
+     32        9
+     33       19
+     34        9
+     35        1
+     36        0
+
+Test 3. Test of emperor names in each dynasty.
+Dyn   Name                   Emp   Name
+---   --------------------   ---   --------------------
+
+  1         Yu-hsiung Shih     1               Huang Ti
+  2         Chi-t'ien Shih     1               Shao-hao
+  3          Kao-yang Shih     1              Chuan-hsu
+  4          Kao-hsin Shih     1                 Ti K'u
+  4          Kao-hsin Shih     2                Ti Chih
+  5        T'ao-t'ang Shih     1           T'ang Ti Yao
+  6             Yu-yu Shih     1             Yu Ti Shun
+  7                   Hsia     1                  Ta Yu
+  7                   Hsia     2                   Ch'i
+  7                   Hsia     3             T'ai-k'ang
+  7                   Hsia     4            Chung-k'ang
+  7                   Hsia     5                 Hsiang
+  7                   Hsia     6                Han-cho
+  7                   Hsia     7             Shao-k'ang
+  7                   Hsia     8                    Chu
+  7                   Hsia     9                   Huai
+  7                   Hsia    10                   Mang
+  7                   Hsia    11                  Hsieh
+  7                   Hsia    12              Pu-chiang
+  7                   Hsia    13                 Chiung
+  7                   Hsia    14                   Chin
+  7                   Hsia    15             K'ung-chia
+  7                   Hsia    16                    Kao
+  7                   Hsia    17                     Fa
+  7                   Hsia    18                Li-kuei
+  8                  Shang     1           Ch'eng T'ang
+  8                  Shang     2              T'ai-chia
+  8                  Shang     3                Wu-ting
+  8                  Shang     4              T'ai-keng
+  8                  Shang     5             Hsiao-chia
+  8                  Shang     6               Yung-chi
+  8                  Shang     7                T'ai-wu
+  8                  Shang     8             Chung-ting
+  8                  Shang     9                Wai-jen
+  8                  Shang    10             Chien-chia
+  8                  Shang    11                 Tsu-yi
+  8                  Shang    12               Tsu-hsin
+  8                  Shang    13           Ch'iang-chia
+  8                  Shang    14               Tsu-ting
+  8                  Shang    15               Nan-keng
+  8                  Shang    16                Hu-chia
+  8                  Shang    17              P'an-keng
+  9                    Yin     1              P'an-keng
+  9                    Yin     2             Hsiao-hsin
+  9                    Yin     3               Hsiao-yi
+  9                    Yin     4                Wu-ting
+  9                    Yin     5               Tsu-keng
+  9                    Yin     6               Tsu-chia
+  9                    Yin     7               Lin-hsin
+  9                    Yin     8             K'ang-ting
+  9                    Yin     9                  Wu-yi
+  9                    Yin    10            Wen-wu-ting
+  9                    Yin    11                  Ti-yi
+  9                    Yin    12                Ti-hsin
+ 10                   Chou     1                Wu Wang
+ 10                   Chou     2            Ch'eng Wang
+ 10                   Chou     3             K'ang Wang
+ 10                   Chou     4              Chao Wang
+ 10                   Chou     5                Mu Wang
+ 10                   Chou     6              Kung Wang
+ 10                   Chou     7             I Wang (1)
+ 10                   Chou     8             Hsiao Wang
+ 10                   Chou     9             I Wang (2)
+ 10                   Chou    10                Li Wang
+ 10                   Chou    11                Kung-ho
+ 10                   Chou    12             Hsuan Wang
+ 10                   Chou    13                Yu Wang
+ 10                   Chou    14             P'ing Wang
+ 10                   Chou    15              Huan Wang
+ 10                   Chou    16            Chuang Wang
+ 10                   Chou    17               Hsi Wang
+ 10                   Chou    18               Hui Wang
+ 10                   Chou    19            Hsiang Wang
+ 10                   Chou    20            Ch'ing Wang
+ 10                   Chou    21            K'uang Wang
+ 10                   Chou    22              Ting Wang
+ 10                   Chou    23             Chien Wang
+ 10                   Chou    24              Ling Wang
+ 10                   Chou    25         Ching Wang (1)
+ 10                   Chou    26         Ching Wang (2)
+ 10                   Chou    27              Yuan Wang
+ 10                   Chou    28        Cheng-ting Wang
+ 10                   Chou    29              K'ao Wang
+ 10                   Chou    30          Wei-lieh Wang
+ 10                   Chou    31                An Wang
+ 10                   Chou    32              Lieh Wang
+ 10                   Chou    33             Hsien Wang
+ 10                   Chou    34        Shen-ching Wang
+ 10                   Chou    35               Nan Wang
+ 11                  Ts'in     1       Chao-hsiang Wang
+ 11                  Ts'in     2         Hsiao-wen Wang
+ 11                  Ts'in     3     Chuang-hsiang Wang
+ 11                  Ts'in     4          Shih-huang Ti
+ 11                  Ts'in     5               Erh-shih
+ 12            Western Han     1                Kao Tsu
+ 12            Western Han     2                 Hui Ti
+ 12            Western Han     3                 Lu Hou
+ 12            Western Han     4                 Wen Ti
+ 12            Western Han     5               Ching Ti
+ 12            Western Han     6                  Wu Ti
+ 12            Western Han     7                Chao Ti
+ 12            Western Han     8               Hsuan Ti
+ 12            Western Han     9                Yuan Ti
+ 12            Western Han    10              Ch'eng Ti
+ 12            Western Han    11                  Ai Ti
+ 12            Western Han    12               P'ing Ti
+ 12            Western Han    13                 Ju-tzu
+ 12            Western Han    14         Huai-yang Wang
+ 13                   Hsin     1              Wang Mang
+ 14            Eastern Han     1            Kuang-wu Ti
+ 14            Eastern Han     2                Ming Ti
+ 14            Eastern Han     3               Chang Ti
+ 14            Eastern Han     4                  Ho Ti
+ 14            Eastern Han     5               Shang Ti
+ 14            Eastern Han     6                  An Ti
+ 14            Eastern Han     7                Shun Ti
+ 14            Eastern Han     8              Ch'ung Ti
+ 14            Eastern Han     9                Chih Ti
+ 14            Eastern Han    10                Huan Ti
+ 14            Eastern Han    11                Ling Ti
+ 14            Eastern Han    12               Hsien Ti
+ 15                Shu Han     1           Chao-lieh Ti
+ 15                Shu Han     2                Hou Chu
+ 16                    Wei     1         Ch'en-liu Wang
+ 17           Western Tsin     1                  Wu Ti
+ 17           Western Tsin     2                 Hui Ti
+ 17           Western Tsin     3                Huai Ti
+ 17           Western Tsin     4                 Min Ti
+ 18           Eastern Tsin     1                Yuan Ti
+ 18           Eastern Tsin     2                Ming Ti
+ 18           Eastern Tsin     3              Ch'eng Ti
+ 18           Eastern Tsin     4               K'ang Ti
+ 18           Eastern Tsin     5                  Mu Ti
+ 18           Eastern Tsin     6                  Ai Ti
+ 18           Eastern Tsin     7                 Fei Ti
+ 18           Eastern Tsin     8           Chien-wen Ti
+ 18           Eastern Tsin     9            Hsiao-wu Ti
+ 18           Eastern Tsin    10                  An Ti
+ 18           Eastern Tsin    11                Kung Ti
+ 19                   Sung     1                  Wu Ti
+ 19                   Sung     2                 Fei Ti
+ 19                   Sung     3                 Wen Ti
+ 19                   Sung     4            Hsiao-wu Ti
+ 19                   Sung     5                Ming Ti
+ 19                   Sung     6                 Fei Ti
+ 19                   Sung     7                Shun Ti
+ 20                   Ts'i     1                 Kao Ti
+ 20                   Ts'i     2                  Wu Ti
+ 20                   Ts'i     3                Ming Ti
+ 20                   Ts'i     4           Tung-hun Hou
+ 20                   Ts'i     5                  Ho Ti
+ 21                  Liang     1                  Wu Ti
+ 21                  Liang     2           Chien-wen Ti
+ 21                  Liang     3                Yuan Ti
+ 21                  Liang     4               Ching Ti
+ 22                  Ch'en     1                  Wu Ti
+ 22                  Ch'en     2                 Wen Ti
+ 22                  Ch'en     3                 Fei Ti
+ 22                  Ch'en     4               Hsuan Ti
+ 22                  Ch'en     5                Hou Chu
+ 23                    Sui     1                 Wen Ti
+ 23                    Sui     2                Yang Ti
+ 23                    Sui     3                Kung Ti
+ 24                  T'ang     1                Kao Tsu
+ 24                  T'ang     2             T'ai Tsung
+ 24                  T'ang     3              Kao Tsung
+ 24                  T'ang     4            Chung Tsung
+ 24                  T'ang     5                 Wu Hou
+ 24                  T'ang     6           Tse-t'ien Ti
+ 24                  T'ang     7            Chung Tsung
+ 24                  T'ang     8              Jui Tsung
+ 24                  T'ang     9            Hsuan Tsung
+ 24                  T'ang    10               Su Tsung
+ 24                  T'ang    11              Tai Tsung
+ 24                  T'ang    12               Te Tsung
+ 24                  T'ang    13             Shun Tsung
+ 24                  T'ang    14            Hsien Tsung
+ 24                  T'ang    15               Mu Tsung
+ 24                  T'ang    16            Ching Tsung
+ 24                  T'ang    17              Wen Tsung
+ 24                  T'ang    18               Wu Tsung
+ 24                  T'ang    19            Hsuan Tsung
+ 24                  T'ang    20               Yi Tsung
+ 24                  T'ang    21              Hsi Tsung
+ 24                  T'ang    22             Chao Tsung
+ 24                  T'ang    23          Chao-hsuan Ti
+ 25               P. Liang     1               T'ai Tsu
+ 25               P. Liang     2                  Mo Ti
+ 26               P. T'ang     1           Chuang Tsung
+ 26               P. T'ang     2             Ming Tsung
+ 26               P. T'ang     3                 Min Ti
+ 26               P. T'ang     4                 Fei Ti
+ 27                P. Tsin     1                Kao Tsu
+ 27                P. Tsin     2                Ch'u Ti
+ 28                 P. Han     1                Kao Tsu
+ 28                 P. Han     2                 Yin Ti
+ 29                P. Chou     1               T'ai Tsu
+ 29                P. Chou     2             Shih Tsung
+ 30          Northern Sung     1               T'ai Tsu
+ 30          Northern Sung     2             T'ai Tsung
+ 30          Northern Sung     3             Chen Tsung
+ 30          Northern Sung     4              Jen Tsung
+ 30          Northern Sung     5             Ying Tsung
+ 30          Northern Sung     6             Shen Tsung
+ 30          Northern Sung     7              Che Tsung
+ 30          Northern Sung     8              Hui Tsung
+ 30          Northern Sung     9            Ch'in Tsung
+ 31          Southern Sung     1              Kao Tsung
+ 31          Southern Sung     2            Hsiao Tsung
+ 31          Southern Sung     3            Kuang Tsung
+ 31          Southern Sung     4             Ning Tsung
+ 31          Southern Sung     5               Li Tsung
+ 31          Southern Sung     6               Tu Tsung
+ 31          Southern Sung     7             Kung Tsung
+ 31          Southern Sung     8             Tuan Tsung
+ 31          Southern Sung     9                Ti Ping
+ 32                   Yuan     1               Shih Tsu
+ 32                   Yuan     2            Cheng Tsung
+ 32                   Yuan     3               Wu Tsung
+ 32                   Yuan     4              Jen Tsung
+ 32                   Yuan     5             Ying Tsung
+ 32                   Yuan     6           T'ai-ting Ti
+ 32                   Yuan     7             Ming Tsung
+ 32                   Yuan     8              Wen Tsung
+ 32                   Yuan     9                Shun Ti
+ 33                   Ming     1               T'ai Tsu
+ 33                   Ming     2                 Hui Ti
+ 33                   Ming     3             Ch'eng Tsu
+ 33                   Ming     4              Jen Tsung
+ 33                   Ming     5            Hsuan Tsung
+ 33                   Ming     6             Ying Tsung
+ 33                   Ming     7               Ching Ti
+ 33                   Ming     8             Ying Tsung
+ 33                   Ming     9            Hsien Tsung
+ 33                   Ming    10            Hsiao Tsung
+ 33                   Ming    11               Wu Tsung
+ 33                   Ming    12             Shih Tsung
+ 33                   Ming    13               Mu Tsung
+ 33                   Ming    14             Shen Tsung
+ 33                   Ming    15            Kuang Tsung
+ 33                   Ming    16              Hsi Tsung
+ 33                   Ming    17              Ssu Tsung
+ 33                   Ming    18              Tang Wang
+ 33                   Ming    19         Yung-ming Wang
+ 34                 Ts'ing     1              Sheng Tsu
+ 34                 Ts'ing     2             Shih Tsung
+ 34                 Ts'ing     3              Kao Tsung
+ 34                 Ts'ing     4              Jen Tsung
+ 34                 Ts'ing     5            Hsuan Tsung
+ 34                 Ts'ing     6              Wen Tsung
+ 34                 Ts'ing     7               Mu Tsung
+ 34                 Ts'ing     8               Te Tsung
+ 34                 Ts'ing     9                  Mo Ti
+ 35               Republic     1                   NONE
+
+Test 4. Test of nien hao for emperor.
+Dyn   Emp   Nien hao
+---   ---   --------
+
+  1     1          1
+  2     1          1
+  3     1          1
+  4     1          1
+  4     2          1
+  5     1          1
+  6     1          1
+  7     1          1
+  7     2          1
+  7     3          1
+  7     4          1
+  7     5          1
+  7     6          1
+  7     7          1
+  7     8          1
+  7     9          1
+  7    10          1
+  7    11          1
+  7    12          1
+  7    13          1
+  7    14          1
+  7    15          1
+  7    16          1
+  7    17          1
+  7    18          1
+  8     1          1
+  8     2          1
+  8     3          1
+  8     4          1
+  8     5          1
+  8     6          1
+  8     7          1
+  8     8          1
+  8     9          1
+  8    10          1
+  8    11          1
+  8    12          1
+  8    13          1
+  8    14          1
+  8    15          1
+  8    16          1
+  8    17          1
+  9     1          1
+  9     2          1
+  9     3          1
+  9     4          1
+  9     5          1
+  9     6          1
+  9     7          1
+  9     8          1
+  9     9          1
+  9    10          1
+  9    11          1
+  9    12          1
+ 10     1          1
+ 10     2          1
+ 10     3          1
+ 10     4          1
+ 10     5          1
+ 10     6          1
+ 10     7          1
+ 10     8          1
+ 10     9          1
+ 10    10          1
+ 10    11          1
+ 10    12          1
+ 10    13          1
+ 10    14          1
+ 10    15          1
+ 10    16          1
+ 10    17          1
+ 10    18          1
+ 10    19          1
+ 10    20          1
+ 10    21          1
+ 10    22          1
+ 10    23          1
+ 10    24          1
+ 10    25          1
+ 10    26          1
+ 10    27          1
+ 10    28          1
+ 10    29          1
+ 10    30          1
+ 10    31          1
+ 10    32          1
+ 10    33          1
+ 10    34          1
+ 10    35          1
+ 11     1          1
+ 11     2          1
+ 11     3          1
+ 11     4          1
+ 11     5          1
+ 12     1          1
+ 12     2          1
+ 12     3          1
+ 12     4          2
+ 12     5          3
+ 12     6         11
+ 12     7          3
+ 12     8          7
+ 12     9          4
+ 12    10          7
+ 12    11          2
+ 12    12          1
+ 12    13          2
+ 12    14          1
+ 13     1          3
+ 14     1          2
+ 14     2          1
+ 14     3          3
+ 14     4          2
+ 14     5          1
+ 14     6          5
+ 14     7          5
+ 14     8          1
+ 14     9          1
+ 14    10          7
+ 14    11          4
+ 14    12          3
+ 15     1          1
+ 15     2          4
+ 16     1          1
+ 17     1          3
+ 17     2          7
+ 17     3          1
+ 17     4          1
+ 18     1          3
+ 18     2          1
+ 18     3          2
+ 18     4          1
+ 18     5          2
+ 18     6          2
+ 18     7          1
+ 18     8          1
+ 18     9          2
+ 18    10          3
+ 18    11          1
+ 19     1          1
+ 19     2          1
+ 19     3          1
+ 19     4          2
+ 19     5          2
+ 19     6          1
+ 19     7          1
+ 20     1          1
+ 20     2          1
+ 20     3          2
+ 20     4          1
+ 20     5          1
+ 21     1          7
+ 21     2          1
+ 21     3          1
+ 21     4          2
+ 22     1          1
+ 22     2          2
+ 22     3          1
+ 22     4          1
+ 22     5          2
+ 23     1          2
+ 23     2          1
+ 23     3          1
+ 24     1          1
+ 24     2          1
+ 24     3         14
+ 24     4          1
+ 24     5          1
+ 24     6         10
+ 24     7          2
+ 24     8          1
+ 24     9          3
+ 24    10          4
+ 24    11          3
+ 24    12          3
+ 24    13          1
+ 24    14          1
+ 24    15          1
+ 24    16          1
+ 24    17          2
+ 24    18          1
+ 24    19          1
+ 24    20          1
+ 24    21          5
+ 24    22          6
+ 24    23          1
+ 25     1          2
+ 25     2          3
+ 26     1          1
+ 26     2          2
+ 26     3          1
+ 26     4          1
+ 27     1          1
+ 27     2          2
+ 28     1          2
+ 28     2          1
+ 29     1          1
+ 29     2          1
+ 30     1          3
+ 30     2          5
+ 30     3          5
+ 30     4          9
+ 30     5          1
+ 30     6          2
+ 30     7          3
+ 30     8          6
+ 30     9          1
+ 31     1          2
+ 31     2          3
+ 31     3          1
+ 31     4          4
+ 31     5          8
+ 31     6          1
+ 31     7          1
+ 31     8          1
+ 31     9          1
+ 32     1          1
+ 32     2          2
+ 32     3          1
+ 32     4          2
+ 32     5          1
+ 32     6          1
+ 32     7          1
+ 32     8          1
+ 32     9          3
+ 33     1          1
+ 33     2          1
+ 33     3          1
+ 33     4          1
+ 33     5          1
+ 33     6          1
+ 33     7          1
+ 33     8          1
+ 33     9          1
+ 33    10          1
+ 33    11          1
+ 33    12          1
+ 33    13          1
+ 33    14          1
+ 33    15          1
+ 33    16          1
+ 33    17          1
+ 33    18          1
+ 33    19          1
+ 34     1          1
+ 34     2          1
+ 34     3          1
+ 34     4          1
+ 34     5          1
+ 34     6          1
+ 34     7          1
+ 34     8          1
+ 34     9          1
+ 35     1          1
+
+Test 5. Test of years for nien hao.
+Dyn   Emp   Nien hao   Years
+---   ---   --------   -----
+
+  1     1          1     100
+  2     1          1      84
+  3     1          1      78
+  4     1          1      70
+  4     2          1       9
+  5     1          1     100
+  6     1          1      50
+  7     1          1       7
+  7     2          1      10
+  7     3          1      29
+  7     4          1      13
+  7     5          1      28
+  7     6          1      40
+  7     7          1      22
+  7     8          1      17
+  7     9          1      26
+  7    10          1      18
+  7    11          1      16
+  7    12          1      59
+  7    13          1      21
+  7    14          1      20
+  7    15          1      31
+  7    16          1      11
+  7    17          1      13
+  7    18          1      51
+  8     1          1      13
+  8     2          1      12
+  8     3          1      29
+  8     4          1      25
+  8     5          1      17
+  8     6          1      12
+  8     7          1      75
+  8     8          1      11
+  8     9          1      15
+  8    10          1       9
+  8    11          1      20
+  8    12          1      16
+  8    13          1      25
+  8    14          1      32
+  8    15          1      25
+  8    16          1      17
+  8    17          1      14
+  9     1          1      14
+  9     2          1      21
+  9     3          1      10
+  9     4          1      59
+  9     5          1       7
+  9     6          1      33
+  9     7          1       6
+  9     8          1       8
+  9     9          1       4
+  9    10          1      13
+  9    11          1      35
+  9    12          1      63
+ 10     1          1       7
+ 10     2          1      37
+ 10     3          1      26
+ 10     4          1      18
+ 10     5          1      41
+ 10     6          1      16
+ 10     7          1      12
+ 10     8          1      30
+ 10     9          1      46
+ 10    10          1      37
+ 10    11          1      14
+ 10    12          1      46
+ 10    13          1      11
+ 10    14          1      51
+ 10    15          1      23
+ 10    16          1      15
+ 10    17          1       5
+ 10    18          1      25
+ 10    19          1      33
+ 10    20          1       6
+ 10    21          1       6
+ 10    22          1      21
+ 10    23          1      14
+ 10    24          1      27
+ 10    25          1      25
+ 10    26          1      44
+ 10    27          1       7
+ 10    28          1      28
+ 10    29          1      15
+ 10    30          1      24
+ 10    31          1      26
+ 10    32          1       7
+ 10    33          1      48
+ 10    34          1       6
+ 10    35          1      59
+ 11     1          1       5
+ 11     2          1       1
+ 11     3          1       3
+ 11     4          1      37
+ 11     5          1       3
+ 12     1          1      12
+ 12     2          1       7
+ 12     3          1       8
+ 12     4          1      16
+ 12     4          2       7
+ 12     5          1       7
+ 12     5          2       6
+ 12     5          3       3
+ 12     6          1       6
+ 12     6          2       6
+ 12     6          3       6
+ 12     6          4       6
+ 12     6          5       6
+ 12     6          6       6
+ 12     6          7       4
+ 12     6          8       4
+ 12     6          9       4
+ 12     6         10       4
+ 12     6         11       2
+ 12     7          1       6
+ 12     7          2       6
+ 12     7          3       1
+ 12     8          1       4
+ 12     8          2       4
+ 12     8          3       4
+ 12     8          4       4
+ 12     8          5       4
+ 12     8          6       4
+ 12     8          7       1
+ 12     9          1       5
+ 12     9          2       5
+ 12     9          3       5
+ 12     9          4       1
+ 12    10          1       4
+ 12    10          2       4
+ 12    10          3       4
+ 12    10          4       4
+ 12    10          5       4
+ 12    10          6       4
+ 12    10          7       2
+ 12    11          1       4
+ 12    11          2       2
+ 12    12          1       5
+ 12    13          1       2
+ 12    13          2       1
+ 12    14          1       2
+ 13     1          1       5
+ 13     1          2       6
+ 13     1          3       3
+ 14     1          1      31
+ 14     1          2       2
+ 14     2          1      18
+ 14     3          1       8
+ 14     3          2       3
+ 14     3          3       2
+ 14     4          1      16
+ 14     4          2       1
+ 14     5          1       1
+ 14     6          1       7
+ 14     6          2       6
+ 14     6          3       1
+ 14     6          4       1
+ 14     6          5       4
+ 14     7          1       6
+ 14     7          2       4
+ 14     7          3       6
+ 14     7          4       2
+ 14     7          5       1
+ 14     8          1       1
+ 14     9          1       1
+ 14    10          1       3
+ 14    10          2       1
+ 14    10          3       2
+ 14    10          4       2
+ 14    10          5       3
+ 14    10          6       9
+ 14    10          7       1
+ 14    11          1       4
+ 14    11          2       6
+ 14    11          3       6
+ 14    11          4       6
+ 14    12          1       4
+ 14    12          2       2
+ 14    12          3      25
+ 15     1          1       2
+ 15     2          1      15
+ 15     2          2      20
+ 15     2          3       5
+ 15     2          4       1
+ 16     1          1       1
+ 17     1          1      10
+ 17     1          2       5
+ 17     1          3      10
+ 17     2          1       1
+ 17     2          2       9
+ 17     2          3       1
+ 17     2          4       1
+ 17     2          5       2
+ 17     2          6       2
+ 17     2          7       1
+ 17     3          1       6
+ 17     4          1       4
+ 18     1          1       1
+ 18     1          2       4
+ 18     1          3       1
+ 18     2          1       3
+ 18     3          1       9
+ 18     3          2       8
+ 18     4          1       2
+ 18     5          1      12
+ 18     5          2       5
+ 18     6          1       1
+ 18     6          2       3
+ 18     7          1       5
+ 18     8          1       2
+ 18     9          1       3
+ 18     9          2      21
+ 18    10          1       5
+ 18    10          2       3
+ 18    10          3      14
+ 18    11          1       1
+ 19     1          1       3
+ 19     2          1       1
+ 19     3          1      30
+ 19     4          1       3
+ 19     4          2       8
+ 19     5          1       7
+ 19     5          2       1
+ 19     6          1       4
+ 19     7          1       2
+ 20     1          1       4
+ 20     2          1      11
+ 20     3          1       4
+ 20     3          2       1
+ 20     4          1       2
+ 20     5          1       1
+ 21     1          1      18
+ 21     1          2       7
+ 21     1          3       2
+ 21     1          4       6
+ 21     1          5      11
+ 21     1          6       1
+ 21     1          7       3
+ 21     2          1       2
+ 21     3          1       3
+ 21     4          1       1
+ 21     4          2       1
+ 22     1          1       3
+ 22     2          1       6
+ 22     2          2       1
+ 22     3          1       2
+ 22     4          1      14
+ 22     5          1       4
+ 22     5          2       3
+ 23     1          1      11
+ 23     1          2       4
+ 23     2          1      12
+ 23     3          1       1
+ 24     1          1       9
+ 24     2          1      23
+ 24     3          1       6
+ 24     3          2       5
+ 24     3          3       3
+ 24     3          4       2
+ 24     3          5       2
+ 24     3          6       2
+ 24     3          7       4
+ 24     3          8       2
+ 24     3          9       3
+ 24     3         10       1
+ 24     3         11       1
+ 24     3         12       1
+ 24     3         13       1
+ 24     3         14       1
+ 24     4          1       1
+ 24     5          1       4
+ 24     6          1       1
+ 24     6          2       2
+ 24     6          3       2
+ 24     6          4       1
+ 24     6          5       1
+ 24     6          6       1
+ 24     6          7       1
+ 24     6          8       2
+ 24     6          9       1
+ 24     6         10       4
+ 24     7          1       2
+ 24     7          2       3
+ 24     8          1       2
+ 24     9          1       1
+ 24     9          2      29
+ 24     9          3      14
+ 24    10          1       2
+ 24    10          2       2
+ 24    10          3       2
+ 24    10          4       1
+ 24    11          1       2
+ 24    11          2       1
+ 24    11          3      14
+ 24    12          1       4
+ 24    12          2       1
+ 24    12          3      20
+ 24    13          1       1
+ 24    14          1      15
+ 24    15          1       4
+ 24    16          1       2
+ 24    17          1       9
+ 24    17          2       5
+ 24    18          1       6
+ 24    19          1      13
+ 24    20          1      14
+ 24    21          1       6
+ 24    21          2       1
+ 24    21          3       4
+ 24    21          4       3
+ 24    21          5       1
+ 24    22          1       1
+ 24    22          2       2
+ 24    22          3       2
+ 24    22          4       4
+ 24    22          5       3
+ 24    22          6       3
+ 24    23          1       3
+ 25     1          1       4
+ 25     1          2       2
+ 25     2          1       2
+ 25     2          2       6
+ 25     2          3       2
+ 26     1          1       3
+ 26     2          1       4
+ 26     2          2       4
+ 26     3          1       1
+ 26     4          1       1
+ 27     1          1       7
+ 27     2          1       1
+ 27     2          2       3
+ 28     1          1       1
+ 28     1          2       1
+ 28     2          1       2
+ 29     1          1       3
+ 29     2          1       6
+ 30     1          1       3
+ 30     1          2       5
+ 30     1          3       8
+ 30     2          1       8
+ 30     2          2       4
+ 30     2          3       2
+ 30     2          4       5
+ 30     2          5       3
+ 30     3          1       6
+ 30     3          2       4
+ 30     3          3       9
+ 30     3          4       5
+ 30     3          5       1
+ 30     4          1       9
+ 30     4          2       2
+ 30     4          3       4
+ 30     4          4       2
+ 30     4          5       1
+ 30     4          6       8
+ 30     4          7       5
+ 30     4          8       2
+ 30     4          9       8
+ 30     5          1       4
+ 30     6          1      10
+ 30     6          2       8
+ 30     7          1       8
+ 30     7          2       4
+ 30     7          3       3
+ 30     8          1       1
+ 30     8          2       5
+ 30     8          3       4
+ 30     8          4       7
+ 30     8          5       1
+ 30     8          6       7
+ 30     9          1       1
+ 31     1          1       4
+ 31     1          2      32
+ 31     2          1       2
+ 31     2          2       9
+ 31     2          3      16
+ 31     3          1       5
+ 31     4          1       6
+ 31     4          2       4
+ 31     4          3       3
+ 31     4          4      17
+ 31     5          1       3
+ 31     5          2       6
+ 31     5          3       3
+ 31     5          4       4
+ 31     5          5      12
+ 31     5          6       6
+ 31     5          7       1
+ 31     5          8       5
+ 31     6          1      10
+ 31     7          1       1
+ 31     8          1       2
+ 31     9          1       2
+ 32     1          1      15
+ 32     2          1       2
+ 32     2          2      11
+ 32     3          1       4
+ 32     4          1       2
+ 32     4          2       7
+ 32     5          1       3
+ 32     6          1       4
+ 32     7          1       2
+ 32     8          1       3
+ 32     9          1       2
+ 32     9          2       6
+ 32     9          3      27
+ 33     1          1      31
+ 33     2          1       4
+ 33     3          1      22
+ 33     4          1       1
+ 33     5          1      10
+ 33     6          1      14
+ 33     7          1       7
+ 33     8          1       8
+ 33     9          1      23
+ 33    10          1      18
+ 33    11          1      16
+ 33    12          1      45
+ 33    13          1       6
+ 33    14          1      47
+ 33    15          1       1
+ 33    16          1       7
+ 33    17          1      17
+ 33    18          1       2
+ 33    19          1      15
+ 34     1          1      61
+ 34     2          1      13
+ 34     3          1      60
+ 34     4          1      25
+ 34     5          1      30
+ 34     6          1      11
+ 34     7          1      13
+ 34     8          1      34
+ 34     9          1       3
+ 35     1          1      88
+
+Test 6. Test of chronological table.
+                                                Reign
+ Dynasty Name      Emperor Name     NH   Yrs   starts
+--------------- ------------------- --   ---   ------
+
+ Yu-hsiung Shih            Huang Ti  1   100     2674 BC
+ Chi-t'ien Shih            Shao-hao  1    84     2574 BC
+  Kao-yang Shih           Chuan-hsu  1    78     2490 BC
+  Kao-hsin Shih              Ti K'u  1    70     2412 BC
+  Kao-hsin Shih             Ti Chih  1     9     2342 BC
+T'ao-t'ang Shih        T'ang Ti Yao  1   100     2333 BC
+     Yu-yu Shih          Yu Ti Shun  1    50     2233 BC
+           Hsia               Ta Yu  1     7     2183 BC
+           Hsia                Ch'i  1    10     2176 BC
+           Hsia          T'ai-k'ang  1    29     2166 BC
+           Hsia         Chung-k'ang  1    13     2137 BC
+           Hsia              Hsiang  1    28     2124 BC
+           Hsia             Han-cho  1    40     2096 BC
+           Hsia          Shao-k'ang  1    22     2056 BC
+           Hsia                 Chu  1    17     2034 BC
+           Hsia                Huai  1    26     2017 BC
+           Hsia                Mang  1    18     1991 BC
+           Hsia               Hsieh  1    16     1973 BC
+           Hsia           Pu-chiang  1    59     1957 BC
+           Hsia              Chiung  1    21     1898 BC
+           Hsia                Chin  1    20     1877 BC
+           Hsia          K'ung-chia  1    31     1857 BC
+           Hsia                 Kao  1    11     1826 BC
+           Hsia                  Fa  1    13     1815 BC
+           Hsia             Li-kuei  1    51     1802 BC
+          Shang        Ch'eng T'ang  1    13     1751 BC
+          Shang           T'ai-chia  1    12     1738 BC
+          Shang             Wu-ting  1    29     1726 BC
+          Shang           T'ai-keng  1    25     1697 BC
+          Shang          Hsiao-chia  1    17     1672 BC
+          Shang            Yung-chi  1    12     1655 BC
+          Shang             T'ai-wu  1    75     1643 BC
+          Shang          Chung-ting  1    11     1568 BC
+          Shang             Wai-jen  1    15     1557 BC
+          Shang          Chien-chia  1     9     1542 BC
+          Shang              Tsu-yi  1    20     1533 BC
+          Shang            Tsu-hsin  1    16     1513 BC
+          Shang        Ch'iang-chia  1    25     1497 BC
+          Shang            Tsu-ting  1    32     1472 BC
+          Shang            Nan-keng  1    25     1440 BC
+          Shang             Hu-chia  1    17     1415 BC
+          Shang           P'an-keng  1    14     1398 BC
+            Yin           P'an-keng  1    14     1384 BC
+            Yin          Hsiao-hsin  1    21     1370 BC
+            Yin            Hsiao-yi  1    10     1349 BC
+            Yin             Wu-ting  1    59     1339 BC
+            Yin            Tsu-keng  1     7     1280 BC
+            Yin            Tsu-chia  1    33     1273 BC
+            Yin            Lin-hsin  1     6     1240 BC
+            Yin          K'ang-ting  1     8     1234 BC
+            Yin               Wu-yi  1     4     1226 BC
+            Yin         Wen-wu-ting  1    13     1222 BC
+            Yin               Ti-yi  1    35     1209 BC
+            Yin             Ti-hsin  1    63     1174 BC
+           Chou             Wu Wang  1     7     1111 BC
+           Chou         Ch'eng Wang  1    37     1104 BC
+           Chou          K'ang Wang  1    26     1067 BC
+           Chou           Chao Wang  1    18     1041 BC
+           Chou             Mu Wang  1    41     1023 BC
+           Chou           Kung Wang  1    16      982 BC
+           Chou          I Wang (1)  1    12      966 BC
+           Chou          Hsiao Wang  1    30      954 BC
+           Chou          I Wang (2)  1    46      924 BC
+           Chou             Li Wang  1    37      878 BC
+           Chou             Kung-ho  1    14      841 BC
+           Chou          Hsuan Wang  1    46      827 BC
+           Chou             Yu Wang  1    11      781 BC
+           Chou          P'ing Wang  1    51      770 BC
+           Chou           Huan Wang  1    23      719 BC
+           Chou         Chuang Wang  1    15      696 BC
+           Chou            Hsi Wang  1     5      681 BC
+           Chou            Hui Wang  1    25      676 BC
+           Chou         Hsiang Wang  1    33      651 BC
+           Chou         Ch'ing Wang  1     6      618 BC
+           Chou         K'uang Wang  1     6      612 BC
+           Chou           Ting Wang  1    21      606 BC
+           Chou          Chien Wang  1    14      585 BC
+           Chou           Ling Wang  1    27      571 BC
+           Chou      Ching Wang (1)  1    25      544 BC
+           Chou      Ching Wang (2)  1    44      519 BC
+           Chou           Yuan Wang  1     7      475 BC
+           Chou     Cheng-ting Wang  1    28      468 BC
+           Chou           K'ao Wang  1    15      440 BC
+           Chou       Wei-lieh Wang  1    24      425 BC
+           Chou             An Wang  1    26      401 BC
+           Chou           Lieh Wang  1     7      375 BC
+           Chou          Hsien Wang  1    48      368 BC
+           Chou     Shen-ching Wang  1     6      320 BC
+           Chou            Nan Wang  1    59      314 BC
+          Ts'in    Chao-hsiang Wang  1     5      255 BC
+          Ts'in      Hsiao-wen Wang  1     1      250 BC
+          Ts'in  Chuang-hsiang Wang  1     3      249 BC
+          Ts'in       Shih-huang Ti  1    37      246 BC
+          Ts'in            Erh-shih  1     3      209 BC
+    Western Han             Kao Tsu  1    12      206 BC
+    Western Han              Hui Ti  1     7      194 BC
+    Western Han              Lu Hou  1     8      187 BC
+    Western Han              Wen Ti  1    16      179 BC
+    Western Han              Wen Ti  2     7      163 BC
+    Western Han            Ching Ti  1     7      156 BC
+    Western Han            Ching Ti  2     6      149 BC
+    Western Han            Ching Ti  3     3      143 BC
+    Western Han               Wu Ti  1     6      140 BC
+    Western Han               Wu Ti  2     6      134 BC
+    Western Han               Wu Ti  3     6      128 BC
+    Western Han               Wu Ti  4     6      122 BC
+    Western Han               Wu Ti  5     6      116 BC
+    Western Han               Wu Ti  6     6      110 BC
+    Western Han               Wu Ti  7     4      104 BC
+    Western Han               Wu Ti  8     4      100 BC
+    Western Han               Wu Ti  9     4       96 BC
+    Western Han               Wu Ti 10     4       92 BC
+    Western Han               Wu Ti 11     2       88 BC
+    Western Han             Chao Ti  1     6       86 BC
+    Western Han             Chao Ti  2     6       80 BC
+    Western Han             Chao Ti  3     1       74 BC
+    Western Han            Hsuan Ti  1     4       73 BC
+    Western Han            Hsuan Ti  2     4       69 BC
+    Western Han            Hsuan Ti  3     4       65 BC
+    Western Han            Hsuan Ti  4     4       61 BC
+    Western Han            Hsuan Ti  5     4       57 BC
+    Western Han            Hsuan Ti  6     4       53 BC
+    Western Han            Hsuan Ti  7     1       49 BC
+    Western Han             Yuan Ti  1     5       48 BC
+    Western Han             Yuan Ti  2     5       43 BC
+    Western Han             Yuan Ti  3     5       38 BC
+    Western Han             Yuan Ti  4     1       33 BC
+    Western Han           Ch'eng Ti  1     4       32 BC
+    Western Han           Ch'eng Ti  2     4       28 BC
+    Western Han           Ch'eng Ti  3     4       24 BC
+    Western Han           Ch'eng Ti  4     4       20 BC
+    Western Han           Ch'eng Ti  5     4       16 BC
+    Western Han           Ch'eng Ti  6     4       12 BC
+    Western Han           Ch'eng Ti  7     2        8 BC
+    Western Han               Ai Ti  1     4        6 BC
+    Western Han               Ai Ti  2     2        2 BC
+    Western Han            P'ing Ti  1     5        1
+    Western Han              Ju-tzu  1     2        6
+    Western Han              Ju-tzu  2     1        8
+           Hsin           Wang Mang  1     5        9
+           Hsin           Wang Mang  2     6       14
+           Hsin           Wang Mang  3     3       20
+    Western Han      Huai-yang Wang  1     2       23
+    Eastern Han         Kuang-wu Ti  1    31       25
+    Eastern Han         Kuang-wu Ti  2     2       56
+    Eastern Han             Ming Ti  1    18       58
+    Eastern Han            Chang Ti  1     8       76
+    Eastern Han            Chang Ti  2     3       84
+    Eastern Han            Chang Ti  3     2       87
+    Eastern Han               Ho Ti  1    16       89
+    Eastern Han               Ho Ti  2     1      105
+    Eastern Han            Shang Ti  1     1      106
+    Eastern Han               An Ti  1     7      107
+    Eastern Han               An Ti  2     6      114
+    Eastern Han               An Ti  3     1      120
+    Eastern Han               An Ti  4     1      121
+    Eastern Han               An Ti  5     4      122
+    Eastern Han             Shun Ti  1     6      126
+    Eastern Han             Shun Ti  2     4      132
+    Eastern Han             Shun Ti  3     6      136
+    Eastern Han             Shun Ti  4     2      142
+    Eastern Han             Shun Ti  5     1      144
+    Eastern Han           Ch'ung Ti  1     1      145
+    Eastern Han             Chih Ti  1     1      146
+    Eastern Han             Huan Ti  1     3      147
+    Eastern Han             Huan Ti  2     1      150
+    Eastern Han             Huan Ti  3     2      151
+    Eastern Han             Huan Ti  4     2      153
+    Eastern Han             Huan Ti  5     3      155
+    Eastern Han             Huan Ti  6     9      158
+    Eastern Han             Huan Ti  7     1      167
+    Eastern Han             Ling Ti  1     4      168
+    Eastern Han             Ling Ti  2     6      172
+    Eastern Han             Ling Ti  3     6      178
+    Eastern Han             Ling Ti  4     6      184
+    Eastern Han            Hsien Ti  1     4      190
+    Eastern Han            Hsien Ti  2     2      194
+    Eastern Han            Hsien Ti  3    25      196
+        Shu Han        Chao-lieh Ti  1     2      221
+        Shu Han             Hou Chu  1    15      223
+        Shu Han             Hou Chu  2    20      238
+        Shu Han             Hou Chu  3     5      258
+        Shu Han             Hou Chu  4     1      263
+            Wei      Ch'en-liu Wang  1     1      264
+   Western Tsin               Wu Ti  1    10      265
+   Western Tsin               Wu Ti  2     5      275
+   Western Tsin               Wu Ti  3    10      280
+   Western Tsin              Hui Ti  1     1      290
+   Western Tsin              Hui Ti  2     9      291
+   Western Tsin              Hui Ti  3     1      300
+   Western Tsin              Hui Ti  4     1      301
+   Western Tsin              Hui Ti  5     2      302
+   Western Tsin              Hui Ti  6     2      304
+   Western Tsin              Hui Ti  7     1      306
+   Western Tsin             Huai Ti  1     6      307
+   Western Tsin              Min Ti  1     4      313
+   Eastern Tsin             Yuan Ti  1     1      317
+   Eastern Tsin             Yuan Ti  2     4      318
+   Eastern Tsin             Yuan Ti  3     1      322
+   Eastern Tsin             Ming Ti  1     3      323
+   Eastern Tsin           Ch'eng Ti  1     9      326
+   Eastern Tsin           Ch'eng Ti  2     8      335
+   Eastern Tsin            K'ang Ti  1     2      343
+   Eastern Tsin               Mu Ti  1    12      345
+   Eastern Tsin               Mu Ti  2     5      357
+   Eastern Tsin               Ai Ti  1     1      362
+   Eastern Tsin               Ai Ti  2     3      363
+   Eastern Tsin              Fei Ti  1     5      366
+   Eastern Tsin        Chien-wen Ti  1     2      371
+   Eastern Tsin         Hsiao-wu Ti  1     3      373
+   Eastern Tsin         Hsiao-wu Ti  2    21      376
+   Eastern Tsin               An Ti  1     5      397
+   Eastern Tsin               An Ti  2     3      402
+   Eastern Tsin               An Ti  3    14      405
+   Eastern Tsin             Kung Ti  1     1      419
+           Sung               Wu Ti  1     3      420
+           Sung              Fei Ti  1     1      423
+           Sung              Wen Ti  1    30      424
+           Sung         Hsiao-wu Ti  1     3      454
+           Sung         Hsiao-wu Ti  2     8      457
+           Sung             Ming Ti  1     7      465
+           Sung             Ming Ti  2     1      472
+           Sung              Fei Ti  1     4      473
+           Sung             Shun Ti  1     2      477
+           Ts'i              Kao Ti  1     4      479
+           Ts'i               Wu Ti  1    11      483
+           Ts'i             Ming Ti  1     4      494
+           Ts'i             Ming Ti  2     1      498
+           Ts'i        Tung-hun Hou  1     2      499
+           Ts'i               Ho Ti  1     1      501
+          Liang               Wu Ti  1    18      502
+          Liang               Wu Ti  2     7      520
+          Liang               Wu Ti  3     2      527
+          Liang               Wu Ti  4     6      529
+          Liang               Wu Ti  5    11      535
+          Liang               Wu Ti  6     1      546
+          Liang               Wu Ti  7     3      547
+          Liang        Chien-wen Ti  1     2      550
+          Liang             Yuan Ti  1     3      552
+          Liang            Ching Ti  1     1      555
+          Liang            Ching Ti  2     1      556
+          Ch'en               Wu Ti  1     3      557
+          Ch'en              Wen Ti  1     6      560
+          Ch'en              Wen Ti  2     1      566
+          Ch'en              Fei Ti  1     2      567
+          Ch'en            Hsuan Ti  1    14      569
+          Ch'en             Hou Chu  1     4      583
+          Ch'en             Hou Chu  2     3      587
+            Sui              Wen Ti  1    11      590
+            Sui              Wen Ti  2     4      601
+            Sui             Yang Ti  1    12      605
+            Sui             Kung Ti  1     1      617
+          T'ang             Kao Tsu  1     9      618
+          T'ang          T'ai Tsung  1    23      627
+          T'ang           Kao Tsung  1     6      650
+          T'ang           Kao Tsung  2     5      656
+          T'ang           Kao Tsung  3     3      661
+          T'ang           Kao Tsung  4     2      664
+          T'ang           Kao Tsung  5     2      666
+          T'ang           Kao Tsung  6     2      668
+          T'ang           Kao Tsung  7     4      670
+          T'ang           Kao Tsung  8     2      674
+          T'ang           Kao Tsung  9     3      676
+          T'ang           Kao Tsung 10     1      679
+          T'ang           Kao Tsung 11     1      680
+          T'ang           Kao Tsung 12     1      681
+          T'ang           Kao Tsung 13     1      682
+          T'ang           Kao Tsung 14     1      683
+          T'ang         Chung Tsung  1     1      684
+          T'ang              Wu Hou  1     4      685
+          T'ang        Tse-t'ien Ti  1     1      689
+          T'ang        Tse-t'ien Ti  2     2      690
+          T'ang        Tse-t'ien Ti  3     2      692
+          T'ang        Tse-t'ien Ti  4     1      694
+          T'ang        Tse-t'ien Ti  5     1      695
+          T'ang        Tse-t'ien Ti  6     1      696
+          T'ang        Tse-t'ien Ti  7     1      697
+          T'ang        Tse-t'ien Ti  8     2      698
+          T'ang        Tse-t'ien Ti  9     1      700
+          T'ang        Tse-t'ien Ti 10     4      701
+          T'ang         Chung Tsung  1     2      705
+          T'ang         Chung Tsung  2     3      707
+          T'ang           Jui Tsung  1     2      710
+          T'ang         Hsuan Tsung  1     1      712
+          T'ang         Hsuan Tsung  2    29      713
+          T'ang         Hsuan Tsung  3    14      742
+          T'ang            Su Tsung  1     2      756
+          T'ang            Su Tsung  2     2      758
+          T'ang            Su Tsung  3     2      760
+          T'ang            Su Tsung  4     1      762
+          T'ang           Tai Tsung  1     2      763
+          T'ang           Tai Tsung  2     1      765
+          T'ang           Tai Tsung  3    14      766
+          T'ang            Te Tsung  1     4      780
+          T'ang            Te Tsung  2     1      784
+          T'ang            Te Tsung  3    20      785
+          T'ang          Shun Tsung  1     1      805
+          T'ang         Hsien Tsung  1    15      806
+          T'ang            Mu Tsung  1     4      821
+          T'ang         Ching Tsung  1     2      825
+          T'ang           Wen Tsung  1     9      827
+          T'ang           Wen Tsung  2     5      836
+          T'ang            Wu Tsung  1     6      841
+          T'ang         Hsuan Tsung  1    13      847
+          T'ang            Yi Tsung  1    14      860
+          T'ang           Hsi Tsung  1     6      874
+          T'ang           Hsi Tsung  2     1      880
+          T'ang           Hsi Tsung  3     4      881
+          T'ang           Hsi Tsung  4     3      885
+          T'ang           Hsi Tsung  5     1      888
+          T'ang          Chao Tsung  1     1      889
+          T'ang          Chao Tsung  2     2      890
+          T'ang          Chao Tsung  3     2      892
+          T'ang          Chao Tsung  4     4      894
+          T'ang          Chao Tsung  5     3      898
+          T'ang          Chao Tsung  6     3      901
+          T'ang       Chao-hsuan Ti  1     3      904
+       P. Liang            T'ai Tsu  1     4      907
+       P. Liang            T'ai Tsu  2     2      911
+       P. Liang               Mo Ti  1     2      913
+       P. Liang               Mo Ti  2     6      915
+       P. Liang               Mo Ti  3     2      921
+       P. T'ang        Chuang Tsung  1     3      923
+       P. T'ang          Ming Tsung  1     4      926
+       P. T'ang          Ming Tsung  2     4      930
+       P. T'ang              Min Ti  1     1      934
+       P. T'ang              Fei Ti  1     1      935
+        P. Tsin             Kao Tsu  1     7      936
+        P. Tsin             Ch'u Ti  1     1      943
+        P. Tsin             Ch'u Ti  2     3      944
+         P. Han             Kao Tsu  1     1      947
+         P. Han             Kao Tsu  2     1      948
+         P. Han              Yin Ti  1     2      949
+        P. Chou            T'ai Tsu  1     3      951
+        P. Chou          Shih Tsung  1     6      954
+  Northern Sung            T'ai Tsu  1     3      960
+  Northern Sung            T'ai Tsu  2     5      963
+  Northern Sung            T'ai Tsu  3     8      968
+  Northern Sung          T'ai Tsung  1     8      976
+  Northern Sung          T'ai Tsung  2     4      984
+  Northern Sung          T'ai Tsung  3     2      988
+  Northern Sung          T'ai Tsung  4     5      990
+  Northern Sung          T'ai Tsung  5     3      995
+  Northern Sung          Chen Tsung  1     6      998
+  Northern Sung          Chen Tsung  2     4     1004
+  Northern Sung          Chen Tsung  3     9     1008
+  Northern Sung          Chen Tsung  4     5     1017
+  Northern Sung          Chen Tsung  5     1     1022
+  Northern Sung           Jen Tsung  1     9     1023
+  Northern Sung           Jen Tsung  2     2     1032
+  Northern Sung           Jen Tsung  3     4     1034
+  Northern Sung           Jen Tsung  4     2     1038
+  Northern Sung           Jen Tsung  5     1     1040
+  Northern Sung           Jen Tsung  6     8     1041
+  Northern Sung           Jen Tsung  7     5     1049
+  Northern Sung           Jen Tsung  8     2     1054
+  Northern Sung           Jen Tsung  9     8     1056
+  Northern Sung          Ying Tsung  1     4     1064
+  Northern Sung          Shen Tsung  1    10     1068
+  Northern Sung          Shen Tsung  2     8     1078
+  Northern Sung           Che Tsung  1     8     1086
+  Northern Sung           Che Tsung  2     4     1094
+  Northern Sung           Che Tsung  3     3     1098
+  Northern Sung           Hui Tsung  1     1     1101
+  Northern Sung           Hui Tsung  2     5     1102
+  Northern Sung           Hui Tsung  3     4     1107
+  Northern Sung           Hui Tsung  4     7     1111
+  Northern Sung           Hui Tsung  5     1     1118
+  Northern Sung           Hui Tsung  6     7     1119
+  Northern Sung         Ch'in Tsung  1     1     1126
+  Southern Sung           Kao Tsung  1     4     1127
+  Southern Sung           Kao Tsung  2    32     1131
+  Southern Sung         Hsiao Tsung  1     2     1163
+  Southern Sung         Hsiao Tsung  2     9     1165
+  Southern Sung         Hsiao Tsung  3    16     1174
+  Southern Sung         Kuang Tsung  1     5     1190
+  Southern Sung          Ning Tsung  1     6     1195
+  Southern Sung          Ning Tsung  2     4     1201
+  Southern Sung          Ning Tsung  3     3     1205
+  Southern Sung          Ning Tsung  4    17     1208
+  Southern Sung            Li Tsung  1     3     1225
+  Southern Sung            Li Tsung  2     6     1228
+  Southern Sung            Li Tsung  3     3     1234
+  Southern Sung            Li Tsung  4     4     1237
+  Southern Sung            Li Tsung  5    12     1241
+  Southern Sung            Li Tsung  6     6     1253
+  Southern Sung            Li Tsung  7     1     1259
+  Southern Sung            Li Tsung  8     5     1260
+  Southern Sung            Tu Tsung  1    10     1265
+  Southern Sung          Kung Tsung  1     1     1275
+  Southern Sung          Tuan Tsung  1     2     1276
+  Southern Sung             Ti Ping  1     2     1278
+           Yuan            Shih Tsu  1    15     1280
+           Yuan         Cheng Tsung  1     2     1295
+           Yuan         Cheng Tsung  2    11     1297
+           Yuan            Wu Tsung  1     4     1308
+           Yuan           Jen Tsung  1     2     1312
+           Yuan           Jen Tsung  2     7     1314
+           Yuan          Ying Tsung  1     3     1321
+           Yuan        T'ai-ting Ti  1     4     1324
+           Yuan          Ming Tsung  1     2     1328
+           Yuan           Wen Tsung  1     3     1330
+           Yuan             Shun Ti  1     2     1333
+           Yuan             Shun Ti  2     6     1335
+           Yuan             Shun Ti  3    27     1341
+           Ming            T'ai Tsu  1    31     1368
+           Ming              Hui Ti  1     4     1399
+           Ming          Ch'eng Tsu  1    22     1403
+           Ming           Jen Tsung  1     1     1425
+           Ming         Hsuan Tsung  1    10     1426
+           Ming          Ying Tsung  1    14     1436
+           Ming            Ching Ti  1     7     1450
+           Ming          Ying Tsung  1     8     1457
+           Ming         Hsien Tsung  1    23     1465
+           Ming         Hsiao Tsung  1    18     1488
+           Ming            Wu Tsung  1    16     1506
+           Ming          Shih Tsung  1    45     1522
+           Ming            Mu Tsung  1     6     1567
+           Ming          Shen Tsung  1    47     1573
+           Ming         Kuang Tsung  1     1     1620
+           Ming           Hsi Tsung  1     7     1621
+           Ming           Ssu Tsung  1    17     1628
+           Ming           Tang Wang  1     2     1645
+           Ming      Yung-ming Wang  1    15     1647
+         Ts'ing           Sheng Tsu  1    61     1662
+         Ts'ing          Shih Tsung  1    13     1723
+         Ts'ing           Kao Tsung  1    60     1736
+         Ts'ing           Jen Tsung  1    25     1796
+         Ts'ing         Hsuan Tsung  1    30     1821
+         Ts'ing           Wen Tsung  1    11     1851
+         Ts'ing            Mu Tsung  1    13     1862
+         Ts'ing            Te Tsung  1    34     1875
+         Ts'ing               Mo Ti  1     3     1909
+       Republic                NONE  1    88     1912
+
+Test 7. Test of chronological table with nien hao names.
+                                                           Reign
+ Dynasty Name      Emperor Name            Nien hao        starts
+--------------- ------------------- ---------------------- ------
+
+ Yu-hsiung Shih            Huang Ti                   NONE   2674 BC
+ Chi-t'ien Shih            Shao-hao                   NONE   2574 BC
+  Kao-yang Shih           Chuan-hsu                   NONE   2490 BC
+  Kao-hsin Shih              Ti K'u                   NONE   2412 BC
+  Kao-hsin Shih             Ti Chih                   NONE   2342 BC
+T'ao-t'ang Shih        T'ang Ti Yao                   NONE   2333 BC
+     Yu-yu Shih          Yu Ti Shun                   NONE   2233 BC
+           Hsia               Ta Yu                   NONE   2183 BC
+           Hsia                Ch'i                   NONE   2176 BC
+           Hsia          T'ai-k'ang                   NONE   2166 BC
+           Hsia         Chung-k'ang                   NONE   2137 BC
+           Hsia              Hsiang                   NONE   2124 BC
+           Hsia             Han-cho                   NONE   2096 BC
+           Hsia          Shao-k'ang                   NONE   2056 BC
+           Hsia                 Chu                   NONE   2034 BC
+           Hsia                Huai                   NONE   2017 BC
+           Hsia                Mang                   NONE   1991 BC
+           Hsia               Hsieh                   NONE   1973 BC
+           Hsia           Pu-chiang                   NONE   1957 BC
+           Hsia              Chiung                   NONE   1898 BC
+           Hsia                Chin                   NONE   1877 BC
+           Hsia          K'ung-chia                   NONE   1857 BC
+           Hsia                 Kao                   NONE   1826 BC
+           Hsia                  Fa                   NONE   1815 BC
+           Hsia             Li-kuei                   NONE   1802 BC
+          Shang        Ch'eng T'ang                   NONE   1751 BC
+          Shang           T'ai-chia                   NONE   1738 BC
+          Shang             Wu-ting                   NONE   1726 BC
+          Shang           T'ai-keng                   NONE   1697 BC
+          Shang          Hsiao-chia                   NONE   1672 BC
+          Shang            Yung-chi                   NONE   1655 BC
+          Shang             T'ai-wu                   NONE   1643 BC
+          Shang          Chung-ting                   NONE   1568 BC
+          Shang             Wai-jen                   NONE   1557 BC
+          Shang          Chien-chia                   NONE   1542 BC
+          Shang              Tsu-yi                   NONE   1533 BC
+          Shang            Tsu-hsin                   NONE   1513 BC
+          Shang        Ch'iang-chia                   NONE   1497 BC
+          Shang            Tsu-ting                   NONE   1472 BC
+          Shang            Nan-keng                   NONE   1440 BC
+          Shang             Hu-chia                   NONE   1415 BC
+          Shang           P'an-keng                   NONE   1398 BC
+            Yin           P'an-keng                   NONE   1384 BC
+            Yin          Hsiao-hsin                   NONE   1370 BC
+            Yin            Hsiao-yi                   NONE   1349 BC
+            Yin             Wu-ting                   NONE   1339 BC
+            Yin            Tsu-keng                   NONE   1280 BC
+            Yin            Tsu-chia                   NONE   1273 BC
+            Yin            Lin-hsin                   NONE   1240 BC
+            Yin          K'ang-ting                   NONE   1234 BC
+            Yin               Wu-yi                   NONE   1226 BC
+            Yin         Wen-wu-ting                   NONE   1222 BC
+            Yin               Ti-yi                   NONE   1209 BC
+            Yin             Ti-hsin                   NONE   1174 BC
+           Chou             Wu Wang                   NONE   1111 BC
+           Chou         Ch'eng Wang                   NONE   1104 BC
+           Chou          K'ang Wang                   NONE   1067 BC
+           Chou           Chao Wang                   NONE   1041 BC
+           Chou             Mu Wang                   NONE   1023 BC
+           Chou           Kung Wang                   NONE    982 BC
+           Chou          I Wang (1)                   NONE    966 BC
+           Chou          Hsiao Wang                   NONE    954 BC
+           Chou          I Wang (2)                   NONE    924 BC
+           Chou             Li Wang                   NONE    878 BC
+           Chou             Kung-ho                   NONE    841 BC
+           Chou          Hsuan Wang                   NONE    827 BC
+           Chou             Yu Wang                   NONE    781 BC
+           Chou          P'ing Wang                   NONE    770 BC
+           Chou           Huan Wang                   NONE    719 BC
+           Chou         Chuang Wang                   NONE    696 BC
+           Chou            Hsi Wang                   NONE    681 BC
+           Chou            Hui Wang                   NONE    676 BC
+           Chou         Hsiang Wang                   NONE    651 BC
+           Chou         Ch'ing Wang                   NONE    618 BC
+           Chou         K'uang Wang                   NONE    612 BC
+           Chou           Ting Wang                   NONE    606 BC
+           Chou          Chien Wang                   NONE    585 BC
+           Chou           Ling Wang                   NONE    571 BC
+           Chou      Ching Wang (1)                   NONE    544 BC
+           Chou      Ching Wang (2)                   NONE    519 BC
+           Chou           Yuan Wang                   NONE    475 BC
+           Chou     Cheng-ting Wang                   NONE    468 BC
+           Chou           K'ao Wang                   NONE    440 BC
+           Chou       Wei-lieh Wang                   NONE    425 BC
+           Chou             An Wang                   NONE    401 BC
+           Chou           Lieh Wang                   NONE    375 BC
+           Chou          Hsien Wang                   NONE    368 BC
+           Chou     Shen-ching Wang                   NONE    320 BC
+           Chou            Nan Wang                   NONE    314 BC
+          Ts'in    Chao-hsiang Wang                   NONE    255 BC
+          Ts'in      Hsiao-wen Wang                   NONE    250 BC
+          Ts'in  Chuang-hsiang Wang                   NONE    249 BC
+          Ts'in       Shih-huang Ti                   NONE    246 BC
+          Ts'in            Erh-shih                   NONE    209 BC
+    Western Han             Kao Tsu                   NONE    206 BC
+    Western Han              Hui Ti                   NONE    194 BC
+    Western Han              Lu Hou                   NONE    187 BC
+    Western Han              Wen Ti                 Ch'ien    179 BC
+    Western Han              Wen Ti                    Hou    163 BC
+    Western Han            Ching Ti                 Ch'ien    156 BC
+    Western Han            Ching Ti                  Chung    149 BC
+    Western Han            Ching Ti                    Hou    143 BC
+    Western Han               Wu Ti             Chien-yuan    140 BC
+    Western Han               Wu Ti             Yuan-kuang    134 BC
+    Western Han               Wu Ti                Yuan-so    128 BC
+    Western Han               Wu Ti              Yuan-shou    122 BC
+    Western Han               Wu Ti              Yuan-ting    116 BC
+    Western Han               Wu Ti              Yuan-feng    110 BC
+    Western Han               Wu Ti              T'ai-ch'u    104 BC
+    Western Han               Wu Ti              T'ien-han    100 BC
+    Western Han               Wu Ti              T'ai-shih     96 BC
+    Western Han               Wu Ti               Cheng-ho     92 BC
+    Western Han               Wu Ti               Hou-yuan     88 BC
+    Western Han             Chao Ti              Shih-yuan     86 BC
+    Western Han             Chao Ti              Yuan-feng     80 BC
+    Western Han             Chao Ti             Yuan-p'ing     74 BC
+    Western Han            Hsuan Ti               Pen-shih     73 BC
+    Western Han            Hsuan Ti               Ti-chieh     69 BC
+    Western Han            Hsuan Ti             Yuan-k'ang     65 BC
+    Western Han            Hsuan Ti             Shen-chueh     61 BC
+    Western Han            Hsuan Ti                Wu-feng     57 BC
+    Western Han            Hsuan Ti                 Kan-lu     53 BC
+    Western Han            Hsuan Ti             Huang-lung     49 BC
+    Western Han             Yuan Ti              Ch'u-yuan     48 BC
+    Western Han             Yuan Ti             Yung-kuang     43 BC
+    Western Han             Yuan Ti             Chien-chao     38 BC
+    Western Han             Yuan Ti             Ching-ning     33 BC
+    Western Han           Ch'eng Ti             Chien-shih     32 BC
+    Western Han           Ch'eng Ti               Ho-p'ing     28 BC
+    Western Han           Ch'eng Ti                Yang-so     24 BC
+    Western Han           Ch'eng Ti              Hung-chia     20 BC
+    Western Han           Ch'eng Ti              Yung-shih     16 BC
+    Western Han           Ch'eng Ti               Yuan-yen     12 BC
+    Western Han           Ch'eng Ti                 Sui-ho      8 BC
+    Western Han               Ai Ti            Chien-p'ing      6 BC
+    Western Han               Ai Ti              Yuan-shou      2 BC
+    Western Han            P'ing Ti              Yuan-shih      1
+    Western Han              Ju-tzu                Chu-she      6
+    Western Han              Ju-tzu              Ch'u-shih      8
+           Hsin           Wang Mang         Shih-chien-kuo      9
+           Hsin           Wang Mang             T'ien-feng     14
+           Hsin           Wang Mang               Ti-huang     20
+    Western Han      Huai-yang Wang              Keng-shih     23
+    Eastern Han         Kuang-wu Ti               Chien-wu     25
+    Eastern Han         Kuang-wu Ti    Chien-wu Chung-yuan     56
+    Eastern Han             Ming Ti             Yung-p'ing     58
+    Eastern Han            Chang Ti             Chien-ch'u     76
+    Eastern Han            Chang Ti                Yuan-ho     84
+    Eastern Han            Chang Ti               Chang-ho     87
+    Eastern Han               Ho Ti              Yung-yuan     89
+    Eastern Han               Ho Ti             Yuan-hsing    105
+    Eastern Han            Shang Ti              Yen-p'ing    106
+    Eastern Han               An Ti              Yung-ch'u    107
+    Eastern Han               An Ti              Yuan-ch'u    114
+    Eastern Han               An Ti              Yung-ning    120
+    Eastern Han               An Ti            Chien-kuang    121
+    Eastern Han               An Ti              Yen-kuang    122
+    Eastern Han             Shun Ti             Yung-chien    126
+    Eastern Han             Shun Ti              Yang-chia    132
+    Eastern Han             Shun Ti                Yung-ho    136
+    Eastern Han             Shun Ti                 Han-an    142
+    Eastern Han             Shun Ti            Chien-k'ang    144
+    Eastern Han           Ch'ung Ti              Yung-chia    145
+    Eastern Han             Chih Ti               Pen-ch'u    146
+    Eastern Han             Huan Ti               Chien-ho    147
+    Eastern Han             Huan Ti               Ho-p'ing    150
+    Eastern Han             Huan Ti              Yuan-chia    151
+    Eastern Han             Huan Ti             Yung-hsing    153
+    Eastern Han             Huan Ti              Yung-shou    155
+    Eastern Han             Huan Ti                Yen-hsi    158
+    Eastern Han             Huan Ti             Yung-k'ang    167
+    Eastern Han             Ling Ti             Chien-ning    168
+    Eastern Han             Ling Ti              Hsi-p'ing    172
+    Eastern Han             Ling Ti               Kuang-ho    178
+    Eastern Han             Ling Ti            Chung-p'ing    184
+    Eastern Han            Hsien Ti             Ch'u-p'ing    190
+    Eastern Han            Hsien Ti            Hsing-p'ing    194
+    Eastern Han            Hsien Ti               Chien-an    196
+        Shu Han        Chao-lieh Ti               Chang-wu    221
+        Shu Han             Hou Chu            Chien-hsing    223
+        Shu Han             Hou Chu                Yen-hsi    238
+        Shu Han             Hou Chu              Ching-yao    258
+        Shu Han             Hou Chu              Yen-hsing    263
+            Wei      Ch'en-liu Wang              Hsien-hsi    264
+   Western Tsin               Wu Ti              T'ai-shih    265
+   Western Tsin               Wu Ti             Hsien-ning    275
+   Western Tsin               Wu Ti             T'ai-k'ang    280
+   Western Tsin              Hui Ti               Yung-hsi    290
+   Western Tsin              Hui Ti             Yuan-k'ang    291
+   Western Tsin              Hui Ti             Yung-k'ang    300
+   Western Tsin              Hui Ti              Yung-ning    301
+   Western Tsin              Hui Ti                T'ai-an    302
+   Western Tsin              Hui Ti             Yung-hsing    304
+   Western Tsin              Hui Ti              Kuang-hsi    306
+   Western Tsin             Huai Ti              Yung-chia    307
+   Western Tsin              Min Ti            Chien-hsing    313
+   Eastern Tsin             Yuan Ti               Chien-wu    317
+   Eastern Tsin             Yuan Ti             T'ai-hsing    318
+   Eastern Tsin             Yuan Ti            Yung-ch'ang    322
+   Eastern Tsin             Ming Ti              T'ai-ning    323
+   Eastern Tsin           Ch'eng Ti               Hsien-ho    326
+   Eastern Tsin           Ch'eng Ti            Hsien-k'ang    335
+   Eastern Tsin            K'ang Ti             Chien-yuan    343
+   Eastern Tsin               Mu Ti                Yung-ho    345
+   Eastern Tsin               Mu Ti           Sh'eng-p'ing    357
+   Eastern Tsin               Ai Ti                Lung-ho    362
+   Eastern Tsin               Ai Ti             Hsing-ning    363
+   Eastern Tsin              Fei Ti                T'ai-ho    366
+   Eastern Tsin        Chien-wen Ti               Hsien-an    371
+   Eastern Tsin         Hsiao-wu Ti             Ning-k'ang    373
+   Eastern Tsin         Hsiao-wu Ti              T'ai-yuan    376
+   Eastern Tsin               An Ti                Lung-an    397
+   Eastern Tsin               An Ti             Yuan-hsing    402
+   Eastern Tsin               An Ti                 Yi-hsi    405
+   Eastern Tsin             Kung Ti               Yuan-hsi    419
+           Sung               Wu Ti              Yung-ch'u    420
+           Sung              Fei Ti            Ching-p'ing    423
+           Sung              Wen Ti              Yuan-chia    424
+           Sung         Hsiao-wu Ti            Hsiao-chien    454
+           Sung         Hsiao-wu Ti                Ta-ming    457
+           Sung             Ming Ti              T'ai-shih    465
+           Sung             Ming Ti                T'ai-yu    472
+           Sung              Fei Ti               Yuan-hui    473
+           Sung             Shun Ti             Sheng-ming    477
+           Ts'i              Kao Ti             Chien-yuan    479
+           Ts'i               Wu Ti              Yung-ming    483
+           Ts'i             Ming Ti               Chien-wu    494
+           Ts'i             Ming Ti              Yung-t'ai    498
+           Ts'i        Tung-hun Hou              Yung-yuan    499
+           Ts'i               Ho Ti            Chung-hsing    501
+          Liang               Wu Ti            T'ien-chien    502
+          Liang               Wu Ti              P'u-t'ung    520
+          Liang               Wu Ti               Ta-t'ung    527
+          Liang               Wu Ti         Chung-ta-t'ung    529
+          Liang               Wu Ti               Ta-t'ung    535
+          Liang               Wu Ti         Chung-ta-t'ung    546
+          Liang               Wu Ti            T'ai-ch'ing    547
+          Liang        Chien-wen Ti                 Ta-pao    550
+          Liang             Yuan Ti           Ch'eng-sheng    552
+          Liang            Ching Ti              Shao-t'ai    555
+          Liang            Ching Ti             T'ai-p'ing    556
+          Ch'en               Wu Ti              Yung-ting    557
+          Ch'en              Wen Ti             T'ien-chia    560
+          Ch'en              Wen Ti            T'ien-k'ang    566
+          Ch'en              Fei Ti               Kuang-ta    567
+          Ch'en            Hsuan Ti             T'ai-chien    569
+          Ch'en             Hou Chu                Chih-te    583
+          Ch'en             Hou Chu             Cheng-ming    587
+            Sui              Wen Ti             K'ai-hunag    590
+            Sui              Wen Ti               Jen-shou    601
+            Sui             Yang Ti                 Ta-yeh    605
+            Sui             Kung Ti                Yi-ning    617
+          T'ang             Kao Tsu                  Wu-te    618
+          T'ang          T'ai Tsung             Cheng-kuan    627
+          T'ang           Kao Tsung               Yung-hui    650
+          T'ang           Kao Tsung           Hsien-ch'ing    656
+          T'ang           Kao Tsung                Lung-so    661
+          T'ang           Kao Tsung                 Lin-te    664
+          T'ang           Kao Tsung            Ch'ien-feng    666
+          T'ang           Kao Tsung            Tsung-chang    668
+          T'ang           Kao Tsung             Hsien-heng    670
+          T'ang           Kao Tsung             Shang-yuan    674
+          T'ang           Kao Tsung                Yi-feng    676
+          T'ang           Kao Tsung               T'iao-lu    679
+          T'ang           Kao Tsung              Yung-lung    680
+          T'ang           Kao Tsung              K'ai-yueh    681
+          T'ang           Kao Tsung             Yung-ch'un    682
+          T'ang           Kao Tsung               Hung-tao    683
+          T'ang         Chung Tsung              Ssu-sheng    684
+          T'ang              Wu Hou             Ch'ui-kung    685
+          T'ang        Tse-t'ien Ti              Tsai-ch'u    689
+          T'ang        Tse-t'ien Ti             T'ien-shou    690
+          T'ang        Tse-t'ien Ti            Ch'ang-shou    692
+          T'ang        Tse-t'ien Ti               Yen-tsai    694
+          T'ang        Tse-t'ien Ti     T'ien-ts'e-wan-sui    695
+          T'ang        Tse-t'ien Ti    Wan-sui-t'ung-t'ien    696
+          T'ang        Tse-t'ien Ti              Shen-kung    697
+          T'ang        Tse-t'ien Ti               Sheng-li    698
+          T'ang        Tse-t'ien Ti              Chiu-shih    700
+          T'ang        Tse-t'ien Ti              Ch'ang-an    701
+          T'ang         Chung Tsung              Shen-lung    705
+          T'ang         Chung Tsung             Ching-lung    707
+          T'ang           Jui Tsung              Ching-yun    710
+          T'ang         Hsuan Tsung            Hsien-t'ien    712
+          T'ang         Hsuan Tsung              K'ai-yuan    713
+          T'ang         Hsuan Tsung              T'ien-pao    742
+          T'ang            Su Tsung                Chih-te    756
+          T'ang            Su Tsung            Ch'ien-yuan    758
+          T'ang            Su Tsung             Shang-yuan    760
+          T'ang            Su Tsung               Pao-ying    762
+          T'ang           Tai Tsung               Kuang-te    763
+          T'ang           Tai Tsung              Yung-t'ai    765
+          T'ang           Tai Tsung                  Ta-li    766
+          T'ang            Te Tsung            Chien-chung    780
+          T'ang            Te Tsung             Hsing-yuan    784
+          T'ang            Te Tsung             Cheng-yuan    785
+          T'ang          Shun Tsung             Yung-cheng    805
+          T'ang         Hsien Tsung                Yuan-ho    806
+          T'ang            Mu Tsung          Ch'ang-ch'ing    821
+          T'ang         Ching Tsung                 Pao-li    825
+          T'ang           Wen Tsung                T'ai-ho    827
+          T'ang           Wen Tsung            K'ai-ch'eng    836
+          T'ang            Wu Tsung             Hui-ch'ang    841
+          T'ang         Hsuan Tsung               Ta-chung    847
+          T'ang            Yi Tsung            Hsien-t'ung    860
+          T'ang           Hsi Tsung               Chien-fu    874
+          T'ang           Hsi Tsung             Kuang-ming    880
+          T'ang           Hsi Tsung               Chung-ho    881
+          T'ang           Hsi Tsung             Kuang-ch'i    885
+          T'ang           Hsi Tsung                 Wen-te    888
+          T'ang          Chao Tsung               Lung-chi    889
+          T'ang          Chao Tsung                Ta-shun    890
+          T'ang          Chao Tsung               Ching-fu    892
+          T'ang          Chao Tsung            Ch'ien-ning    894
+          T'ang          Chao Tsung              Kuang-hua    898
+          T'ang          Chao Tsung               T'ien-fu    901
+          T'ang       Chao-hsuan Ti               T'ien-yu    904
+       P. Liang            T'ai Tsu             K'ai-p'ing    907
+       P. Liang            T'ai Tsu             Ch'ien-hua    911
+       P. Liang               Mo Ti             Ch'ien-hua    913
+       P. Liang               Mo Ti             Cheng-ming    915
+       P. Liang               Mo Ti                Lung-te    921
+       P. T'ang        Chuang Tsung            T'ung-kuang    923
+       P. T'ang          Ming Tsung           T'ien-ch'eng    926
+       P. T'ang          Ming Tsung           Ch'ang-hsing    930
+       P. T'ang              Min Ti              Ying-shun    934
+       P. T'ang              Fei Ti            Ch'ing-t'ai    935
+        P. Tsin             Kao Tsu               T'ien-fu    936
+        P. Tsin             Ch'u Ti               T'ien-fu    943
+        P. Tsin             Ch'u Ti               K'ai-yun    944
+         P. Han             Kao Tsu               T'ien-fu    947
+         P. Han             Kao Tsu              Ch'ien-yu    948
+         P. Han              Yin Ti              Ch'ien-yu    949
+        P. Chou            T'ai Tsu             Kuang-shun    951
+        P. Chou          Shih Tsung               Hsien-te    954
+  Northern Sung            T'ai Tsu             Chien-lung    960
+  Northern Sung            T'ai Tsu              Ch'ien-te    963
+  Northern Sung            T'ai Tsu               K'ai-pao    968
+  Northern Sung          T'ai Tsung   T'ia-p'ing-hsing-kuo    976
+  Northern Sung          T'ai Tsung               Yung-hsi    984
+  Northern Sung          T'ai Tsung              Tuan-kung    988
+  Northern Sung          T'ai Tsung              Ch'un-hua    990
+  Northern Sung          T'ai Tsung               Chih-tao    995
+  Northern Sung          Chen Tsung            Hsien-p'ing    998
+  Northern Sung          Chen Tsung               Ching-te   1004
+  Northern Sung          Chen Tsung      Ta-chung-hsien-fu   1008
+  Northern Sung          Chen Tsung              T'ien-hsi   1017
+  Northern Sung          Chen Tsung           Ch'ien-hsing   1022
+  Northern Sung           Jen Tsung            T'ien-sheng   1023
+  Northern Sung           Jen Tsung               Ming-tao   1032
+  Northern Sung           Jen Tsung               Ching-yu   1034
+  Northern Sung           Jen Tsung               Pao-yuan   1038
+  Northern Sung           Jen Tsung             K'ang-ting   1040
+  Northern Sung           Jen Tsung              Ch'ing-li   1041
+  Northern Sung           Jen Tsung               Huang-yu   1049
+  Northern Sung           Jen Tsung                Chih-ho   1054
+  Northern Sung           Jen Tsung                Chia-yu   1056
+  Northern Sung          Ying Tsung             Chih-p'ing   1064
+  Northern Sung          Shen Tsung               Hsi-ning   1068
+  Northern Sung          Shen Tsung              Yuan-feng   1078
+  Northern Sung           Che Tsung                Yuan-yu   1086
+  Northern Sung           Che Tsung             Shao-sheng   1094
+  Northern Sung           Che Tsung                Yuan-fu   1098
+  Northern Sung           Hui Tsung  Chien-chung-tsing-kuo   1101
+  Northern Sung           Hui Tsung            Ch'ung-ning   1102
+  Northern Sung           Hui Tsung                Ta-kuan   1107
+  Northern Sung           Hui Tsung               Cheng-ho   1111
+  Northern Sung           Hui Tsung              Ch'ung-ho   1118
+  Northern Sung           Hui Tsung               Hsuan-ho   1119
+  Northern Sung         Ch'in Tsung            Ching-k'ang   1126
+  Southern Sung           Kao Tsung              Chien-yen   1127
+  Southern Sung           Kao Tsung             Shao-hsing   1131
+  Southern Sung         Hsiao Tsung             Lung-hsing   1163
+  Southern Sung         Hsiao Tsung             Ch'ien-tao   1165
+  Southern Sung         Hsiao Tsung              Ch'un-hsi   1174
+  Southern Sung         Kuang Tsung               Shao-hsi   1190
+  Southern Sung          Ning Tsung            Ch'ing-yuan   1195
+  Southern Sung          Ning Tsung              Chia-t'ai   1201
+  Southern Sung          Ning Tsung               K'ai-hsi   1205
+  Southern Sung          Ning Tsung              Chia-ting   1208
+  Southern Sung            Li Tsung             Pao-ch'ing   1225
+  Southern Sung            Li Tsung              Shao-ting   1228
+  Southern Sung            Li Tsung             Tuan-p'ing   1234
+  Southern Sung            Li Tsung               Chia-hsi   1237
+  Southern Sung            Li Tsung               Ch'un-yu   1241
+  Southern Sung            Li Tsung                 Pao-yu   1253
+  Southern Sung            Li Tsung            K'ai-ch'ing   1259
+  Southern Sung            Li Tsung             Ching-ting   1260
+  Southern Sung            Tu Tsung            Hsien-ch'un   1265
+  Southern Sung          Kung Tsung                  Te-yu   1275
+  Southern Sung          Tuan Tsung              Ching-yen   1276
+  Southern Sung             Ti Ping           Hsiang-hsing   1278
+           Yuan            Shih Tsu              Chih-yuan   1280
+           Yuan         Cheng Tsung             Yuan-cheng   1295
+           Yuan         Cheng Tsung                  Ta-te   1297
+           Yuan            Wu Tsung                Chih-ta   1308
+           Yuan           Jen Tsung           Huang-ch'ing   1312
+           Yuan           Jen Tsung                 Yen-yu   1314
+           Yuan          Ying Tsung              Chih-chih   1321
+           Yuan        T'ai-ting Ti              T'ai-ting   1324
+           Yuan          Ming Tsung               T'ien-li   1328
+           Yuan           Wen Tsung              Chih-shun   1330
+           Yuan             Shun Ti             Yuan-t'ung   1333
+           Yuan             Shun Ti              Chih-yuan   1335
+           Yuan             Shun Ti             Chih-cheng   1341
+           Ming            T'ai Tsu                Hung-wu   1368
+           Ming              Hui Ti              Chien-wen   1399
+           Ming          Ch'eng Tsu                Yung-lo   1403
+           Ming           Jen Tsung               Hung-hsi   1425
+           Ming         Hsuan Tsung               Hsuan-te   1426
+           Ming          Ying Tsung            Cheng-t'ung   1436
+           Ming            Ching Ti             Ching-t'ai   1450
+           Ming          Ying Tsung             T'ien-shun   1457
+           Ming         Hsien Tsung             Ch'eng-hua   1465
+           Ming         Hsiao Tsung              Hung-chih   1488
+           Ming            Wu Tsung               Cheng-te   1506
+           Ming          Shih Tsung             Chia-tsing   1522
+           Ming            Mu Tsung            Lung-ch'ing   1567
+           Ming          Shen Tsung                 Wan-li   1573
+           Ming         Kuang Tsung            T'ai-ch'ang   1620
+           Ming           Hsi Tsung             T'ien-ch'i   1621
+           Ming           Ssu Tsung           Ch'ung-cheng   1628
+           Ming           Tang Wang                Lung-wu   1645
+           Ming      Yung-ming Wang                Yung-li   1647
+         Ts'ing           Sheng Tsu              K'ang-hsi   1662
+         Ts'ing          Shih Tsung             Yung-cheng   1723
+         Ts'ing           Kao Tsung            Ch'ien-lung   1736
+         Ts'ing           Jen Tsung            Chia-ch'ing   1796
+         Ts'ing         Hsuan Tsung              Tao-kuang   1821
+         Ts'ing           Wen Tsung             Hsien-feng   1851
+         Ts'ing            Mu Tsung             T'ung-chih   1862
+         Ts'ing            Te Tsung              Kuang-hsi   1875
+         Ts'ing               Mo Ti            Hsuan-t'ung   1909
+       Republic                NONE                   NONE   1912
+
+End of Chinese calendar tests for standard indices.

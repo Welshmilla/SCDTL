@@ -1,0 +1,12 @@
+Exhaustive test of Goddess Lunar Calendar conversions.
+
+1. Test of JD# / GLC date conversion.
+Test of JD# 237819 through 24429276.
+- Input  -   Goddess Lunar  Date   - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of GLC calendar round-trip conversion test.

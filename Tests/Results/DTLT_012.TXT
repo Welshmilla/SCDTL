@@ -1,0 +1,15 @@
+
+Test of make_date function.
+
+1. Test of direct entry.
+Year : 1582  Month : 10  Day :  4
+
+2. Test of entry from variables.
+Year : 1999  Month : 12  Day : 31
+
+3. Test of entry from table.
+Year : 1991  Month :  1  Day : 13
+Year : 1992  Month : 11  Day : 29
+Year : 1450  Month :  6  Day :  4
+
+End of test of make functions.

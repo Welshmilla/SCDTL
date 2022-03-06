@@ -1,0 +1,190 @@
+Test of Hatcher generalized equations.
+
+Test of mobile calendars.
+1. Test of Egyptian calendar - round trip.
+                   Egyptian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+
+Total error changes : 0
+
+2. Test of Armenian calendar - round trip.
+                   Armenian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+
+Total error changes : 0
+
+3. Test of Khwarizmian calendar - round trip.
+                Khwarizmian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+
+Total error changes : 0
+
+4. Test of Persian calendar - round trip.
+                    Persian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+   1952063      1     1   1      1951673          390
+   1952308      1    10   1      1952308            0
+   1952428      2     1   1      1952038          390
+   1952673      2    10   1      1952673            0
+   1952793      3     1   1      1952403          390
+   1953038      3    10   1      1953038            0
+   1953158      4     1   1      1952768          390
+   1953403      4    10   1      1953403            0
+   1953523      5     1   1      1953133          390
+
+Total error changes : 9
+
+Test of Alexandrian calendars.
+5. Test of Alexandrian calendar - round trip.
+                Alexandrian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+   -284654      2     1  -3      -284292         -362
+   -284649      3   -10 -28      -284647           -2
+   -284289      3     1  -4      -283928         -361
+   -284283      4   -10 -28      -284282           -1
+   -283923      4     1  -3      -283562         -361
+   -283918      5   -10 -28      -283917           -1
+   -283558      5     1  -3      -283196         -362
+   -283553      6   -10 -28      -283551           -2
+   -283193      6     1  -3      -282831         -362
+
+Total error changes : 9
+
+6. Test of Ethiopic calendar - round trip.
+                   Ethiopic
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+   1724581      1     1   1      1724221          360
+   1724586      2     1   1      1724586            0
+   1724946      2     1   1      1724586          360
+   1724951      3     1   1      1724951            0
+   1725311      3     1   1      1724951          360
+   1725317      4     1   1      1725317            0
+   1725677      4     1   1      1725317          360
+   1725682      5     1   1      1725682            0
+
+Total error changes : 8
+
+7. Test of Coptic calendar - round trip.
+                     Coptic
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+   1825390      1     1   1      1825030          360
+   1825395      2     1   1      1825395            0
+   1825755      2     1   1      1825395          360
+   1825760      3     1   1      1825760            0
+   1826120      3     1   1      1825760          360
+   1826126      4     1   1      1826126            0
+   1826486      4     1   1      1826126          360
+   1826491      5     1   1      1826491            0
+
+Total error changes : 8
+
+Test of Julian calendars.
+8. Test of Macedonian calendar - round trip.
+                 Macedonian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+   1607709      1     1   1      1607342          367
+   1607739      1     2   1      1607373          366
+   1607770      1     3   1      1607403          367
+   1607800      1     4   1      1607434          366
+   1607862      1     6   1      1607495          367
+   1607890      1     7   1      1607890            0
+   1608074      2     1   1      1607707          367
+   1608104      2     2   1      1607738          366
+   1608135      2     3   1      1607768          367
+   1608165      2     4   1      1607799          366
+   1608227      2     6   1      1607860          367
+   1608255      2     7   1      1608255            0
+   1608439      3     1   1      1608072          367
+   1608469      3     2   1      1608103          366
+   1608500      3     3   1      1608133          367
+   1608530      3     4   1      1608164          366
+   1608592      3     6   1      1608225          367
+   1608621      3     7   1      1608621            0
+   1608805      4     1   1      1608438          367
+   1608835      4     2   1      1608469          366
+   1608866      4     3   1      1608499          367
+   1608896      4     4   1      1608530          366
+   1608958      4     6   1      1608591          367
+   1608986      4     7   1      1608986            0
+   1609170      5     1   1      1608803          367
+
+Total error changes : 25
+
+9. Test of Julian calendar - round trip.
+                     Julian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+   1721424      1     1   1      1721058          366
+   1721455      1     2   1      1721088          367
+   1721483      1     3   1      1721483            0
+   1721789      2     1   1      1721423          366
+   1721820      2     2   1      1721453          367
+   1721848      2     3   1      1721848            0
+   1722154      3     1   1      1721788          366
+   1722185      3     2   1      1721818          367
+   1722213      3     3   1      1722213            0
+   1722519      4     1   1      1722153          366
+   1722550      4     2   1      1722183          367
+   1722579      4     3   1      1722579            0
+   1722885      5     1   1      1722519          366
+
+Total error changes : 13
+
+10. Test of Syrian calendar - round trip.
+                     Syrian
+---Input--   ---- Date ----   --Output--
+Julian Day   Year Month Day   Julian Day   ---Error--
+----------   ---- ----- ---   ----------   ----------
+
+   1607739      1     1   1      1607373          366
+   1607770      1     2   1      1607403          367
+   1607800      1     3   1      1607434          366
+   1607862      1     5   1      1607495          367
+   1607890      1     6   1      1607890            0
+   1608104      2     1   1      1607738          366
+   1608135      2     2   1      1607768          367
+   1608165      2     3   1      1607799          366
+   1608227      2     5   1      1607860          367
+   1608255      2     6   1      1608255            0
+   1608469      3     1   1      1608103          366
+   1608500      3     2   1      1608133          367
+   1608530      3     3   1      1608164          366
+   1608592      3     5   1      1608225          367
+   1608621      3     6   1      1608621            0
+   1608835      4     1   1      1608469          366
+   1608866      4     2   1      1608499          367
+   1608896      4     3   1      1608530          366
+   1608958      4     5   1      1608591          367
+   1608986      4     6   1      1608986            0
+   1609200      5     1   1      1608834          366
+
+Total error changes : 21
+
+
+End of Hatcher generalized equations test.

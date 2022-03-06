@@ -1,0 +1,14 @@
+Exhaustive test of Syrian calendar conversions.
+1. Test of JD# / Syrian date conversion.
+Range information:
+Begin date Year     1 Month  1 Day  1  JD#    1607739
+End   date Year 32767 Month 12 Day 30  JD#   13575885
+
+- Input  -   --- Syrian Date ---   - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Syrian calendar round-trip conversion test.

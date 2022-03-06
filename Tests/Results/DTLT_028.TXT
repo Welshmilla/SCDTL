@@ -1,0 +1,264 @@
+Tests of Jewish calendar month name and length functions.
+
+
+1. Test of Jewish month names and month lengths.
+
+A.M. Year   Month   Month Name   Days in Month
+---------   -----   ----------   -------------
+
+   5701        1        Tishri       30
+   5701        2       Heshvan       29
+   5701        3        Kislev       30
+   5701        4         Tevet       29
+   5701        5        Shevat       30
+   5701        6          Adar       29
+   5701        7         Nisan       30
+   5701        8          Iyar       29
+   5701        9         Sivan       30
+   5701       10        Tammuz       29
+   5701       11            Av       30
+   5701       12          Elul       29
+
+   5702        1        Tishri       30
+   5702        2       Heshvan       30
+   5702        3        Kislev       30
+   5702        4         Tevet       29
+   5702        5        Shevat       30
+   5702        6          Adar       29
+   5702        7         Nisan       30
+   5702        8          Iyar       29
+   5702        9         Sivan       30
+   5702       10        Tammuz       29
+   5702       11            Av       30
+   5702       12          Elul       29
+
+   5703        1        Tishri       30
+   5703        2       Heshvan       29
+   5703        3        Kislev       29
+   5703        4         Tevet       29
+   5703        5        Shevat       30
+   5703        6        Adar I       30
+   5703        7       Adar II       29
+   5703        8         Nisan       30
+   5703        9          Iyar       29
+   5703       10         Sivan       30
+   5703       11        Tammuz       29
+   5703       12            Av       30
+   5703       13          Elul       29
+
+   5704        1        Tishri       30
+   5704        2       Heshvan       29
+   5704        3        Kislev       30
+   5704        4         Tevet       29
+   5704        5        Shevat       30
+   5704        6          Adar       29
+   5704        7         Nisan       30
+   5704        8          Iyar       29
+   5704        9         Sivan       30
+   5704       10        Tammuz       29
+   5704       11            Av       30
+   5704       12          Elul       29
+
+   5705        1        Tishri       30
+   5705        2       Heshvan       30
+   5705        3        Kislev       30
+   5705        4         Tevet       29
+   5705        5        Shevat       30
+   5705        6          Adar       29
+   5705        7         Nisan       30
+   5705        8          Iyar       29
+   5705        9         Sivan       30
+   5705       10        Tammuz       29
+   5705       11            Av       30
+   5705       12          Elul       29
+
+   5706        1        Tishri       30
+   5706        2       Heshvan       29
+   5706        3        Kislev       29
+   5706        4         Tevet       29
+   5706        5        Shevat       30
+   5706        6        Adar I       30
+   5706        7       Adar II       29
+   5706        8         Nisan       30
+   5706        9          Iyar       29
+   5706       10         Sivan       30
+   5706       11        Tammuz       29
+   5706       12            Av       30
+   5706       13          Elul       29
+
+   5707        1        Tishri       30
+   5707        2       Heshvan       29
+   5707        3        Kislev       30
+   5707        4         Tevet       29
+   5707        5        Shevat       30
+   5707        6          Adar       29
+   5707        7         Nisan       30
+   5707        8          Iyar       29
+   5707        9         Sivan       30
+   5707       10        Tammuz       29
+   5707       11            Av       30
+   5707       12          Elul       29
+
+   5708        1        Tishri       30
+   5708        2       Heshvan       30
+   5708        3        Kislev       30
+   5708        4         Tevet       29
+   5708        5        Shevat       30
+   5708        6        Adar I       30
+   5708        7       Adar II       29
+   5708        8         Nisan       30
+   5708        9          Iyar       29
+   5708       10         Sivan       30
+   5708       11        Tammuz       29
+   5708       12            Av       30
+   5708       13          Elul       29
+
+   5709        1        Tishri       30
+   5709        2       Heshvan       30
+   5709        3        Kislev       30
+   5709        4         Tevet       29
+   5709        5        Shevat       30
+   5709        6          Adar       29
+   5709        7         Nisan       30
+   5709        8          Iyar       29
+   5709        9         Sivan       30
+   5709       10        Tammuz       29
+   5709       11            Av       30
+   5709       12          Elul       29
+
+   5710        1        Tishri       30
+   5710        2       Heshvan       29
+   5710        3        Kislev       29
+   5710        4         Tevet       29
+   5710        5        Shevat       30
+   5710        6          Adar       29
+   5710        7         Nisan       30
+   5710        8          Iyar       29
+   5710        9         Sivan       30
+   5710       10        Tammuz       29
+   5710       11            Av       30
+   5710       12          Elul       29
+
+   5711        1        Tishri       30
+   5711        2       Heshvan       29
+   5711        3        Kislev       30
+   5711        4         Tevet       29
+   5711        5        Shevat       30
+   5711        6        Adar I       30
+   5711        7       Adar II       29
+   5711        8         Nisan       30
+   5711        9          Iyar       29
+   5711       10         Sivan       30
+   5711       11        Tammuz       29
+   5711       12            Av       30
+   5711       13          Elul       29
+
+   5712        1        Tishri       30
+   5712        2       Heshvan       30
+   5712        3        Kislev       30
+   5712        4         Tevet       29
+   5712        5        Shevat       30
+   5712        6          Adar       29
+   5712        7         Nisan       30
+   5712        8          Iyar       29
+   5712        9         Sivan       30
+   5712       10        Tammuz       29
+   5712       11            Av       30
+   5712       12          Elul       29
+
+   5713        1        Tishri       30
+   5713        2       Heshvan       30
+   5713        3        Kislev       30
+   5713        4         Tevet       29
+   5713        5        Shevat       30
+   5713        6          Adar       29
+   5713        7         Nisan       30
+   5713        8          Iyar       29
+   5713        9         Sivan       30
+   5713       10        Tammuz       29
+   5713       11            Av       30
+   5713       12          Elul       29
+
+   5714        1        Tishri       30
+   5714        2       Heshvan       29
+   5714        3        Kislev       29
+   5714        4         Tevet       29
+   5714        5        Shevat       30
+   5714        6        Adar I       30
+   5714        7       Adar II       29
+   5714        8         Nisan       30
+   5714        9          Iyar       29
+   5714       10         Sivan       30
+   5714       11        Tammuz       29
+   5714       12            Av       30
+   5714       13          Elul       29
+
+   5715        1        Tishri       30
+   5715        2       Heshvan       29
+   5715        3        Kislev       30
+   5715        4         Tevet       29
+   5715        5        Shevat       30
+   5715        6          Adar       29
+   5715        7         Nisan       30
+   5715        8          Iyar       29
+   5715        9         Sivan       30
+   5715       10        Tammuz       29
+   5715       11            Av       30
+   5715       12          Elul       29
+
+   5716        1        Tishri       30
+   5716        2       Heshvan       30
+   5716        3        Kislev       30
+   5716        4         Tevet       29
+   5716        5        Shevat       30
+   5716        6          Adar       29
+   5716        7         Nisan       30
+   5716        8          Iyar       29
+   5716        9         Sivan       30
+   5716       10        Tammuz       29
+   5716       11            Av       30
+   5716       12          Elul       29
+
+   5717        1        Tishri       30
+   5717        2       Heshvan       30
+   5717        3        Kislev       30
+   5717        4         Tevet       29
+   5717        5        Shevat       30
+   5717        6        Adar I       30
+   5717        7       Adar II       29
+   5717        8         Nisan       30
+   5717        9          Iyar       29
+   5717       10         Sivan       30
+   5717       11        Tammuz       29
+   5717       12            Av       30
+   5717       13          Elul       29
+
+   5718        1        Tishri       30
+   5718        2       Heshvan       29
+   5718        3        Kislev       30
+   5718        4         Tevet       29
+   5718        5        Shevat       30
+   5718        6          Adar       29
+   5718        7         Nisan       30
+   5718        8          Iyar       29
+   5718        9         Sivan       30
+   5718       10        Tammuz       29
+   5718       11            Av       30
+   5718       12          Elul       29
+
+   5719        1        Tishri       30
+   5719        2       Heshvan       29
+   5719        3        Kislev       29
+   5719        4         Tevet       29
+   5719        5        Shevat       30
+   5719        6        Adar I       30
+   5719        7       Adar II       29
+   5719        8         Nisan       30
+   5719        9          Iyar       29
+   5719       10         Sivan       30
+   5719       11        Tammuz       29
+   5719       12            Av       30
+   5719       13          Elul       29
+
+
+End of Jewish calendar tests.

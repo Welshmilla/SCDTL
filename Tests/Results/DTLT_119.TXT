@@ -1,0 +1,70 @@
+Test of days in month for year routine.
+1. Test of month validation.
+Year    Month   Days   Valid
+-----   -----   ----   -----
+
+ 1995       0      0      No
+ 1995       1     31     Yes
+ 1995       2     28     Yes
+ 1995       3     31     Yes
+ 1995       4     30     Yes
+ 1995       5     31     Yes
+ 1995       6     30     Yes
+ 1995       7     31     Yes
+ 1995       8     31     Yes
+ 1995       9     30     Yes
+ 1995      10     31     Yes
+ 1995      11     30     Yes
+ 1995      12     31     Yes
+ 1995      13      0      No
+
+2. Test of February.
+Year    Month   Days   Valid
+-----   -----   ----   -----
+
+ 1800       2     28     Yes
+ 1804       2     29     Yes
+  703       2     28     Yes
+  704       2     29     Yes
+
+3. Test of B.C. dates - common year.
+Year    Month   Days   Valid
+-----   -----   ----   -----
+
+   -3       1     31     Yes
+   -3       2     28     Yes
+   -3       3     31     Yes
+   -3       4     30     Yes
+   -3       5     31     Yes
+   -3       6     30     Yes
+   -3       7     31     Yes
+   -3       8     31     Yes
+   -3       9     30     Yes
+   -3      10     31     Yes
+   -3      11     30     Yes
+   -3      12     31     Yes
+
+4. Test of B.C. dates - leap year.
+Year    Month   Days   Valid
+-----   -----   ----   -----
+
+    0       1     31     Yes
+    0       2     29     Yes
+    0       3     31     Yes
+    0       4     30     Yes
+    0       5     31     Yes
+    0       6     30     Yes
+    0       7     31     Yes
+    0       8     31     Yes
+    0       9     30     Yes
+    0      10     31     Yes
+    0      11     30     Yes
+    0      12     31     Yes
+
+5. Test of October 1582.
+Year    Month   Days   Valid
+-----   -----   ----   -----
+
+ 1582      10     21     Yes
+
+End of days in month for year routine tests.

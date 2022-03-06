@@ -1,0 +1,14 @@
+Exhaustive test of Islamic calendar conversions.
+1. Test of JD# / Islamic date conversion.
+Range information:
+Begin date Year     1 Month  1 Day  1  JD#    1948440
+End   date Year 32767 Month 12 Day 30  JD#   13559972
+
+- Input  -   -- Islamic Date ---   - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Islamic calendar round-trip conversion test.

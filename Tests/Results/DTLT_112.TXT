@@ -1,0 +1,13 @@
+1. Test 'epact_gregorian ()' routine.
+Test 31184 years - A.D. 1583 to 32766.
+Elapsed time :  48.000000 seconds.
+
+2. Test 'epact_gregorian_obeirne_1 ()' routine.
+Test 31184 years - A.D. 1583 to 32766.
+Elapsed time :  12.000000 seconds.
+
+3. Test 'epact_gregorian_obeirne_2 ()' routine.
+Test 31184 years - A.D. 1583 to 32766.
+Elapsed time :  15.000000 seconds.
+
+End of speed test of Gregorian epact functions.

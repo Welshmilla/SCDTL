@@ -1,0 +1,153 @@
+Test 1. The strftime () function - day of week.
+     Date         DOW   Day of Week
+---------------   ---   -----------
+
+Sun Jan 2, 1994   Sun   Sunday
+Mon Jan 3, 1994   Mon   Monday
+Tue Jan 4, 1994   Tue   Tuesday
+Wed Jan 5, 1994   Wed   Wednesday
+Thu Jan 6, 1994   Thu   Thursday
+Fri Jan 7, 1994   Fri   Friday
+Sat Jan 8, 1994   Sat   Saturday
+
+Test 2. The strftime () function - month.
+     Date         Mo.   Month Name
+---------------   ---   -----------
+
+Sat Jan 1, 1994   Jan   January
+Tue Feb 1, 1994   Feb   February
+Tue Mar 1, 1994   Mar   March
+Fri Apr 1, 1994   Apr   April
+Sun May 1, 1994   May   May
+Wed Jun 1, 1994   Jun   June
+Fri Jul 1, 1994   Jul   July
+Mon Aug 1, 1994   Aug   August
+Thu Sep 1, 1994   Sep   September
+Sat Oct 1, 1994   Oct   October
+Tue Nov 1, 1994   Nov   November
+Thu Dec 1, 1994   Dec   December
+
+Test 3. The strftime () function - week number.
+                  Su   Mo
+     Date         Wk   Wk
+---------------   --   --
+
+Sat Jan 1, 1994   00   00
+Sun Jan 2, 1994   01   00
+Mon Jan 3, 1994   01   01
+Tue Jan 4, 1994   01   01
+Wed Jan 5, 1994   01   01
+Thu Jan 6, 1994   01   01
+Fri Jan 7, 1994   01   01
+Sat Jan 8, 1994   01   01
+
+Sun Jan 1, 1978   00   00
+Mon Jan 2, 1978   00   00
+Tue Jan 3, 1978   00   00
+Wed Jan 4, 1978   00   00
+Thu Jan 5, 1978   00   00
+Fri Jan 6, 1978   00   00
+Sat Jan 7, 1978   00   00
+Sun Jan 8, 1978   01   00
+
+Mon Jan 1, 1990   00   00
+Tue Jan 2, 1990   00   00
+Wed Jan 3, 1990   00   00
+Thu Jan 4, 1990   00   00
+Fri Jan 5, 1990   00   00
+Sat Jan 6, 1990   00   00
+Sun Jan 7, 1990   01   00
+Mon Jan 8, 1990   01   01
+
+
+Test 4. Pushing mktime () and time_t.
+      Date/time              time_t          Equivalent time
+------------------------   ----------   ------------------------
+
+Thu Jan 01 00:00:00 1970        18000   Thu Jan 01 00:00:00 1970
+Fri Jan 01 00:00:00 1971     31554000   Fri Jan 01 00:00:00 1971
+Sat Jan 01 00:00:00 1972     63090000   Sat Jan 01 00:00:00 1972
+Mon Jan 01 00:00:00 1973     94712400   Mon Jan 01 00:00:00 1973
+Tue Jan 01 00:00:00 1974    126248400   Tue Jan 01 00:00:00 1974
+Wed Jan 01 00:00:00 1975    157784400   Wed Jan 01 00:00:00 1975
+Thu Jan 01 00:00:00 1976    189320400   Thu Jan 01 00:00:00 1976
+Sat Jan 01 00:00:00 1977    220942800   Sat Jan 01 00:00:00 1977
+Sun Jan 01 00:00:00 1978    252478800   Sun Jan 01 00:00:00 1978
+Mon Jan 01 00:00:00 1979    284014800   Mon Jan 01 00:00:00 1979
+Tue Jan 01 00:00:00 1980    315550800   Tue Jan 01 00:00:00 1980
+
+Tue Jan 01 00:00:00 2030   1893474000   Tue Jan 01 00:00:00 2030
+Wed Jan 01 00:00:00 2031   1925010000   Wed Jan 01 00:00:00 2031
+Thu Jan 01 00:00:00 2032   1956546000   Thu Jan 01 00:00:00 2032
+Sat Jan 01 00:00:00 2033   1988168400   Sat Jan 01 00:00:00 2033
+Sun Jan 01 00:00:00 2034   2019704400   Sun Jan 01 00:00:00 2034
+Mon Jan 01 00:00:00 2035   2051240400   Mon Jan 01 00:00:00 2035
+Tue Jan 01 00:00:00 2036   2082776400   Tue Jan 01 00:00:00 2036
+Thu Jan 01 00:00:00 2037   2114398800   Thu Jan 01 00:00:00 2037
+Fri Jan 01 00:00:00 2038   2145934800   Fri Jan 01 00:00:00 2038
+Fri Jan 01 00:00:00 2039           -1   Thu Jan 01 -05:00:-01 1970
+Fri Jan 01 00:00:00 2040           -1   Thu Jan 01 -05:00:-01 1970
+
+Thu Jan 01 00:00:00 1970        18000   Thu Jan 01 00:00:00 1970
+Thu Jan 01 00:00:00 1969           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1968           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1967           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1966           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1965           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1964           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1963           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1962           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1961           -1   Thu Jan 01 -05:00:-01 1970
+
+Thu Jan 01 00:00:00 1910           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1909           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1908           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1907           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1906           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1905           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1904           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1903           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1902           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1901           -1   Thu Jan 01 -05:00:-01 1970
+Thu Jan 01 00:00:00 1900           -1   Thu Jan 01 -05:00:-01 1970
+
+Test 5. GMT and time zone in ANSI C.
+
+GMT   time : Fri May 03 06:14:09 1996
+
+Local time : Fri May 03 02:14:09 1996
+
+Time zone  : EST
+
+Test 6. Daylight Savings Time (DST) rules in ANSI C.
+
+-- Date --        DST     DST
+Year Mo Da   Hr   Is    Should Be   Equal
+---- -- --   --   ---   ---------   -----
+
+1970  4 26    1     1           0   No
+1970  4 26    4     1           1   Yes
+1970 10 25    1     1           1   Yes
+1970 10 25    4     1           0   No
+1974  1  6    1     0           0   Yes
+1974  1  6    4     0           1   No
+1974 10 27    1     1           1   Yes
+1974 10 27    4     1           0   No
+1975  2 23    1     0           0   Yes
+1975  2 23    4     0           1   No
+1975 10 26    1     1           1   Yes
+1975 10 26    4     1           0   No
+1976  4 25    1     1           0   No
+1976  4 25    4     1           1   Yes
+1976 10 31    1     0           1   No
+1976 10 31    4     0           0   Yes
+1987  4  5    1     1           0   No
+1987  4  5    4     1           1   Yes
+1987 10 25    1     1           1   Yes
+1987 10 25    4     1           0   No
+1992  4  5    1     1           0   No
+1992  4  5    4     1           1   Yes
+1992 10 25    1     1           1   Yes
+1992 10 25    4     1           0   No
+
+End of ANSI C date/time function tests.

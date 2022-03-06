@@ -1,0 +1,340 @@
+Test of special date functions for the 14 Kebioth.
+
+Year A.M. : 5726
+
+       Rosh Hashanah : 5726   Tishri  1   1965  September 27
+    Fast of Gedaliah : 5726   Tishri  3   1965  September 29
+          Yom Kippur : 5726   Tishri 10   1965    October  6
+             Succoth : 5726   Tishri 15   1965    October 11
+       Hoshana Rabba : 5726   Tishri 21   1965    October 17
+    Shemini Atzereth : 5726   Tishri 22   1965    October 18
+       Simhath Torah : 5726   Tishri 23   1965    October 19
+     Hanukah (begin) : 5726   Kislev 25   1965   December 19
+       Hanukah (end) : 5726    Tevet  3   1965   December 26
+       Fast of Tevet : 5726    Tevet 10   1966    January  2
+       Hamishah Asar : 5726   Shevat 15   1966   February  5
+      Fast of Esther : 5726     Adar 11   1966      March  3
+               Purim : 5726     Adar 14   1966      March  6
+       Shushan Purim : 5726     Adar 15   1966      March  7
+  Fast of First Born : 5726    Nisan 14   1966      April  4
+    Passover (begin) : 5726    Nisan 15   1966      April  5
+      Passover (end) : 5726    Nisan 22   1966      April 12
+          Lag Baomer : 5726     Iyar 18   1966        May  8
+            Shavuoth : 5726    Sivan  6   1966        May 25
+      Fast of Tammuz : 5726   Tammuz 17   1966       July  5
+          Fast of Av : 5726       Av  9   1966       July 26
+
+Year A.M. : 5737
+
+       Rosh Hashanah : 5737   Tishri  1   1976  September 25
+    Fast of Gedaliah : 5737   Tishri  3   1976  September 27
+          Yom Kippur : 5737   Tishri 10   1976    October  4
+             Succoth : 5737   Tishri 15   1976    October  9
+       Hoshana Rabba : 5737   Tishri 21   1976    October 15
+    Shemini Atzereth : 5737   Tishri 22   1976    October 16
+       Simhath Torah : 5737   Tishri 23   1976    October 17
+     Hanukah (begin) : 5737   Kislev 25   1976   December 17
+       Hanukah (end) : 5737    Tevet  3   1976   December 24
+       Fast of Tevet : 5737    Tevet 10   1976   December 31
+       Hamishah Asar : 5737   Shevat 15   1977   February  3
+      Fast of Esther : 5737     Adar 13   1977      March  3
+               Purim : 5737     Adar 14   1977      March  4
+       Shushan Purim : 5737     Adar 15   1977      March  5
+  Fast of First Born : 5737    Nisan 12   1977      March 31
+    Passover (begin) : 5737    Nisan 15   1977      April  3
+      Passover (end) : 5737    Nisan 22   1977      April 10
+          Lag Baomer : 5737     Iyar 18   1977        May  6
+            Shavuoth : 5737    Sivan  6   1977        May 23
+      Fast of Tammuz : 5737   Tammuz 17   1977       July  3
+          Fast of Av : 5737       Av  9   1977       July 24
+
+Year A.M. : 5735
+
+       Rosh Hashanah : 5735   Tishri  1   1974  September 17
+    Fast of Gedaliah : 5735   Tishri  3   1974  September 19
+          Yom Kippur : 5735   Tishri 10   1974  September 26
+             Succoth : 5735   Tishri 15   1974    October  1
+       Hoshana Rabba : 5735   Tishri 21   1974    October  7
+    Shemini Atzereth : 5735   Tishri 22   1974    October  8
+       Simhath Torah : 5735   Tishri 23   1974    October  9
+     Hanukah (begin) : 5735   Kislev 25   1974   December  9
+       Hanukah (end) : 5735    Tevet  2   1974   December 16
+       Fast of Tevet : 5735    Tevet 10   1974   December 24
+       Hamishah Asar : 5735   Shevat 15   1975    January 27
+      Fast of Esther : 5735     Adar 13   1975   February 24
+               Purim : 5735     Adar 14   1975   February 25
+       Shushan Purim : 5735     Adar 15   1975   February 26
+  Fast of First Born : 5735    Nisan 14   1975      March 26
+    Passover (begin) : 5735    Nisan 15   1975      March 27
+      Passover (end) : 5735    Nisan 22   1975      April  3
+          Lag Baomer : 5735     Iyar 18   1975      April 29
+            Shavuoth : 5735    Sivan  6   1975        May 16
+      Fast of Tammuz : 5735   Tammuz 17   1975       June 26
+          Fast of Av : 5735       Av  9   1975       July 17
+
+Year A.M. : 5728
+
+       Rosh Hashanah : 5728   Tishri  1   1967    October  5
+    Fast of Gedaliah : 5728   Tishri  4   1967    October  8
+          Yom Kippur : 5728   Tishri 10   1967    October 14
+             Succoth : 5728   Tishri 15   1967    October 19
+       Hoshana Rabba : 5728   Tishri 21   1967    October 25
+    Shemini Atzereth : 5728   Tishri 22   1967    October 26
+       Simhath Torah : 5728   Tishri 23   1967    October 27
+     Hanukah (begin) : 5728   Kislev 25   1967   December 27
+       Hanukah (end) : 5728    Tevet  2   1968    January  3
+       Fast of Tevet : 5728    Tevet 10   1968    January 11
+       Hamishah Asar : 5728   Shevat 15   1968   February 14
+      Fast of Esther : 5728     Adar 13   1968      March 13
+               Purim : 5728     Adar 14   1968      March 14
+       Shushan Purim : 5728     Adar 15   1968      March 15
+  Fast of First Born : 5728    Nisan 14   1968      April 12
+    Passover (begin) : 5728    Nisan 15   1968      April 13
+      Passover (end) : 5728    Nisan 22   1968      April 20
+          Lag Baomer : 5728     Iyar 18   1968        May 16
+            Shavuoth : 5728    Sivan  6   1968       June  2
+      Fast of Tammuz : 5728   Tammuz 18   1968       July 14
+          Fast of Av : 5728       Av 10   1968     August  4
+
+Year A.M. : 5729
+
+       Rosh Hashanah : 5729   Tishri  1   1968  September 23
+    Fast of Gedaliah : 5729   Tishri  3   1968  September 25
+          Yom Kippur : 5729   Tishri 10   1968    October  2
+             Succoth : 5729   Tishri 15   1968    October  7
+       Hoshana Rabba : 5729   Tishri 21   1968    October 13
+    Shemini Atzereth : 5729   Tishri 22   1968    October 14
+       Simhath Torah : 5729   Tishri 23   1968    October 15
+     Hanukah (begin) : 5729   Kislev 25   1968   December 16
+       Hanukah (end) : 5729    Tevet  2   1968   December 23
+       Fast of Tevet : 5729    Tevet 10   1968   December 31
+       Hamishah Asar : 5729   Shevat 15   1969   February  3
+      Fast of Esther : 5729     Adar 13   1969      March  3
+               Purim : 5729     Adar 14   1969      March  4
+       Shushan Purim : 5729     Adar 15   1969      March  5
+  Fast of First Born : 5729    Nisan 14   1969      April  2
+    Passover (begin) : 5729    Nisan 15   1969      April  3
+      Passover (end) : 5729    Nisan 22   1969      April 10
+          Lag Baomer : 5729     Iyar 18   1969        May  6
+            Shavuoth : 5729    Sivan  6   1969        May 23
+      Fast of Tammuz : 5729   Tammuz 17   1969       July  3
+          Fast of Av : 5729       Av  9   1969       July 24
+
+Year A.M. : 5734
+
+       Rosh Hashanah : 5734   Tishri  1   1973  September 27
+    Fast of Gedaliah : 5734   Tishri  4   1973  September 30
+          Yom Kippur : 5734   Tishri 10   1973    October  6
+             Succoth : 5734   Tishri 15   1973    October 11
+       Hoshana Rabba : 5734   Tishri 21   1973    October 17
+    Shemini Atzereth : 5734   Tishri 22   1973    October 18
+       Simhath Torah : 5734   Tishri 23   1973    October 19
+     Hanukah (begin) : 5734   Kislev 25   1973   December 20
+       Hanukah (end) : 5734    Tevet  2   1973   December 27
+       Fast of Tevet : 5734    Tevet 10   1974    January  4
+       Hamishah Asar : 5734   Shevat 15   1974   February  7
+      Fast of Esther : 5734     Adar 13   1974      March  7
+               Purim : 5734     Adar 14   1974      March  8
+       Shushan Purim : 5734     Adar 15   1974      March  9
+  Fast of First Born : 5734    Nisan 12   1974      April  4
+    Passover (begin) : 5734    Nisan 15   1974      April  7
+      Passover (end) : 5734    Nisan 22   1974      April 14
+          Lag Baomer : 5734     Iyar 18   1974        May 10
+            Shavuoth : 5734    Sivan  6   1974        May 27
+      Fast of Tammuz : 5734   Tammuz 17   1974       July  7
+          Fast of Av : 5734       Av  9   1974       July 28
+
+Year A.M. : 5723
+
+       Rosh Hashanah : 5723   Tishri  1   1962  September 29
+    Fast of Gedaliah : 5723   Tishri  3   1962    October  1
+          Yom Kippur : 5723   Tishri 10   1962    October  8
+             Succoth : 5723   Tishri 15   1962    October 13
+       Hoshana Rabba : 5723   Tishri 21   1962    October 19
+    Shemini Atzereth : 5723   Tishri 22   1962    October 20
+       Simhath Torah : 5723   Tishri 23   1962    October 21
+     Hanukah (begin) : 5723   Kislev 25   1962   December 22
+       Hanukah (end) : 5723    Tevet  2   1962   December 29
+       Fast of Tevet : 5723    Tevet 10   1963    January  6
+       Hamishah Asar : 5723   Shevat 15   1963   February  9
+      Fast of Esther : 5723     Adar 11   1963      March  7
+               Purim : 5723     Adar 14   1963      March 10
+       Shushan Purim : 5723     Adar 15   1963      March 11
+  Fast of First Born : 5723    Nisan 14   1963      April  8
+    Passover (begin) : 5723    Nisan 15   1963      April  9
+      Passover (end) : 5723    Nisan 22   1963      April 16
+          Lag Baomer : 5723     Iyar 18   1963        May 12
+            Shavuoth : 5723    Sivan  6   1963        May 29
+      Fast of Tammuz : 5723   Tammuz 17   1963       July  9
+          Fast of Av : 5723       Av  9   1963       July 30
+
+Year A.M. : 5722
+
+       Rosh Hashanah : 5722   Tishri  1   1961  September 11
+    Fast of Gedaliah : 5722   Tishri  3   1961  September 13
+          Yom Kippur : 5722   Tishri 10   1961  September 20
+             Succoth : 5722   Tishri 15   1961  September 25
+       Hoshana Rabba : 5722   Tishri 21   1961    October  1
+    Shemini Atzereth : 5722   Tishri 22   1961    October  2
+       Simhath Torah : 5722   Tishri 23   1961    October  3
+     Hanukah (begin) : 5722   Kislev 25   1961   December  3
+       Hanukah (end) : 5722    Tevet  3   1961   December 10
+       Fast of Tevet : 5722    Tevet 10   1961   December 17
+       Hamishah Asar : 5722   Shevat 15   1962    January 20
+      Fast of Esther : 5722  Adar II 13   1962      March 19
+               Purim : 5722  Adar II 14   1962      March 20
+       Shushan Purim : 5722  Adar II 15   1962      March 21
+  Fast of First Born : 5722    Nisan 14   1962      April 18
+    Passover (begin) : 5722    Nisan 15   1962      April 19
+      Passover (end) : 5722    Nisan 22   1962      April 26
+          Lag Baomer : 5722     Iyar 18   1962        May 22
+            Shavuoth : 5722    Sivan  6   1962       June  8
+      Fast of Tammuz : 5722   Tammuz 17   1962       July 19
+          Fast of Av : 5722       Av  9   1962     August  9
+
+Year A.M. : 5714
+
+       Rosh Hashanah : 5714   Tishri  1   1953  September 10
+    Fast of Gedaliah : 5714   Tishri  4   1953  September 13
+          Yom Kippur : 5714   Tishri 10   1953  September 19
+             Succoth : 5714   Tishri 15   1953  September 24
+       Hoshana Rabba : 5714   Tishri 21   1953  September 30
+    Shemini Atzereth : 5714   Tishri 22   1953    October  1
+       Simhath Torah : 5714   Tishri 23   1953    October  2
+     Hanukah (begin) : 5714   Kislev 25   1953   December  2
+       Hanukah (end) : 5714    Tevet  3   1953   December  9
+       Fast of Tevet : 5714    Tevet 10   1953   December 16
+       Hamishah Asar : 5714   Shevat 15   1954    January 19
+      Fast of Esther : 5714  Adar II 13   1954      March 18
+               Purim : 5714  Adar II 14   1954      March 19
+       Shushan Purim : 5714  Adar II 15   1954      March 20
+  Fast of First Born : 5714    Nisan 12   1954      April 15
+    Passover (begin) : 5714    Nisan 15   1954      April 18
+      Passover (end) : 5714    Nisan 22   1954      April 25
+          Lag Baomer : 5714     Iyar 18   1954        May 21
+            Shavuoth : 5714    Sivan  6   1954       June  7
+      Fast of Tammuz : 5714   Tammuz 17   1954       July 18
+          Fast of Av : 5714       Av  9   1954     August  8
+
+Year A.M. : 5730
+
+       Rosh Hashanah : 5730   Tishri  1   1969  September 13
+    Fast of Gedaliah : 5730   Tishri  3   1969  September 15
+          Yom Kippur : 5730   Tishri 10   1969  September 22
+             Succoth : 5730   Tishri 15   1969  September 27
+       Hoshana Rabba : 5730   Tishri 21   1969    October  3
+    Shemini Atzereth : 5730   Tishri 22   1969    October  4
+       Simhath Torah : 5730   Tishri 23   1969    October  5
+     Hanukah (begin) : 5730   Kislev 25   1969   December  5
+       Hanukah (end) : 5730    Tevet  3   1969   December 12
+       Fast of Tevet : 5730    Tevet 10   1969   December 19
+       Hamishah Asar : 5730   Shevat 15   1970    January 22
+      Fast of Esther : 5730  Adar II 11   1970      March 19
+               Purim : 5730  Adar II 14   1970      March 22
+       Shushan Purim : 5730  Adar II 15   1970      March 23
+  Fast of First Born : 5730    Nisan 14   1970      April 20
+    Passover (begin) : 5730    Nisan 15   1970      April 21
+      Passover (end) : 5730    Nisan 22   1970      April 28
+          Lag Baomer : 5730     Iyar 18   1970        May 24
+            Shavuoth : 5730    Sivan  6   1970       June 10
+      Fast of Tammuz : 5730   Tammuz 17   1970       July 21
+          Fast of Av : 5730       Av  9   1970     August 11
+
+Year A.M. : 5738
+
+       Rosh Hashanah : 5738   Tishri  1   1977  September 13
+    Fast of Gedaliah : 5738   Tishri  3   1977  September 15
+          Yom Kippur : 5738   Tishri 10   1977  September 22
+             Succoth : 5738   Tishri 15   1977  September 27
+       Hoshana Rabba : 5738   Tishri 21   1977    October  3
+    Shemini Atzereth : 5738   Tishri 22   1977    October  4
+       Simhath Torah : 5738   Tishri 23   1977    October  5
+     Hanukah (begin) : 5738   Kislev 25   1977   December  5
+       Hanukah (end) : 5738    Tevet  2   1977   December 12
+       Fast of Tevet : 5738    Tevet 10   1977   December 20
+       Hamishah Asar : 5738   Shevat 15   1978    January 23
+      Fast of Esther : 5738  Adar II 13   1978      March 22
+               Purim : 5738  Adar II 14   1978      March 23
+       Shushan Purim : 5738  Adar II 15   1978      March 24
+  Fast of First Born : 5738    Nisan 14   1978      April 21
+    Passover (begin) : 5738    Nisan 15   1978      April 22
+      Passover (end) : 5738    Nisan 22   1978      April 29
+          Lag Baomer : 5738     Iyar 18   1978        May 25
+            Shavuoth : 5738    Sivan  6   1978       June 11
+      Fast of Tammuz : 5738   Tammuz 18   1978       July 23
+          Fast of Av : 5738       Av 10   1978     August 13
+
+Year A.M. : 5725
+
+       Rosh Hashanah : 5725   Tishri  1   1964  September  7
+    Fast of Gedaliah : 5725   Tishri  3   1964  September  9
+          Yom Kippur : 5725   Tishri 10   1964  September 16
+             Succoth : 5725   Tishri 15   1964  September 21
+       Hoshana Rabba : 5725   Tishri 21   1964  September 27
+    Shemini Atzereth : 5725   Tishri 22   1964  September 28
+       Simhath Torah : 5725   Tishri 23   1964  September 29
+     Hanukah (begin) : 5725   Kislev 25   1964   November 30
+       Hanukah (end) : 5725    Tevet  2   1964   December  7
+       Fast of Tevet : 5725    Tevet 10   1964   December 15
+       Hamishah Asar : 5725   Shevat 15   1965    January 18
+      Fast of Esther : 5725  Adar II 13   1965      March 17
+               Purim : 5725  Adar II 14   1965      March 18
+       Shushan Purim : 5725  Adar II 15   1965      March 19
+  Fast of First Born : 5725    Nisan 14   1965      April 16
+    Passover (begin) : 5725    Nisan 15   1965      April 17
+      Passover (end) : 5725    Nisan 22   1965      April 24
+          Lag Baomer : 5725     Iyar 18   1965        May 20
+            Shavuoth : 5725    Sivan  6   1965       June  6
+      Fast of Tammuz : 5725   Tammuz 18   1965       July 18
+          Fast of Av : 5725       Av 10   1965     August  8
+
+Year A.M. : 5727
+
+       Rosh Hashanah : 5727   Tishri  1   1966  September 15
+    Fast of Gedaliah : 5727   Tishri  4   1966  September 18
+          Yom Kippur : 5727   Tishri 10   1966  September 24
+             Succoth : 5727   Tishri 15   1966  September 29
+       Hoshana Rabba : 5727   Tishri 21   1966    October  5
+    Shemini Atzereth : 5727   Tishri 22   1966    October  6
+       Simhath Torah : 5727   Tishri 23   1966    October  7
+     Hanukah (begin) : 5727   Kislev 25   1966   December  8
+       Hanukah (end) : 5727    Tevet  2   1966   December 15
+       Fast of Tevet : 5727    Tevet 10   1966   December 23
+       Hamishah Asar : 5727   Shevat 15   1967    January 26
+      Fast of Esther : 5727  Adar II 11   1967      March 23
+               Purim : 5727  Adar II 14   1967      March 26
+       Shushan Purim : 5727  Adar II 15   1967      March 27
+  Fast of First Born : 5727    Nisan 14   1967      April 24
+    Passover (begin) : 5727    Nisan 15   1967      April 25
+      Passover (end) : 5727    Nisan 22   1967        May  2
+          Lag Baomer : 5727     Iyar 18   1967        May 28
+            Shavuoth : 5727    Sivan  6   1967       June 14
+      Fast of Tammuz : 5727   Tammuz 17   1967       July 25
+          Fast of Av : 5727       Av  9   1967     August 15
+
+Year A.M. : 5736
+
+       Rosh Hashanah : 5736   Tishri  1   1975  September  6
+    Fast of Gedaliah : 5736   Tishri  3   1975  September  8
+          Yom Kippur : 5736   Tishri 10   1975  September 15
+             Succoth : 5736   Tishri 15   1975  September 20
+       Hoshana Rabba : 5736   Tishri 21   1975  September 26
+    Shemini Atzereth : 5736   Tishri 22   1975  September 27
+       Simhath Torah : 5736   Tishri 23   1975  September 28
+     Hanukah (begin) : 5736   Kislev 25   1975   November 29
+       Hanukah (end) : 5736    Tevet  2   1975   December  6
+       Fast of Tevet : 5736    Tevet 10   1975   December 14
+       Hamishah Asar : 5736   Shevat 15   1976    January 17
+      Fast of Esther : 5736  Adar II 13   1976      March 15
+               Purim : 5736  Adar II 14   1976      March 16
+       Shushan Purim : 5736  Adar II 15   1976      March 17
+  Fast of First Born : 5736    Nisan 14   1976      April 14
+    Passover (begin) : 5736    Nisan 15   1976      April 15
+      Passover (end) : 5736    Nisan 22   1976      April 22
+          Lag Baomer : 5736     Iyar 18   1976        May 18
+            Shavuoth : 5736    Sivan  6   1976       June  4
+      Fast of Tammuz : 5736   Tammuz 17   1976       July 15
+          Fast of Av : 5736       Av  9   1976     August  5
+
+
+End of special date function Jewish calendar tests.

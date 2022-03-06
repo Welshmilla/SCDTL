@@ -1,0 +1,161 @@
+Distribution of Julian Easter by date, A.D. 464 - 1582.
+
+March 21 :    0
+March 22 :    9
+March 23 :   16
+March 24 :   16
+March 25 :   26
+March 26 :   35
+March 27 :   32
+March 28 :   43
+March 29 :   34
+March 30 :   34
+March 31 :   41
+April  1 :   34
+April  2 :   34
+April  3 :   42
+April  4 :   32
+April  5 :   43
+April  6 :   44
+April  7 :   33
+April  8 :   40
+April  9 :   34
+April 10 :   35
+April 11 :   42
+April 12 :   33
+April 13 :   34
+April 14 :   43
+April 15 :   34
+April 16 :   41
+April 17 :   35
+April 18 :   34
+April 19 :   41
+April 20 :   32
+April 21 :   26
+April 22 :   26
+April 23 :   16
+April 24 :   16
+April 25 :    9
+Unknown  :    0
+
+Sum      : 1119
+
+Histogram of values.
+
+March 21 : 
+March 22 : xxxxxxxxx
+March 23 : xxxxxxxxxxxxxxxx
+March 24 : xxxxxxxxxxxxxxxx
+March 25 : xxxxxxxxxxxxxxxxxxxxxxxxxx
+March 26 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 27 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 28 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 29 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 30 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 31 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  1 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  2 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  3 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  4 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  5 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  6 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  7 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  8 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  9 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 10 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 11 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 12 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 13 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 14 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 15 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 16 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 17 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 18 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 19 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 20 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 21 : xxxxxxxxxxxxxxxxxxxxxxxxxx
+April 22 : xxxxxxxxxxxxxxxxxxxxxxxxxx
+April 23 : xxxxxxxxxxxxxxxx
+April 24 : xxxxxxxxxxxxxxxx
+April 25 : xxxxxxxxx
+
+Distribution of Gregorian Easter by date, A.D. 1583 - 2701.
+
+March 21 :   0
+March 22 :   8
+March 23 :  12
+March 24 :   6
+March 25 :  24
+March 26 :  37
+March 27 :  30
+March 28 :  29
+March 29 :  32
+March 30 :  40
+March 31 :  47
+April  1 :  38
+April  2 :  30
+April  3 :  34
+April  4 :  37
+April  5 :  48
+April  6 :  42
+April  7 :  32
+April  8 :  31
+April  9 :  31
+April 10 :  45
+April 11 :  45
+April 12 :  36
+April 13 :  31
+April 14 :  33
+April 15 :  41
+April 16 :  49
+April 17 :  39
+April 18 :  34
+April 19 :  38
+April 20 :  34
+April 21 :  42
+April 22 :  29
+April 23 :   9
+April 24 :  15
+April 25 :  11
+Unknown  :   0
+
+Sum      : 1119
+
+Histogram of values.
+
+March 21 : 
+March 22 : xxxxxxxx
+March 23 : xxxxxxxxxxxx
+March 24 : xxxxxx
+March 25 : xxxxxxxxxxxxxxxxxxxxxxxx
+March 26 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 27 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 28 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 29 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 30 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+March 31 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  1 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  2 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  3 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  4 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  5 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  6 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  7 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  8 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April  9 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 10 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 11 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 12 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 13 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 14 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 15 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 16 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 17 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 18 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 19 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 20 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 21 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 22 : xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+April 23 : xxxxxxxxx
+April 24 : xxxxxxxxxxxxxxx
+April 25 : xxxxxxxxxxx

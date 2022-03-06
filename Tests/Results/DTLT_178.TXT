@@ -1,0 +1,90 @@
+Test of 'age_in_years ()' function.
+
+Test 1. Yearly increments.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+22 SEP 1980   22 SEP 1978      -2
+22 SEP 1980   22 SEP 1979      -1
+22 SEP 1980   22 SEP 1980       0
+22 SEP 1980   22 SEP 1981       1
+22 SEP 1980   22 SEP 1982       2
+22 SEP 1980   22 SEP 1983       3
+
+Test 2a. Calendar year boundary - negative age.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+01 JAN 1980   31 DEC 1970     -10
+01 JAN 1980   01 JAN 1971      -9
+01 JAN 1980   02 JAN 1971      -9
+
+Test 2b. Calendar year boundary - positive age.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+01 JAN 1980   31 DEC 1990      10
+01 JAN 1980   01 JAN 1991      11
+01 JAN 1980   02 JAN 1991      11
+
+Test 3. Feb-Mar boundary, common year, common year.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+28 FEB 1900   27 FEB 1950      49
+28 FEB 1900   28 FEB 1950      50
+28 FEB 1900   01 MAR 1950      50
+
+Test 4. Feb-Mar boundary, common year, leap year.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+28 FEB 1803   27 FEB 1852      48
+28 FEB 1803   28 FEB 1852      49
+28 FEB 1803   29 FEB 1852      49
+28 FEB 1803   01 MAR 1852      49
+
+Test 5. Feb-Mar boundary, leap year, common year.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+29 FEB 1904   27 FEB 1971      66
+29 FEB 1904   28 FEB 1971      67
+29 FEB 1904   01 MAR 1971      67
+
+Test 6. Feb-Mar boundary, leap year, leap year.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+29 FEB 1776   27 FEB 1992     215
+29 FEB 1776   28 FEB 1992     215
+29 FEB 1776   29 FEB 1992     216
+29 FEB 1776   01 MAR 1992     216
+
+Test 7. Positive and negative years.
+Birth Date    Date Today     Age
+-----------   -----------   -----
+
+01 JAN 1900   01 JAN 2000     100
+01 JAN 1900   01 JAN -100   -2000
+01 JAN -200   01 JAN  100     300
+01 JAN -400   01 JAN -100     300
+
+Test 8. Invalid dates.
+ Birth Date     Date Today
+dd mm yyyyyy   dd mm yyyyyy    Age
+------------   ------------   ------
+
+01 13   1900   01 13   2000      100
+42 01   1900   42 01   2000      100
+
+Test 9. Integer overflow.
+ Birth Date     Date Today
+dd mm yyyyyy   dd mm yyyyyy    Age
+------------   ------------   ------
+
+01 01 -12767   01 01  19999    32766
+01 01 -12767   01 01  20000    32767
+01 01 -12767   01 01  20001   -32768
+
+End of tests of 'age_in_years ()' function.

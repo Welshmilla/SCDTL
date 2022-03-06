@@ -1,0 +1,269 @@
+Test of year type routine.
+
+1. Test of Gregorian dates.
+
+Year    Year Type   DOW - 01 JAN   Leap Year
+-----   ---------   ------------   ---------
+
+1901       3            Tuesday      No
+1902       4          Wednesday      No
+1903       5           Thursday      No
+1904      13             Friday      Yes
+1905       1             Sunday      No
+1906       2             Monday      No
+1907       3            Tuesday      No
+1908      11          Wednesday      Yes
+1909       6             Friday      No
+1910       7           Saturday      No
+1911       1             Sunday      No
+1912       9             Monday      Yes
+1913       4          Wednesday      No
+1914       5           Thursday      No
+1915       6             Friday      No
+1916      14           Saturday      Yes
+1917       2             Monday      No
+1918       3            Tuesday      No
+1919       4          Wednesday      No
+1920      12           Thursday      Yes
+1921       7           Saturday      No
+1922       1             Sunday      No
+1923       2             Monday      No
+1924      10            Tuesday      Yes
+1925       5           Thursday      No
+1926       6             Friday      No
+1927       7           Saturday      No
+1928       8             Sunday      Yes
+1929       3            Tuesday      No
+1930       4          Wednesday      No
+1931       5           Thursday      No
+1932      13             Friday      Yes
+1933       1             Sunday      No
+1934       2             Monday      No
+1935       3            Tuesday      No
+1936      11          Wednesday      Yes
+1937       6             Friday      No
+1938       7           Saturday      No
+1939       1             Sunday      No
+1940       9             Monday      Yes
+1941       4          Wednesday      No
+1942       5           Thursday      No
+1943       6             Friday      No
+1944      14           Saturday      Yes
+1945       2             Monday      No
+1946       3            Tuesday      No
+1947       4          Wednesday      No
+1948      12           Thursday      Yes
+1949       7           Saturday      No
+1950       1             Sunday      No
+1951       2             Monday      No
+1952      10            Tuesday      Yes
+1953       5           Thursday      No
+1954       6             Friday      No
+1955       7           Saturday      No
+1956       8             Sunday      Yes
+1957       3            Tuesday      No
+1958       4          Wednesday      No
+1959       5           Thursday      No
+1960      13             Friday      Yes
+1961       1             Sunday      No
+1962       2             Monday      No
+1963       3            Tuesday      No
+1964      11          Wednesday      Yes
+1965       6             Friday      No
+1966       7           Saturday      No
+1967       1             Sunday      No
+1968       9             Monday      Yes
+1969       4          Wednesday      No
+1970       5           Thursday      No
+1971       6             Friday      No
+1972      14           Saturday      Yes
+1973       2             Monday      No
+1974       3            Tuesday      No
+1975       4          Wednesday      No
+1976      12           Thursday      Yes
+1977       7           Saturday      No
+1978       1             Sunday      No
+1979       2             Monday      No
+1980      10            Tuesday      Yes
+1981       5           Thursday      No
+1982       6             Friday      No
+1983       7           Saturday      No
+1984       8             Sunday      Yes
+1985       3            Tuesday      No
+1986       4          Wednesday      No
+1987       5           Thursday      No
+1988      13             Friday      Yes
+1989       1             Sunday      No
+1990       2             Monday      No
+1991       3            Tuesday      No
+1992      11          Wednesday      Yes
+1993       6             Friday      No
+1994       7           Saturday      No
+1995       1             Sunday      No
+1996       9             Monday      Yes
+1997       4          Wednesday      No
+1998       5           Thursday      No
+1999       6             Friday      No
+2000      14           Saturday      Yes
+
+2. Test of Julian dates and Julian/Gregorian boundary.
+
+Year    Year Type   DOW - 01 JAN   Leap Year
+-----   ---------   ------------   ---------
+
+1501       6             Friday      No
+1502       7           Saturday      No
+1503       1             Sunday      No
+1504       9             Monday      Yes
+1505       4          Wednesday      No
+1506       5           Thursday      No
+1507       6             Friday      No
+1508      14           Saturday      Yes
+1509       2             Monday      No
+1510       3            Tuesday      No
+1511       4          Wednesday      No
+1512      12           Thursday      Yes
+1513       7           Saturday      No
+1514       1             Sunday      No
+1515       2             Monday      No
+1516      10            Tuesday      Yes
+1517       5           Thursday      No
+1518       6             Friday      No
+1519       7           Saturday      No
+1520       8             Sunday      Yes
+1521       3            Tuesday      No
+1522       4          Wednesday      No
+1523       5           Thursday      No
+1524      13             Friday      Yes
+1525       1             Sunday      No
+1526       2             Monday      No
+1527       3            Tuesday      No
+1528      11          Wednesday      Yes
+1529       6             Friday      No
+1530       7           Saturday      No
+1531       1             Sunday      No
+1532       9             Monday      Yes
+1533       4          Wednesday      No
+1534       5           Thursday      No
+1535       6             Friday      No
+1536      14           Saturday      Yes
+1537       2             Monday      No
+1538       3            Tuesday      No
+1539       4          Wednesday      No
+1540      12           Thursday      Yes
+1541       7           Saturday      No
+1542       1             Sunday      No
+1543       2             Monday      No
+1544      10            Tuesday      Yes
+1545       5           Thursday      No
+1546       6             Friday      No
+1547       7           Saturday      No
+1548       8             Sunday      Yes
+1549       3            Tuesday      No
+1550       4          Wednesday      No
+1551       5           Thursday      No
+1552      13             Friday      Yes
+1553       1             Sunday      No
+1554       2             Monday      No
+1555       3            Tuesday      No
+1556      11          Wednesday      Yes
+1557       6             Friday      No
+1558       7           Saturday      No
+1559       1             Sunday      No
+1560       9             Monday      Yes
+1561       4          Wednesday      No
+1562       5           Thursday      No
+1563       6             Friday      No
+1564      14           Saturday      Yes
+1565       2             Monday      No
+1566       3            Tuesday      No
+1567       4          Wednesday      No
+1568      12           Thursday      Yes
+1569       7           Saturday      No
+1570       1             Sunday      No
+1571       2             Monday      No
+1572      10            Tuesday      Yes
+1573       5           Thursday      No
+1574       6             Friday      No
+1575       7           Saturday      No
+1576       8             Sunday      Yes
+1577       3            Tuesday      No
+1578       4          Wednesday      No
+1579       5           Thursday      No
+1580      13             Friday      Yes
+1581       1             Sunday      No
+1582       2             Monday      No
+1583       7           Saturday      No
+1584       8             Sunday      Yes
+1585       3            Tuesday      No
+1586       4          Wednesday      No
+1587       5           Thursday      No
+1588      13             Friday      Yes
+1589       1             Sunday      No
+1590       2             Monday      No
+1591       3            Tuesday      No
+1592      11          Wednesday      Yes
+1593       6             Friday      No
+1594       7           Saturday      No
+1595       1             Sunday      No
+1596       9             Monday      Yes
+1597       4          Wednesday      No
+1598       5           Thursday      No
+1599       6             Friday      No
+1600      14           Saturday      Yes
+
+3. Test of early B.C. dates.
+
+Year    Year Type   DOW - 01 JAN   Leap Year
+-----   ---------   ------------   ---------
+
+-4720       6             (null)      Yes
+-4719       1             Sunday      No
+-4718       2             Monday      No
+-4717      -4             (null)      No
+-4716       4             (null)      Yes
+-4715      -1             (null)      No
+-4714       0             (null)      No
+-4713       1             Sunday      No
+-4712       9             Monday      Yes
+-4711       4          Wednesday      No
+-4710       5           Thursday      No
+-4709       6             Friday      No
+-4708      14           Saturday      Yes
+-4707       2             Monday      No
+-4706       3            Tuesday      No
+-4705       4          Wednesday      No
+-4704      12           Thursday      Yes
+-4703       7           Saturday      No
+-4702       1             Sunday      No
+-4701       2             Monday      No
+-4700      10            Tuesday      Yes
+
+4. Test of B.C. / A.D. boundary dates.
+
+Year    Year Type   DOW - 01 JAN   Leap Year
+-----   ---------   ------------   ---------
+
+ -10       7           Saturday      No
+  -9       1             Sunday      No
+  -8       9             Monday      Yes
+  -7       4          Wednesday      No
+  -6       5           Thursday      No
+  -5       6             Friday      No
+  -4      14           Saturday      Yes
+  -3       2             Monday      No
+  -2       3            Tuesday      No
+  -1       4          Wednesday      No
+   0      12           Thursday      Yes
+   1       7           Saturday      No
+   2       1             Sunday      No
+   3       2             Monday      No
+   4      10            Tuesday      Yes
+   5       5           Thursday      No
+   6       6             Friday      No
+   7       7           Saturday      No
+   8       8             Sunday      Yes
+   9       3            Tuesday      No
+  10       4          Wednesday      No
+
+End of year type routine test.

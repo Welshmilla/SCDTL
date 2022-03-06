@@ -1,0 +1,75 @@
+1. Test O'Beirne Easter procedure 1 on Juln/Greg boundary.
+Easter date                -  Obeir -
+Year Mo Da   Day of week   Year Mo Da   Day of week
+---- -- --   -----------   ---- -- --   -----------
+
+1570  3 26        Sunday      0  0  0        Sunday
+1571  4 15        Sunday      0  0  0        Sunday
+1572  4  6        Sunday      0  0  0        Sunday
+1573  3 22        Sunday      0  0  0        Sunday
+1574  4 11        Sunday      0  0  0        Sunday
+1575  4  3        Sunday      0  0  0        Sunday
+1576  4 22        Sunday      0  0  0        Sunday
+1577  4  7        Sunday      0  0  0        Sunday
+1578  3 30        Sunday      0  0  0        Sunday
+1579  4 19        Sunday      0  0  0        Sunday
+1580  4  3        Sunday      0  0  0        Sunday
+1581  3 26        Sunday      0  0  0        Sunday
+1582  4 15        Sunday      0  0  0        Sunday
+1583  4 10        Sunday   1583  4 10        Sunday
+1584  4  1        Sunday   1584  4  1        Sunday
+1585  4 21        Sunday   1585  4 21        Sunday
+1586  4  6        Sunday   1586  4  6        Sunday
+1587  3 29        Sunday   1587  3 29        Sunday
+1588  4 17        Sunday   1588  4 17        Sunday
+1589  4  2        Sunday   1589  4  2        Sunday
+1590  4 22        Sunday   1590  4 22        Sunday
+
+2. Test O'Beirne Easter procedure 2 on Juln/Greg boundary.
+Easter date                -  Obeir -
+Year Mo Da   Day of week   Year Mo Da   Day of week
+---- -- --   -----------   ---- -- --   -----------
+
+1570  3 26        Sunday      0  0  0        Sunday
+1571  4 15        Sunday      0  0  0        Sunday
+1572  4  6        Sunday      0  0  0        Sunday
+1573  3 22        Sunday      0  0  0        Sunday
+1574  4 11        Sunday      0  0  0        Sunday
+1575  4  3        Sunday      0  0  0        Sunday
+1576  4 22        Sunday      0  0  0        Sunday
+1577  4  7        Sunday      0  0  0        Sunday
+1578  3 30        Sunday      0  0  0        Sunday
+1579  4 19        Sunday      0  0  0        Sunday
+1580  4  3        Sunday      0  0  0        Sunday
+1581  3 26        Sunday      0  0  0        Sunday
+1582  4 15        Sunday      0  0  0        Sunday
+1583  4 10        Sunday   1583  4 10        Sunday
+1584  4  1        Sunday   1584  4  1        Sunday
+1585  4 21        Sunday   1585  4 21        Sunday
+1586  4  6        Sunday   1586  4  6        Sunday
+1587  3 29        Sunday   1587  3 29        Sunday
+1588  4 17        Sunday   1588  4 17        Sunday
+1589  4  2        Sunday   1589  4  2        Sunday
+1590  4 22        Sunday   1590  4 22        Sunday
+
+3. Cross-check O'Beirne Easter 1 - A.D. 1583 to 32766.
+Discrepancies and errors.
+      Easter date           -  Obeir  -
+Year  Year  Mo Da    DOW    Year  Mo Da    DOW    Reason
+----- ----- -- -- --------- ----- -- -- --------- ------
+
+
+Total errors : 0
+
+
+4. Cross-check O'Beirne Easter 2 - A.D. 1583 to 32766.
+Discrepancies and errors.
+      Easter date           -  Obeir  -
+Year  Year  Mo Da    DOW    Year  Mo Da    DOW    Reason
+----- ----- -- -- --------- ----- -- -- --------- ------
+
+
+Total errors : 0
+
+
+End of test of O'Beirne Gregorian Easter functions.

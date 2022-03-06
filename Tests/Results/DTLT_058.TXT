@@ -1,0 +1,49 @@
+1. Test Coe, 'Breaking the Maya Code' date conversions.
+
+   Page 275, Great Cycle beginning date.
+Offset       : 584283
+Maya Date    :  00.00.00.00.00  4 Ahau      8 Cumhu    Julian Day :   584283.0
+Western Date :                          13 AUG -3113   Julian Day :   584259.0
+Difference     :       24.0
+Implied offset :   584259.0
+
+   Page 9, Modern date 14 MAY 1989.
+Offset       : 584283
+Maya Date    :  12.18.16.00.16 12 Cib      14 Uo       Julian Day :  2447659.0
+Western Date :                           14 MAY 1989   Julian Day :  2447661.0
+Difference     :       -2.0
+Implied offset :   584285.0
+
+   Page 275, Cycle ends 23 DEC 2012.
+Offset       : 584283
+Maya Date    :  13.00.00.00.00  4 Ahau      3 Kankin   Julian Day :  2456283.0
+Western Date :                           23 DEC 2012   Julian Day :  2456285.0
+Difference     :       -2.0
+Implied offset :   584285.0
+
+
+2. Test Coe, 'The Maya' date conversions.
+
+   Page 59, Early date 09 DEC 36 B.C.
+Offset       : 584283
+Maya Date    :  07.16.03.02.13  6 Ben      16 Xul      Julian Day :  1708616.0
+Western Date :                            09 DEC -35   Julian Day :  1708617.0
+Difference     :       -1.0
+Implied offset :   584284.0
+
+   Pages 83-84, Early date 18 MAR 457.
+Offset       : 584283
+Maya Date    :  09.01.01.10.10  4 Oc       18 Kayab    Julian Day :  1888053.0
+Western Date :                            18 MAR 457   Julian Day :  1888054.0
+Difference     :       -1.0
+Implied offset :   584284.0
+
+   Page 149, Cycle ends 24 DEC 2011.
+Offset       : 584283
+Maya Date    :  13.00.00.00.00  4 Ahau      3 Kankin   Julian Day :  2456283.0
+Western Date :                           24 DEC 2011   Julian Day :  2455920.0
+Difference     :      363.0
+Implied offset :   583920.0
+
+
+End of Coe Maya calendar tests.

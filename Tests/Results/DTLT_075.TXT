@@ -1,0 +1,131 @@
+Test of Nth day of the week before a given date.
+
+1. Test of validity for range of N, 31 December 1994.
+
+                  -- Date In  --   -- Date Out --
+N   Day of Week   Year Month Day   Year Month Day
+-   -----------   ---- ----- ---   ---- ----- ---
+
+0      Thursday   1994    12  31      0     0   0
+1      Thursday   1994    12  31   1994    12  29
+2      Thursday   1994    12  31   1994    12  22
+3      Thursday   1994    12  31   1994    12  15
+4      Thursday   1994    12  31   1994    12   8
+5      Thursday   1994    12  31   1994    12   1
+6      Thursday   1994    12  31   1994    11  24
+
+2. Test of validity for range of DOW, 31 December 1994.
+
+                  -- Date In  --   -- Date Out --
+N   Day of Week   Year Month Day   Year Month Day
+-   -----------   ---- ----- ---   ---- ----- ---
+
+2        (null)   1994    12  31      0     0   0
+2        Sunday   1994    12  31   1994    12  18
+2        Monday   1994    12  31   1994    12  19
+2       Tuesday   1994    12  31   1994    12  20
+2     Wednesday   1994    12  31   1994    12  21
+2      Thursday   1994    12  31   1994    12  22
+2        Friday   1994    12  31   1994    12  23
+2      Saturday   1994    12  31   1994    12  24
+2        (null)   1994    12  31      0     0   0
+
+3. Test of production of 31 DEC for 14 year types, Greg.
+
+                  -- Date In  --   -- Date Out --
+N   Day of Week   Year Month Day   Year Month Day
+-   -----------   ---- ----- ---   ---- ----- ---
+
+1      Saturday   1809     1   1   1808    12  31
+1        Sunday   1810     1   1   1809    12  31
+1        Monday   1811     1   1   1810    12  31
+1       Tuesday   1817     1   1   1816    12  31
+1     Wednesday   1818     1   1   1817    12  31
+1      Thursday   1819     1   1   1818    12  31
+1        Friday   1825     1   1   1824    12  31
+1      Saturday   1832     1   1   1831    12  31
+1        Sunday   1844     1   1   1843    12  31
+1        Monday   1856     1   1   1855    12  31
+1       Tuesday   1868     1   1   1867    12  31
+1     Wednesday   1880     1   1   1879    12  31
+1      Thursday   1892     1   1   1891    12  31
+1        Friday   1916     1   1   1915    12  31
+
+4. Test of production of 31 DEC for 14 year types, Juln.
+
+                  -- Date In  --   -- Date Out --
+N   Day of Week   Year Month Day   Year Month Day
+-   -----------   ---- ----- ---   ---- ----- ---
+
+1      Saturday   1486     1   1   1485    12  31
+1        Sunday   1487     1   1   1486    12  31
+1        Monday   1493     1   1   1492    12  31
+1       Tuesday   1494     1   1   1493    12  31
+1     Wednesday   1489     1   1   1488    12  31
+1      Thursday   1490     1   1   1489    12  31
+1        Friday   1485     1   1   1484    12  31
+1      Saturday   1492     1   1   1491    12  31
+1        Sunday   1476     1   1   1475    12  31
+1        Monday   1488     1   1   1487    12  31
+1       Tuesday   1472     1   1   1471    12  31
+1     Wednesday   1400     1   1   1399    12  31
+1      Thursday   1496     1   1   1495    12  31
+1        Friday   1480     1   1   1479    12  31
+
+5. Test of production of 01 JAN for 14 year types, Greg.
+
+                  -- Date In  --   -- Date Out --
+N   Day of Week   Year Month Day   Year Month Day
+-   -----------   ---- ----- ---   ---- ----- ---
+
+53        Sunday   1809    12  31   1809     1   1
+53        Monday   1810    12  31   1810     1   1
+53       Tuesday   1811    12  31   1811     1   1
+53     Wednesday   1817    12  31   1817     1   1
+53      Thursday   1818    12  31   1818     1   1
+53        Friday   1819    12  31   1819     1   1
+53      Saturday   1825    12  31   1825     1   1
+53        Sunday   1832    12  31   1832     1   1
+53        Monday   1844    12  31   1844     1   1
+53       Tuesday   1856    12  31   1856     1   1
+53     Wednesday   1868    12  31   1868     1   1
+53      Thursday   1880    12  31   1880     1   1
+53        Friday   1892    12  31   1892     1   1
+53      Saturday   1916    12  31   1916     1   1
+
+6. Test of production of 01 JAN for 14 year types, Juln.
+
+                  -- Date In  --   -- Date Out --
+N   Day of Week   Year Month Day   Year Month Day
+-   -----------   ---- ----- ---   ---- ----- ---
+
+53        Sunday   1486    12  31   1486     1   1
+53        Monday   1487    12  31   1487     1   1
+53       Tuesday   1493    12  31   1493     1   1
+53     Wednesday   1494    12  31   1494     1   1
+53      Thursday   1489    12  31   1489     1   1
+53        Friday   1490    12  31   1490     1   1
+53      Saturday   1485    12  31   1485     1   1
+53        Sunday   1492    12  31   1492     1   1
+53        Monday   1476    12  31   1476     1   1
+53       Tuesday   1488    12  31   1488     1   1
+53     Wednesday   1472    12  31   1472     1   1
+53      Thursday   1400    12  31   1400     1   1
+53        Friday   1496    12  31   1496     1   1
+53      Saturday   1480    12  31   1480     1   1
+
+7. Test October 1582 - special case.
+
+                  -- Date In  --   -- Date Out --
+N   Day of Week   Year Month Day   Year Month Day
+-   -----------   ---- ----- ---   ---- ----- ---
+
+1        Sunday   1582    10  17   1582    10  17
+1        Monday   1582    10  17   1582    10   1
+1       Tuesday   1582    10  17   1582    10   2
+1     Wednesday   1582    10  17   1582    10   3
+1      Thursday   1582    10  17   1582    10   4
+1        Friday   1582    10  17   1582    10  15
+1      Saturday   1582    10  17   1582    10  16
+
+End of test of Nth day of the week before a given date.

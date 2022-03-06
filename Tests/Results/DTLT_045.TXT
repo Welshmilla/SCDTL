@@ -1,0 +1,70 @@
+
+Test of Jewish calendar Yahrzeit function.
+
+        Original                  Date of
+------ Death day ------   ------- Yahrzeit -----
+Year      Month     Day   Year    Month      Day
+----   ----------   ---   ----  ----------   ---
+
+5735         Elul    15   5726         Elul    15
+5735         Elul    15   5722         Elul    15
+5726         Elul    15   5735         Elul    15
+5726         Elul    15   5738         Elul    15
+5729         Elul    15   5723         Elul    15
+5729         Elul    15   5736         Elul    15
+5735         Adar    15   5737         Adar    15
+5735         Adar    15   5714       Adar I    15
+5726         Adar    15   5728         Adar    15
+5726         Adar    15   5738       Adar I    15
+5729         Adar    15   5734         Adar    15
+5729         Adar    15   5727       Adar I    15
+5738         Iyar    15   5726         Iyar    15
+5738         Iyar    15   5722         Iyar    15
+5722         Iyar    15   5735         Iyar    15
+5722         Iyar    15   5738         Iyar    15
+5725         Iyar    15   5729         Iyar    15
+5725         Iyar    15   5727         Iyar    15
+5738       Adar I    15   5737         Adar    15
+5738       Adar I    15   5714       Adar I    15
+5722       Adar I    15   5728         Adar    15
+5722       Adar I    15   5738       Adar I    15
+5725       Adar I    15   5734         Adar    15
+5725       Adar I    15   5727       Adar I    15
+5738       Adar I    30   5726         Adar    29
+5738       Adar I    30   5722       Adar I    30
+5722       Adar I    30   5735         Adar    29
+5722       Adar I    30   5738       Adar I    30
+5725       Adar I    30   5729         Adar    29
+5725       Adar I    30   5727       Adar I    30
+5738      Adar II    15   5726         Adar    15
+5738      Adar II    15   5722      Adar II    15
+5722      Adar II    15   5735         Adar    15
+5722      Adar II    15   5738      Adar II    15
+5725      Adar II    15   5723         Adar    15
+5725      Adar II    15   5736      Adar II    15
+5665      Heshvan    30   5669      Heshvan    30
+5665      Heshvan    30   5667       Kislev     1
+5665      Heshvan    30   5668       Kislev     1
+5673      Heshvan    30   5676      Heshvan    30
+5673      Heshvan    30   5677      Heshvan    29
+5673      Heshvan    30   5675      Heshvan    29
+5682      Heshvan    30   5685      Heshvan    30
+5682      Heshvan    30   5684      Heshvan    29
+5682      Heshvan    30   5687      Heshvan    29
+5664       Kislev    30   5667       Kislev    30
+5664       Kislev    30   5666       Kislev    30
+5664       Kislev    30   5668        Tevet     1
+5667       Kislev    30   5671       Kislev    30
+5667       Kislev    30   5669       Kislev    30
+5667       Kislev    30   5670       Kislev    29
+5673       Kislev    30   5677       Kislev    30
+5673       Kislev    30   5676       Kislev    30
+5673       Kislev    30   5675        Tevet     1
+5681       Kislev    30   5684       Kislev    30
+5681       Kislev    30   5685       Kislev    30
+5681       Kislev    30   5683        Tevet     1
+5682       Kislev    30   5684       Kislev    30
+5682       Kislev    30   5685       Kislev    30
+5682       Kislev    30   5687       Kislev    29
+
+End of Jewish Yahrzeit function test.

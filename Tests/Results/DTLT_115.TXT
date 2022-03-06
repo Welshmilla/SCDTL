@@ -1,0 +1,332 @@
+Test of Martian year type routine.
+
+1. Test of Martian years 1 - 100.
+Year    Year Type   DOW - 01 GAH   Year Class
+-----   ---------   ------------   ----------
+
+    1       8             Sunday      Leap
+    2       5           Thursday      Common
+    3       8             Sunday      Leap
+    4       5           Thursday      Common
+    5       8             Sunday      Leap
+    6       5           Thursday      Common
+    7       8             Sunday      Leap
+    8       5           Thursday      Common
+    9       8             Sunday      Leap
+   10      12           Thursday      Leap
+   11       9             Monday      Leap
+   12       6             Friday      Common
+   13       9             Monday      Leap
+   14       6             Friday      Common
+   15       9             Monday      Leap
+   16       6             Friday      Common
+   17       9             Monday      Leap
+   18       6             Friday      Common
+   19       9             Monday      Leap
+   20      13             Friday      Leap
+   21      10            Tuesday      Leap
+   22       7           Saturday      Common
+   23      10            Tuesday      Leap
+   24       7           Saturday      Common
+   25      10            Tuesday      Leap
+   26       7           Saturday      Common
+   27      10            Tuesday      Leap
+   28       7           Saturday      Common
+   29      10            Tuesday      Leap
+   30      14           Saturday      Leap
+   31      11          Wednesday      Leap
+   32       1             Sunday      Common
+   33      11          Wednesday      Leap
+   34       1             Sunday      Common
+   35      11          Wednesday      Leap
+   36       1             Sunday      Common
+   37      11          Wednesday      Leap
+   38       1             Sunday      Common
+   39      11          Wednesday      Leap
+   40       8             Sunday      Leap
+   41      12           Thursday      Leap
+   42       2             Monday      Common
+   43      12           Thursday      Leap
+   44       2             Monday      Common
+   45      12           Thursday      Leap
+   46       2             Monday      Common
+   47      12           Thursday      Leap
+   48       2             Monday      Common
+   49      12           Thursday      Leap
+   50       9             Monday      Leap
+   51      13             Friday      Leap
+   52       3            Tuesday      Common
+   53      13             Friday      Leap
+   54       3            Tuesday      Common
+   55      13             Friday      Leap
+   56       3            Tuesday      Common
+   57      13             Friday      Leap
+   58       3            Tuesday      Common
+   59      13             Friday      Leap
+   60      10            Tuesday      Leap
+   61      14           Saturday      Leap
+   62       4          Wednesday      Common
+   63      14           Saturday      Leap
+   64       4          Wednesday      Common
+   65      14           Saturday      Leap
+   66       4          Wednesday      Common
+   67      14           Saturday      Leap
+   68       4          Wednesday      Common
+   69      14           Saturday      Leap
+   70      11          Wednesday      Leap
+   71       8             Sunday      Leap
+   72       5           Thursday      Common
+   73       8             Sunday      Leap
+   74       5           Thursday      Common
+   75       8             Sunday      Leap
+   76       5           Thursday      Common
+   77       8             Sunday      Leap
+   78       5           Thursday      Common
+   79       8             Sunday      Leap
+   80      12           Thursday      Leap
+   81       9             Monday      Leap
+   82       6             Friday      Common
+   83       9             Monday      Leap
+   84       6             Friday      Common
+   85       9             Monday      Leap
+   86       6             Friday      Common
+   87       9             Monday      Leap
+   88       6             Friday      Common
+   89       9             Monday      Leap
+   90      13             Friday      Leap
+   91      10            Tuesday      Leap
+   92       7           Saturday      Common
+   93      10            Tuesday      Leap
+   94       7           Saturday      Common
+   95      10            Tuesday      Leap
+   96       7           Saturday      Common
+   97      10            Tuesday      Leap
+   98       7           Saturday      Common
+   99      10            Tuesday      Leap
+  100      14           Saturday      Leap
+
+2. Test of Martian years on marbimill boundary.
+Year    Year Type   DOW - 01 GAH   Year Class
+-----   ---------   ------------   ----------
+
+ 1995      11          Wednesday      Leap
+ 1996       1             Sunday      Common
+ 1997      11          Wednesday      Leap
+ 1998       1             Sunday      Common
+ 1999      11          Wednesday      Leap
+ 2000       1             Sunday      Common
+ 2001      11          Wednesday      Leap
+ 2002       1             Sunday      Common
+ 2003      11          Wednesday      Leap
+ 2004       1             Sunday      Common
+ 2005      11          Wednesday      Leap
+
+3. Test of Martian years at end of range.
+Year    Year Type   DOW - 01 GAH   Year Class
+-----   ---------   ------------   ----------
+
+32760       9             Monday      Leap
+32761      13             Friday      Leap
+32762       3            Tuesday      Common
+32763      13             Friday      Leap
+32764       3            Tuesday      Common
+32765      13             Friday      Leap
+32766       3            Tuesday      Common
+32767      13             Friday      Leap
+
+4. Test of 70-yar yar type cycle and 2000-yar boundary.
+Year    Year Type   DOW - 01 GAH   Year Class
+-----   ---------   ------------   ----------
+
+    1       8             Sunday      Leap
+   71       8             Sunday      Leap
+  141       8             Sunday      Leap
+  211       8             Sunday      Leap
+  281       8             Sunday      Leap
+  351       8             Sunday      Leap
+  421       8             Sunday      Leap
+  491       8             Sunday      Leap
+  561       8             Sunday      Leap
+  631       8             Sunday      Leap
+  701       8             Sunday      Leap
+  771       8             Sunday      Leap
+  841       8             Sunday      Leap
+  911       8             Sunday      Leap
+  981       8             Sunday      Leap
+ 1051       8             Sunday      Leap
+ 1121       8             Sunday      Leap
+ 1191       8             Sunday      Leap
+ 1261       8             Sunday      Leap
+ 1331       8             Sunday      Leap
+ 1401       8             Sunday      Leap
+ 1471       8             Sunday      Leap
+ 1541       8             Sunday      Leap
+ 1611       8             Sunday      Leap
+ 1681       8             Sunday      Leap
+ 1751       8             Sunday      Leap
+ 1821       8             Sunday      Leap
+ 1891       8             Sunday      Leap
+ 1961       8             Sunday      Leap
+ 2031      14           Saturday      Leap
+ 2101      14           Saturday      Leap
+
+5. Test 2000-yar boundaries and 14000-yar yar type cycle.
+Year    Year Type   DOW - 01 GAH   Year Class
+-----   ---------   ------------   ----------
+
+ 1997      11          Wednesday      Leap
+ 1998       1             Sunday      Common
+ 1999      11          Wednesday      Leap
+ 2000       1             Sunday      Common
+ 2001      11          Wednesday      Leap
+ 2002       1             Sunday      Common
+ 2003      11          Wednesday      Leap
+
+ 3997      14           Saturday      Leap
+ 3998       4          Wednesday      Common
+ 3999      14           Saturday      Leap
+ 4000       4          Wednesday      Common
+ 4001      14           Saturday      Leap
+ 4002       4          Wednesday      Common
+ 4003      14           Saturday      Leap
+
+ 5997      10            Tuesday      Leap
+ 5998       7           Saturday      Common
+ 5999      10            Tuesday      Leap
+ 6000       7           Saturday      Common
+ 6001      10            Tuesday      Leap
+ 6002       7           Saturday      Common
+ 6003      10            Tuesday      Leap
+
+ 7997      13             Friday      Leap
+ 7998       3            Tuesday      Common
+ 7999      13             Friday      Leap
+ 8000       3            Tuesday      Common
+ 8001      13             Friday      Leap
+ 8002       3            Tuesday      Common
+ 8003      13             Friday      Leap
+
+ 9997       9             Monday      Leap
+ 9998       6             Friday      Common
+ 9999       9             Monday      Leap
+10000       6             Friday      Common
+10001       9             Monday      Leap
+10002       6             Friday      Common
+10003       9             Monday      Leap
+
+11997      12           Thursday      Leap
+11998       2             Monday      Common
+11999      12           Thursday      Leap
+12000       2             Monday      Common
+12001      12           Thursday      Leap
+12002       2             Monday      Common
+12003      12           Thursday      Leap
+
+13997       8             Sunday      Leap
+13998       5           Thursday      Common
+13999       8             Sunday      Leap
+14000       5           Thursday      Common
+14001       8             Sunday      Leap
+14002       5           Thursday      Common
+14003       8             Sunday      Leap
+
+15997      11          Wednesday      Leap
+15998       1             Sunday      Common
+15999      11          Wednesday      Leap
+16000       1             Sunday      Common
+16001      11          Wednesday      Leap
+16002       1             Sunday      Common
+16003      11          Wednesday      Leap
+
+17997      14           Saturday      Leap
+17998       4          Wednesday      Common
+17999      14           Saturday      Leap
+18000       4          Wednesday      Common
+18001      14           Saturday      Leap
+18002       4          Wednesday      Common
+18003      14           Saturday      Leap
+
+19997      10            Tuesday      Leap
+19998       7           Saturday      Common
+19999      10            Tuesday      Leap
+20000       7           Saturday      Common
+20001      10            Tuesday      Leap
+20002       7           Saturday      Common
+20003      10            Tuesday      Leap
+
+21997      13             Friday      Leap
+21998       3            Tuesday      Common
+21999      13             Friday      Leap
+22000       3            Tuesday      Common
+22001      13             Friday      Leap
+22002       3            Tuesday      Common
+22003      13             Friday      Leap
+
+23997       9             Monday      Leap
+23998       6             Friday      Common
+23999       9             Monday      Leap
+24000       6             Friday      Common
+24001       9             Monday      Leap
+24002       6             Friday      Common
+24003       9             Monday      Leap
+
+25997      12           Thursday      Leap
+25998       2             Monday      Common
+25999      12           Thursday      Leap
+26000       2             Monday      Common
+26001      12           Thursday      Leap
+26002       2             Monday      Common
+26003      12           Thursday      Leap
+
+27997       8             Sunday      Leap
+27998       5           Thursday      Common
+27999       8             Sunday      Leap
+28000       5           Thursday      Common
+28001       8             Sunday      Leap
+28002       5           Thursday      Common
+28003       8             Sunday      Leap
+
+29997      11          Wednesday      Leap
+29998       1             Sunday      Common
+29999      11          Wednesday      Leap
+30000       1             Sunday      Common
+30001      11          Wednesday      Leap
+30002       1             Sunday      Common
+30003      11          Wednesday      Leap
+
+31997      14           Saturday      Leap
+31998       4          Wednesday      Common
+31999      14           Saturday      Leap
+32000       4          Wednesday      Common
+32001      14           Saturday      Leap
+32002       4          Wednesday      Common
+32003      14           Saturday      Leap
+
+6. Test of Martian day of week function.
+   MD0       DOW Index   DOW Name 
+----------   ---------   ---------
+
+       1.0           0      Sunday
+       2.0           1      Monday
+       3.0           2     Tuesday
+       4.0           3   Wednesday
+       5.0           4    Thursday
+       6.0           5      Friday
+       7.0           6    Saturday
+       8.0           0      Sunday
+       9.0           1      Monday
+      10.0           2     Tuesday
+      11.0           3   Wednesday
+      12.0           4    Thursday
+      13.0           5      Friday
+      14.0           6    Saturday
+      15.0           0      Sunday
+      16.0           1      Monday
+      17.0           2     Tuesday
+      18.0           3   Wednesday
+      19.0           4    Thursday
+      20.0           5      Friday
+      21.0           6    Saturday
+      22.0           0      Sunday
+
+End of Martian year type routine test.

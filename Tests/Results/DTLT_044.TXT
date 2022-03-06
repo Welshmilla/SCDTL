@@ -1,0 +1,58 @@
+
+Test of Jewish calendar birthday function.
+
+        Original                  Date of
+------- Birthday ------   ----- Anniversary ----
+Year      Month     Day   Year    Month      Day
+----   ----------   ---   ----  ----------   ---
+
+5735         Elul    15   5726         Elul    15
+5735         Elul    15   5722         Elul    15
+5726         Elul    15   5735         Elul    15
+5726         Elul    15   5738         Elul    15
+5729         Elul    15   5723         Elul    15
+5729         Elul    15   5736         Elul    15
+5735         Adar    15   5737         Adar    15
+5735         Adar    15   5714      Adar II    15
+5726         Adar    15   5728         Adar    15
+5726         Adar    15   5738      Adar II    15
+5729         Adar    15   5734         Adar    15
+5729         Adar    15   5727      Adar II    15
+5738         Iyar    15   5726         Iyar    15
+5738         Iyar    15   5722         Iyar    15
+5722         Iyar    15   5735         Iyar    15
+5722         Iyar    15   5738         Iyar    15
+5725         Iyar    15   5729         Iyar    15
+5725         Iyar    15   5727         Iyar    15
+5738       Adar I    15   5737         Adar    15
+5738       Adar I    15   5714       Adar I    15
+5722       Adar I    15   5728         Adar    15
+5722       Adar I    15   5738       Adar I    15
+5725       Adar I    15   5734         Adar    15
+5725       Adar I    15   5727       Adar I    15
+5738       Adar I    30   5726        Nisan     1
+5738       Adar I    30   5722       Adar I    30
+5722       Adar I    30   5735        Nisan     1
+5722       Adar I    30   5738       Adar I    30
+5725       Adar I    30   5729        Nisan     1
+5725       Adar I    30   5727       Adar I    30
+5738      Adar II    15   5726         Adar    15
+5738      Adar II    15   5722      Adar II    15
+5722      Adar II    15   5735         Adar    15
+5722      Adar II    15   5738      Adar II    15
+5725      Adar II    15   5723         Adar    15
+5725      Adar II    15   5736      Adar II    15
+5734      Heshvan    30   5736      Heshvan    30
+5734      Heshvan    30   5737       Kislev     1
+5736      Heshvan    30   5729      Heshvan    30
+5736      Heshvan    30   5735       Kislev     1
+5728       Kislev    30   5735       Kislev    30
+5728       Kislev    30   5726        Tevet     1
+5723       Kislev    30   5728       Kislev    30
+5723       Kislev    30   5737        Tevet     1
+5738       Kislev    30   5727       Kislev    30
+5738       Kislev    30   5722        Tevet     1
+5727       Kislev    30   5736       Kislev    30
+5727       Kislev    30   5714        Tevet     1
+
+End of Jewish birthday function test.

@@ -1,0 +1,28 @@
+1. Test of day name routine for Baha'i calendar.
+Day
+Number     Name
+------   ---------
+
+     0      (null)
+     1        Baha
+     2       Jalal
+     3       Jamal
+     4     'Azamat
+     5         Nur
+     6      Rahmat
+     7     Kalimat
+     8       Kamal
+     9       Asma'
+    10      'Izzat
+    11   Mashiyyat
+    12        'Ilm
+    13      Qudrat
+    14        Qawl
+    15     Masa'il
+    16      Sharaf
+    17      Sultan
+    18        Mulk
+    19       'Ala'
+    20      (null)
+
+End of Baha'i day name routine calendar tests.

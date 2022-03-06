@@ -1,0 +1,9 @@
+1. Test 'easter_julian ()' routine.
+Test 1582 years - A.D. 1 to 1582.
+Elapsed time :  8.000000 seconds.
+
+2. Test 'easter_julian_meeus ()' routine.
+Test 1582 years - A.D. 1 to 1582.
+Elapsed time :  1.000000 seconds.
+
+End of speed test of Julian Easter functions.

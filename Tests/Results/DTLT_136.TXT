@@ -1,0 +1,39 @@
+Test of the length of the Persian Solar year.
+
+1. Test of 100 years, 1 - 100 A.H.S.
+Number of leap years : 24
+Total number of days : 36524
+Computed year length : 365.240000
+Year length error    :   0.002196
+
+2. Test of 400 years, 1 - 400 A.H.S.
+Number of leap years : 97
+Total number of days : 146097
+Computed year length : 365.242500
+Year length error    :  -0.000304
+
+3. Test of 1000 years, 1 - 1000 A.H.S.
+Number of leap years : 242
+Total number of days : 365242
+Computed year length : 365.242000
+Year length error    :   0.000196
+
+4. Test of 4000 years, 1 - 4000 A.H.S.
+Number of leap years : 968
+Total number of days : 1460968
+Computed year length : 365.242000
+Year length error    :   0.000196
+
+5. Test of 10000 years, 1 - 10000 A.H.S.
+Number of leap years : 2422
+Total number of days : 3652422
+Computed year length : 365.242200
+Year length error    :  -0.000004
+
+6. Test of 32765 years, 1 - 32765 A.H.S.
+Number of leap years : 7935
+Total number of days : 11967160
+Computed year length : 365.242179
+Year length error    :   0.000017
+
+End of Persian Solar calendar test of year length.

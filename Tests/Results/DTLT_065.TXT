@@ -1,0 +1,312 @@
+Test of stem and branch functions for year and day.
+
+1. Test of Western year to branch.
+        ----------- Earthly Branch -----------
+Year    Index    Wade    Modern     English   
+-----   -----   ------   ------   ------------
+
+-2636       0      tzu       zi            Rat
+-2635       1    ch'ou     chou             Ox
+-2634       2      yin      yin          Tiger
+-2633       3      mao      mao           Hare
+-2632       4    ch'en     chen         Dragon
+-2631       5      ssu       si          Snake
+-2630       6       wu       wu          Horse
+-2629       7      wei      wei          Sheep
+-2628       8     shen     shen         Monkey
+-2627       9       yu      you        Rooster
+-2626      10      hsu       xu            Dog
+-2625      11      hai      hai           Boar
+-2624       0      tzu       zi            Rat
+-2623       1    ch'ou     chou             Ox
+-2622       2      yin      yin          Tiger
+-2621       3      mao      mao           Hare
+-2620       4    ch'en     chen         Dragon
+-2619       5      ssu       si          Snake
+-2618       6       wu       wu          Horse
+-2617       7      wei      wei          Sheep
+-2616       8     shen     shen         Monkey
+-2615       9       yu      you        Rooster
+-2614      10      hsu       xu            Dog
+-2613      11      hai      hai           Boar
+-2612       0      tzu       zi            Rat
+-2611       1    ch'ou     chou             Ox
+-2610       2      yin      yin          Tiger
+-2609       3      mao      mao           Hare
+-2608       4    ch'en     chen         Dragon
+-2607       5      ssu       si          Snake
+-2606       6       wu       wu          Horse
+-2605       7      wei      wei          Sheep
+-2604       8     shen     shen         Monkey
+-2603       9       yu      you        Rooster
+-2602      10      hsu       xu            Dog
+-2601      11      hai      hai           Boar
+-2600       0      tzu       zi            Rat
+-2599       1    ch'ou     chou             Ox
+-2598       2      yin      yin          Tiger
+-2597       3      mao      mao           Hare
+-2596       4    ch'en     chen         Dragon
+-2595       5      ssu       si          Snake
+-2594       6       wu       wu          Horse
+-2593       7      wei      wei          Sheep
+-2592       8     shen     shen         Monkey
+-2591       9       yu      you        Rooster
+-2590      10      hsu       xu            Dog
+-2589      11      hai      hai           Boar
+-2588       0      tzu       zi            Rat
+-2587       1    ch'ou     chou             Ox
+-2586       2      yin      yin          Tiger
+-2585       3      mao      mao           Hare
+-2584       4    ch'en     chen         Dragon
+-2583       5      ssu       si          Snake
+-2582       6       wu       wu          Horse
+-2581       7      wei      wei          Sheep
+-2580       8     shen     shen         Monkey
+-2579       9       yu      you        Rooster
+-2578      10      hsu       xu            Dog
+-2577      11      hai      hai           Boar
+-2576       0      tzu       zi            Rat
+
+2. Test of Western year to stem.
+        ----------- Celestial Stem -----------
+Year    Index    Wade    Modern     English   
+-----   -----   ------   ------   ------------
+
+-2636       0     chia      jia         Helmet
+-2635       1       yi       yi    Germination
+-2634       2     ping     bing           Fire
+-2633       3     ting     ding           Nail
+-2632       4       wu       wu        Halberd
+-2631       5      chi       ji           Self
+-2630       6     keng     geng            Age
+-2629       7     hsin      xin     Bitterness
+-2628       8      jen      ren         Burden
+-2627       9     kuei      gui          Grass
+-2626       0     chia      jia         Helmet
+-2625       1       yi       yi    Germination
+-2624       2     ping     bing           Fire
+-2623       3     ting     ding           Nail
+-2622       4       wu       wu        Halberd
+-2621       5      chi       ji           Self
+-2620       6     keng     geng            Age
+-2619       7     hsin      xin     Bitterness
+-2618       8      jen      ren         Burden
+-2617       9     kuei      gui          Grass
+-2616       0     chia      jia         Helmet
+-2615       1       yi       yi    Germination
+-2614       2     ping     bing           Fire
+-2613       3     ting     ding           Nail
+-2612       4       wu       wu        Halberd
+-2611       5      chi       ji           Self
+-2610       6     keng     geng            Age
+-2609       7     hsin      xin     Bitterness
+-2608       8      jen      ren         Burden
+-2607       9     kuei      gui          Grass
+-2606       0     chia      jia         Helmet
+-2605       1       yi       yi    Germination
+-2604       2     ping     bing           Fire
+-2603       3     ting     ding           Nail
+-2602       4       wu       wu        Halberd
+-2601       5      chi       ji           Self
+-2600       6     keng     geng            Age
+-2599       7     hsin      xin     Bitterness
+-2598       8      jen      ren         Burden
+-2597       9     kuei      gui          Grass
+-2596       0     chia      jia         Helmet
+-2595       1       yi       yi    Germination
+-2594       2     ping     bing           Fire
+-2593       3     ting     ding           Nail
+-2592       4       wu       wu        Halberd
+-2591       5      chi       ji           Self
+-2590       6     keng     geng            Age
+-2589       7     hsin      xin     Bitterness
+-2588       8      jen      ren         Burden
+-2587       9     kuei      gui          Grass
+-2586       0     chia      jia         Helmet
+-2585       1       yi       yi    Germination
+-2584       2     ping     bing           Fire
+-2583       3     ting     ding           Nail
+-2582       4       wu       wu        Halberd
+-2581       5      chi       ji           Self
+-2580       6     keng     geng            Age
+-2579       7     hsin      xin     Bitterness
+-2578       8      jen      ren         Burden
+-2577       9     kuei      gui          Grass
+-2576       0     chia      jia         Helmet
+
+3. Test of Western year to stem and branch.
+
+Year    Stem-Branch
+-----   -----------
+
+ -116   chia-tzu
+ -115   yi-ch'ou
+ -114   ping-yin
+ -113   ting-mao
+ -112   wu-ch'en
+ -111   chi-ssu
+ -110   keng-wu
+ -109   hsin-wei
+ -108   jen-shen
+ -107   kuei-yu
+ -106   chia-hsu
+ -105   yi-hai
+ -104   ping-tzu
+ -103   ting-ch'ou
+ -102   wu-yin
+ -101   chi-mao
+ -100   keng-ch'en
+  -99   hsin-ssu
+  -98   jen-wu
+  -97   kuei-wei
+  -96   chia-shen
+  -95   yi-yu
+  -94   ping-hsu
+  -93   ting-hai
+  -92   wu-tzu
+  -91   chi-ch'ou
+  -90   keng-yin
+  -89   hsin-mao
+  -88   jen-ch'en
+  -87   kuei-ssu
+  -86   chia-wu
+  -85   yi-wei
+  -84   ping-shen
+  -83   ting-yu
+  -82   wu-hsu
+  -81   chi-hai
+  -80   keng-tzu
+  -79   hsin-ch'ou
+  -78   jen-yin
+  -77   kuei-mao
+  -76   chia-ch'en
+  -75   yi-ssu
+  -74   ping-wu
+  -73   ting-wei
+  -72   wu-shen
+  -71   chi-yu
+  -70   keng-hsu
+  -69   hsin-hai
+  -68   jen-tzu
+  -67   kuei-ch'ou
+  -66   chia-yin
+  -65   yi-mao
+  -64   ping-ch'en
+  -63   ting-ssu
+  -62   wu-wu
+  -61   chi-wei
+  -60   keng-shen
+  -59   hsin-yu
+  -58   jen-hsu
+  -57   kuei-hai
+  -56   chia-tzu
+
+4. Test of Julian Day to stem and branch, B.C. dates.
+
+             Lunar Month
+Julian Day   Stem-Branch
+----------   -----------
+
+ 1721112.0   yi-ch'ou
+ 1721141.0   chia-wu
+ 1721171.0   chia-tzu
+ 1721200.0   kuei-ssu
+ 1721230.0   kuei-hai
+ 1721260.0   kuei-ssu
+ 1721289.0   jen-hsu
+ 1721319.0   jen-ch'en
+ 1721348.0   hsin-yu
+ 1721378.0   hsin-mao
+ 1721407.0   keng-shen
+ 1721424.0   ting-ch'ou
+ 1721437.0   keng-yin
+
+5. Test of Julian Day to stem and branch, A.D. dates.
+
+             Lunar Month
+Julian Day   Stem-Branch
+----------   -----------
+
+ 2451580.0   kuei-ssu
+ 2451610.0   kuei-hai
+ 2451640.0   kuei-ssu
+ 2451669.0   jen-hsu
+ 2451698.0   hsin-mao
+ 2451728.0   hsin-yu
+ 2451757.0   keng-yin
+ 2451786.0   chi-wei
+ 2451816.0   chi-ch'ou
+ 2451845.0   wu-wu
+ 2451875.0   wu-tzu
+ 2451905.0   wu-wu
+ 2451911.0   chia-tzu
+
+6. Test of Julian Day to stem and branch, sequential.
+
+             Lunar Month
+Julian Day   Stem-Branch
+----------   -----------
+
+ 2217491.0   chia-tzu
+ 2217492.0   yi-ch'ou
+ 2217493.0   ping-yin
+ 2217494.0   ting-mao
+ 2217495.0   wu-ch'en
+ 2217496.0   chi-ssu
+ 2217497.0   keng-wu
+ 2217498.0   hsin-wei
+ 2217499.0   jen-shen
+ 2217500.0   kuei-yu
+ 2217501.0   chia-hsu
+ 2217502.0   yi-hai
+ 2217503.0   ping-tzu
+ 2217504.0   ting-ch'ou
+ 2217505.0   wu-yin
+ 2217506.0   chi-mao
+ 2217507.0   keng-ch'en
+ 2217508.0   hsin-ssu
+ 2217509.0   jen-wu
+ 2217510.0   kuei-wei
+ 2217511.0   chia-shen
+ 2217512.0   yi-yu
+ 2217513.0   ping-hsu
+ 2217514.0   ting-hai
+ 2217515.0   wu-tzu
+ 2217516.0   chi-ch'ou
+ 2217517.0   keng-yin
+ 2217518.0   hsin-mao
+ 2217519.0   jen-ch'en
+ 2217520.0   kuei-ssu
+ 2217521.0   chia-wu
+ 2217522.0   yi-wei
+ 2217523.0   ping-shen
+ 2217524.0   ting-yu
+ 2217525.0   wu-hsu
+ 2217526.0   chi-hai
+ 2217527.0   keng-tzu
+ 2217528.0   hsin-ch'ou
+ 2217529.0   jen-yin
+ 2217530.0   kuei-mao
+ 2217531.0   chia-ch'en
+ 2217532.0   yi-ssu
+ 2217533.0   ping-wu
+ 2217534.0   ting-wei
+ 2217535.0   wu-shen
+ 2217536.0   chi-yu
+ 2217537.0   keng-hsu
+ 2217538.0   hsin-hai
+ 2217539.0   jen-tzu
+ 2217540.0   kuei-ch'ou
+ 2217541.0   chia-yin
+ 2217542.0   yi-mao
+ 2217543.0   ping-ch'en
+ 2217544.0   ting-ssu
+ 2217545.0   wu-wu
+ 2217546.0   chi-wei
+ 2217547.0   keng-shen
+ 2217548.0   hsin-yu
+ 2217549.0   jen-hsu
+ 2217550.0   kuei-hai
+ 2217551.0   chia-tzu
+
+End of Chinese calendar stem and branch tests.

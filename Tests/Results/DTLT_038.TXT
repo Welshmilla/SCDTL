@@ -1,0 +1,33 @@
+Test of Julian Day to Jewish date conversion routine.
+The 14 Kebioth sample years, round trip, check discrepancy.
+
+Year : 5726
+
+Year : 5737
+
+Year : 5735
+
+Year : 5728
+
+Year : 5729
+
+Year : 5734
+
+Year : 5723
+
+Year : 5722
+
+Year : 5714
+
+Year : 5730
+
+Year : 5738
+
+Year : 5725
+
+Year : 5727
+
+Year : 5736
+
+
+End of JD# to Jewish date conversion tests.

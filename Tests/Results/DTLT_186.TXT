@@ -1,0 +1,12 @@
+Exhaustive test of Positivist Calendar conversions.
+
+1. Test of JD# / Positivist date conversion.
+Test of JD# 2299161 through 13689325.
+- Input  -     Positivist Date     - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Positivist calendar round-trip conversion test.

@@ -1,0 +1,76 @@
+Brute force test of Julian Day number to date conversion.
+
+Starting on year : -4700
+Starting on year : -4600
+Starting on year : -4500
+Starting on year : -4400
+Starting on year : -4300
+Starting on year : -4200
+Starting on year : -4100
+Starting on year : -4000
+Starting on year : -3900
+Starting on year : -3800
+Starting on year : -3700
+Starting on year : -3600
+Starting on year : -3500
+Starting on year : -3400
+Starting on year : -3300
+Starting on year : -3200
+Starting on year : -3100
+Starting on year : -3000
+Starting on year : -2900
+Starting on year : -2800
+Starting on year : -2700
+Starting on year : -2600
+Starting on year : -2500
+Starting on year : -2400
+Starting on year : -2300
+Starting on year : -2200
+Starting on year : -2100
+Starting on year : -2000
+Starting on year : -1900
+Starting on year : -1800
+Starting on year : -1700
+Starting on year : -1600
+Starting on year : -1500
+Starting on year : -1400
+Starting on year : -1300
+Starting on year : -1200
+Starting on year : -1100
+Starting on year : -1000
+Starting on year :  -900
+Starting on year :  -800
+Starting on year :  -700
+Starting on year :  -600
+Starting on year :  -500
+Starting on year :  -400
+Starting on year :  -300
+Starting on year :  -200
+Starting on year :  -100
+Starting on year :     0
+Starting on year :   100
+Starting on year :   200
+Starting on year :   300
+Starting on year :   400
+Starting on year :   500
+Starting on year :   600
+Starting on year :   700
+Starting on year :   800
+Starting on year :   900
+Starting on year :  1000
+Starting on year :  1100
+Starting on year :  1200
+Starting on year :  1300
+Starting on year :  1400
+Starting on year :  1500
+
+Discrepancy detected.
+Last date :  1582 10 04
+This date :  1582 10 15
+
+Starting on year :  1600
+Starting on year :  1700
+Starting on year :  1800
+Starting on year :  1900
+
+End of brute force check of Julian Day conversion test.

@@ -1,0 +1,13 @@
+Exhaustive test of Zoroastrian calendar conversions.
+1. Test of JD# / Zoroastrian date conversion.
+Range information:
+Begin date Year     1 Month  1 Day  1  JD#    1579768
+End   date Year 32767 Month 13 Day  5  JD#   13539722
+- Input  -   -Zoroastrian Date--   - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Zoroastrian calendar round-trip conversion test.

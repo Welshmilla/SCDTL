@@ -1,0 +1,6 @@
+Test of Julian Day to Jewish date conversion routine.
+The dates for Rosh Hashanah and Passover, for the years
+A.M. 1 to A.M. 10000, with round trip discrepancy check.
+
+
+End of JD# to Jewish date conversion tests.

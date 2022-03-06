@@ -1,0 +1,39 @@
+Test of conversion of Arabic to Roman numerals.
+1. Test of various sample years.
+Arabic         Roman
+------   --------------------
+
+  1884            MDCCCLXXXIV
+  1995                 MCMXCV
+     0                       
+     1                      I
+ 32766           xxxMMDCCLXVI
+  8888       vMMMDCCCLXXXVIII
+  1000                      M
+ 10000                      x
+   -73                       
+   101                     CI
+  1009                    MIX
+  4090                   MvXC
+  4091                  MvXCI
+  4092                 MvXCII
+  4093                MvXCIII
+  4094                 MvXCIV
+  4095                  MvXCV
+  4096                 MvXCVI
+  4097                MvXCVII
+  4098               MvXCVIII
+  4099                 MvXCIX
+  4100                    MvC
+  4101                   MvCI
+  4102                  MvCII
+  4103                 MvCIII
+  4104                  MvCIV
+  4105                   MvCV
+  4106                  MvCVI
+  4107                 MvCVII
+  4108                MvCVIII
+  4109                  MvCIX
+  4110                   MvCX
+
+End of Arabic to Roman conversion test.

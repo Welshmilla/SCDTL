@@ -1,0 +1,69 @@
+Test of day characteristic functions in Maya calendar system.
+
+1. Test of day color.
+
+- Long Count -
+Cy Ka Tu Ui Ki       Sum      Day Color 
+-- -- -- -- --   ----------   ----------
+
+ 0  0  0  0  0            0          Red
+ 0  0  2  4 15          815          Red
+ 0  0  2  4 16          816       Yellow
+ 0  0  4  9 14         1634       Yellow
+ 0  0  4  9 15         1635        Black
+ 0  0  6 14 13         2453        Black
+ 0  0  6 14 14         2454        White
+ 0  0  9  1 12         3272        White
+ 0  0  9  1 13         3273          Red
+12 19  6 15  0      1867260        White
+
+
+2. Test of day direction.
+
+- Long Count -
+Cy Ka Tu Ui Ki       Sum      Day Direction
+-- -- -- -- --   ----------   -------------
+
+ 0  0  0  0  0            0         East
+ 0  0  2  4 15          815         East
+ 0  0  2  4 16          816        South
+ 0  0  4  9 14         1634        South
+ 0  0  4  9 15         1635         West
+ 0  0  6 14 13         2453         West
+ 0  0  6 14 14         2454        North
+ 0  0  9  1 12         3272        North
+ 0  0  9  1 13         3273         East
+12 19  6 15  0      1867260        North
+
+
+3. Test of day ruler.
+
+- Long Count -
+Cy Ka Tu Ui Ki       Sum      Day Ruler 
+-- -- -- -- --   ----------   ----------
+
+ 0  0  0  0  0            0        Ninth
+ 0  0  0  0  1            1        First
+ 0  0  0  0  2            2       Second
+ 0  0  0  0  3            3        Third
+ 0  0  0  0  4            4       Fourth
+ 0  0  0  0  5            5        Fifth
+ 0  0  0  0  6            6        Sixth
+ 0  0  0  0  7            7      Seventh
+ 0  0  0  0  8            8       Eighth
+ 0  0  0  0  9            9        Ninth
+ 0  0  0  0 10           10        First
+ 0  0  0  0 11           11       Second
+ 0  0  0  0 12           12        Third
+ 0  0  0  0 13           13       Fourth
+ 0  0  0  0 14           14        Fifth
+ 0  0  0  0 15           15        Sixth
+ 0  0  0  0 16           16      Seventh
+ 0  0  0  0 17           17       Eighth
+ 0  0  0  0 18           18        Ninth
+ 0  0  0  0 19           19        First
+ 0  0  0  0 20           20       Second
+ 0  0  0  0 21           21        Third
+12 19  6 15  0      1867260        Third
+
+End of Maya day characteristic function tests.

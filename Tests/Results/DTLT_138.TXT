@@ -1,0 +1,14 @@
+Exhaustive test of Baha'i calendar conversions.
+1. Test of JD# / Baha'i date conversion.
+Range information:
+Begin date Year     1 Month  1 Day  1  JD#    2394647
+End   date Year 30923 Month 20 Day 19  JD#   13689039
+
+- Input  -   --- Baha'i Date ---   - Output -
+   JD0       Year    Month   Day      JD0       Difference
+----------   -----   -----   ---   ----------   ----------
+
+
+Total errors : 0
+
+End of Baha'i calendar round-trip conversion test.

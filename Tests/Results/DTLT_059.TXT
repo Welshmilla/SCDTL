@@ -1,0 +1,334 @@
+1. Test 'Forest of Kings' date conversions.
+
+   Page 82, Great Cycle begins 11 AUG -3113.
+Offset       : 584285
+Maya Date    :  00.00.00.00.00  4 Ahau      8 Cumhu    Julian Day :   584285.0
+Western Date :                          11 AUG -3113   Julian Day :   584257.0
+Difference     :       28.0
+Implied offset :   584257.0
+
+   Page 82, Cycle ends 23 DEC 2012.
+Offset       : 584285
+Maya Date    :  13.00.00.00.00  4 Ahau      3 Kankin   Julian Day :  2456285.0
+Western Date :                           23 DEC 2012   Julian Day :  2456285.0
+Difference     :        0.0
+Implied offset :   584285.0
+
+   Page 83, 01 JAN 2000.
+Offset       : 584285
+Maya Date    :  12.19.06.15.00  9 Ahau      8 Kankin   Julian Day :  2451545.0
+Western Date :                           01 JAN 2000   Julian Day :  2451545.0
+Difference     :        0.0
+Implied offset :   584285.0
+
+   Page 141, 08 JUL 292.
+Offset       : 584285
+Maya Date    :  08.12.14.08.15 13 Men       3 Zip      Julian Day :  1827900.0
+Western Date :                            08 JUL 292   Julian Day :  1827900.0
+Difference     :        0.0
+Implied offset :   584285.0
+
+   Pages 142-3, 17 SEP 320.
+Offset       : 584285
+Maya Date    :  08.14.03.01.12  1 Eb        0 Yaxkin   Julian Day :  1838197.0
+Western Date :                            17 SEP 320   Julian Day :  1838198.0
+Difference     :       -1.0
+Implied offset :   584286.0
+
+   Page 144, 11 APR 328.
+Offset       : 584285
+Maya Date    :  08.14.10.13.15  8 Men       8 Kayab    Julian Day :  1840960.0
+Western Date :                            11 APR 328   Julian Day :  1840961.0
+Difference     :       -1.0
+Implied offset :   584286.0
+
+   Pages 144-5, 16 JAN 378.
+Offset       : 584285
+Maya Date    :  08.17.01.04.12 11 Eb       15 Mac      Julian Day :  1859137.0
+Western Date :                            16 JAN 378   Julian Day :  1859138.0
+Difference     :       -1.0
+Implied offset :   584286.0
+
+   Page 153, 08 JUL 396.
+Offset       : 584285
+Maya Date    :  08.18.00.00.00 12 Ahau      8 Zotz     Julian Day :  1865885.0
+Western Date :                            08 JUL 396   Julian Day :  1865886.0
+Difference     :       -1.0
+Implied offset :   584286.0
+
+   Page 158, 09 DEC 504.
+Offset       : 584285
+Maya Date    :  09.03.10.00.00  1 Ahau      8 Mac      Julian Day :  1905485.0
+Western Date :                            09 DEC 504   Julian Day :  1905487.0
+Difference     :       -2.0
+Implied offset :   584287.0
+
+   Page 158, 27 NOV 411.
+Offset       : 584285
+Maya Date    :  08.18.15.11.00  3 Ahau     13 Zac      Julian Day :  1871505.0
+Western Date :                            27 NOV 411   Julian Day :  1871506.0
+Difference     :       -1.0
+Implied offset :   584286.0
+
+   Page 158, 17 SEP 695.
+Offset       : 584285
+Maya Date    :  09.13.03.09.18 12 Eznab    11 Zac      Julian Day :  1975163.0
+Western Date :                            17 SEP 695   Julian Day :  1975166.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+   Page 168, Time Sequence Table.
+Offset       : 584285
+Maya Date    :  09.05.03.09.15 12 Men      18 Kankin   Julian Day :  1917560.0
+Western Date :                            31 DEC 537   Julian Day :  1917562.0
+Difference     :       -2.0
+Implied offset :   584287.0
+
+Offset       : 584285
+Maya Date    :  09.05.12.00.04  6 Kan       2 Zip      Julian Day :  1920609.0
+Western Date :                            07 MAY 546   Julian Day :  1920611.0
+Difference     :       -2.0
+Implied offset :   584287.0
+
+Offset       : 584285
+Maya Date    :  09.05.19.01.02  9 Ik        5 Uo       Julian Day :  1923147.0
+Western Date :                            18 APR 553   Julian Day :  1923149.0
+Difference     :       -2.0
+Implied offset :   584287.0
+
+Offset       : 584285
+Maya Date    :  09.06.02.01.11  6 Chuen    19 Pop      Julian Day :  1924236.0
+Western Date :                            11 APR 556   Julian Day :  1924238.0
+Difference     :       -2.0
+Implied offset :   584287.0
+
+Offset       : 584285
+Maya Date    :  09.06.03.09.15 10 Men      18 Chen     Julian Day :  1924760.0
+Western Date :                            17 SEP 557   Julian Day :  1924762.0
+Difference     :       -2.0
+Implied offset :   584287.0
+
+Offset       : 584285
+Maya Date    :  09.06.08.04.02  7 Ik        0 Zip      Julian Day :  1926447.0
+Western Date :                            01 MAY 562   Julian Day :  1926449.0
+Difference     :       -2.0
+Implied offset :   584287.0
+
+Offset       : 584285
+Maya Date    :  09.09.04.16.02 10 Ik        0 Pop      Julian Day :  1946847.0
+Western Date :                            09 MAR 618   Julian Day :  1946850.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.09.05.13.08  4 Lamat     6 Pax      Julian Day :  1947153.0
+Western Date :                            09 JAN 619   Julian Day :  1947156.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.09.13.04.04  9 Kan       2 Tzec     Julian Day :  1949849.0
+Western Date :                            28 MAY 626   Julian Day :  1949852.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.09.14.03.05 12 Chicchan 18 Zip      Julian Day :  1950190.0
+Western Date :                            04 MAY 627   Julian Day :  1950193.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.09.17.11.14 13 Ix       12 Zac      Julian Day :  1951439.0
+Western Date :                            04 OCT 630   Julian Day :  1951442.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.09.18.16.03  7 Akbal    16 Muan     Julian Day :  1951888.0
+Western Date :                            27 DEC 631   Julian Day :  1951891.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.10.03.02.12  2 Eb        0 Pop      Julian Day :  1953417.0
+Western Date :                            04 MAR 636   Julian Day :  1953420.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.10.04.16.02  8 Ik        5 Kankin   Julian Day :  1954047.0
+Western Date :                            24 NOV 637   Julian Day :  1954050.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.10.10.00.00 13 Ahau     18 Kankin   Julian Day :  1955885.0
+Western Date :                            06 DEC 642   Julian Day :  1955888.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.10.12.11.02  6 Ik        5 Yaxkin   Julian Day :  1956827.0
+Western Date :                            05 JUL 645   Julian Day :  1956830.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.10.16.16.19  3 Cauac     2 Ceh      Julian Day :  1958384.0
+Western Date :                            09 OCT 649   Julian Day :  1958387.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.11.11.09.17  9 Caban     5 Pop      Julian Day :  1963642.0
+Western Date :                            02 MAR 664   Julian Day :  1963645.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.12.09.17.16  5 Cib      14 Zotz     Julian Day :  1970281.0
+Western Date :                            06 MAY 682   Julian Day :  1970284.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.12.10.05.12  4 Eb       10 Yax      Julian Day :  1970397.0
+Western Date :                            30 AUG 682   Julian Day :  1970400.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.12.13.17.07  6 Manik     5 Zip      Julian Day :  1971712.0
+Western Date :                            06 APR 686   Julian Day :  1971715.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.12.15.13.07  9 Manik     0 Kayab    Julian Day :  1972352.0
+Western Date :                            06 JAN 688   Julian Day :  1972355.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.00.00.00  8 Ahau      8 Uo       Julian Day :  1973885.0
+Western Date :                            18 MAR 692   Julian Day :  1973888.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.01.03.19  5 Cauac     2 Xul      Julian Day :  1974324.0
+Western Date :                            31 MAY 693   Julian Day :  1974327.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.01.04.19 12 Cauac     2 Yaxkin   Julian Day :  1974344.0
+Western Date :                            20 JUN 693   Julian Day :  1974347.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.01.09.05  7 Chicchan  8 Zac      Julian Day :  1974430.0
+Western Date :                            14 SEP 693   Julian Day :  1974433.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.01.13.14  5 Ix       17 Muan     Julian Day :  1974519.0
+Western Date :                            12 DEC 693   Julian Day :  1974522.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.02.16.00  8 Ahau     18 Kayab    Julian Day :  1974925.0
+Western Date :                            01 FEB 695   Julian Day :  1974938.0
+Difference     :      -13.0
+Implied offset :   584298.0
+
+Offset       : 584285
+Maya Date    :  09.13.03.07.18 11 Eznab    11 Chen     Julian Day :  1975123.0
+Western Date :                            08 AUG 695   Julian Day :  1975126.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.03.08.11 11 Chuen     4 Yax      Julian Day :  1975136.0
+Western Date :                            21 AUG 695   Julian Day :  1975139.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.03.09.18 12 Eznab    11 Zac      Julian Day :  1975163.0
+Western Date :                            17 SEP 695   Julian Day :  1975166.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.03.13.15 11 Men       8 Muan     Julian Day :  1975240.0
+Western Date :                            03 DEC 695   Julian Day :  1975243.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.06.02.00 11 Ahau     18 Uo       Julian Day :  1976085.0
+Western Date :                            27 MAR 698   Julian Day :  1976088.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.06.04.17  3 Caban    15 Tzec     Julian Day :  1976142.0
+Western Date :                            23 MAY 698   Julian Day :  1976145.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.06.10.04  6 Kan       2 Zac      Julian Day :  1976249.0
+Western Date :                            07 SEP 698   Julian Day :  1976252.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.07.03.08  9 Lamat     1 Zotz     Julian Day :  1976473.0
+Western Date :                            19 APR 699   Julian Day :  1976476.0
+Difference     :       -3.0
+Implied offset :   584288.0
+
+Offset       : 584285
+Maya Date    :  09.13.10.00.00  7 Ahau      3 Cumhu    Julian Day :  1977485.0
+Western Date :                            26 JAN 702   Julian Day :  1977489.0
+Difference     :       -4.0
+Implied offset :   584289.0
+
+Offset       : 584285
+Maya Date    :  09.13.18.04.16  6 Cib      14 Uo       Julian Day :  1980461.0
+Western Date :                            23 MAR 710   Julian Day :  1980467.0
+Difference     :       -6.0
+Implied offset :   584291.0
+
+Offset       : 584285
+Maya Date    :  09.13.18.09.15  1 Men      13 Yaxkin   Julian Day :  1980560.0
+Western Date :                            28 JUN 710   Julian Day :  1980564.0
+Difference     :       -4.0
+Implied offset :   584289.0
+
+Offset       : 584285
+Maya Date    :  09.13.19.06.03  3 Akbal    16 Zip      Julian Day :  1980848.0
+Western Date :                            12 APR 711   Julian Day :  1980852.0
+Difference     :       -4.0
+Implied offset :   584289.0
+
+Offset       : 584285
+Maya Date    :  09.14.00.00.00  6 Ahau     13 Muan     Julian Day :  1981085.0
+Western Date :                            05 DEC 711   Julian Day :  1981089.0
+Difference     :       -4.0
+Implied offset :   584289.0
+
+Offset       : 584285
+Maya Date    :  09.14.00.10.00 11 Ahau      8 Yaxkin   Julian Day :  1981285.0
+Western Date :                            18 JUN 712   Julian Day :  1981285.0
+Difference     :        0.0
+Implied offset :   584285.0
+
+
+End of 'Forest of Kings' Maya calendar tests.

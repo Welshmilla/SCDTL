@@ -1,0 +1,26 @@
+
+Test of immovable feast days for 1995.
+
+Feast Name             Date - 1995   Day of Week
+--------------------   -----------   -----------
+
+        Circumcision   01 JAN 1995      Sunday
+            Epiphany   06 JAN 1995      Friday
+           Candlemas   02 FEB 1995    Thursday
+     Saint Valentine   14 FEB 1995     Tuesday
+       Saint Patrick   17 MAR 1995      Friday
+         Anunciation   25 MAR 1995    Saturday
+          April Fool   01 APR 1995    Saturday
+             May Day   01 MAY 1995      Monday
+           Midsummer   24 JUN 1995    Saturday
+     Transfiguration   06 AUG 1995      Sunday
+          Assumption   15 AUG 1995     Tuesday
+      All Hallow Eve   31 OCT 1995     Tuesday
+           All Saint   01 NOV 1995   Wednesday
+            All Soul   02 NOV 1995    Thursday
+        Saint Martin   11 NOV 1995    Saturday
+      Present Virgin   21 NOV 1995     Tuesday
+      Saint Nicholas   06 DEC 1995   Wednesday
+           Christmas   25 DEC 1995      Monday
+
+End of test of immovable feast days.

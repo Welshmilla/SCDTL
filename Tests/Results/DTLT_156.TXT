@@ -1,0 +1,92 @@
+1. Test of Passover date for A.M. 1000 - 31000.
+
+- Jewish --   -Gregorian-    Days after
+Year  Mo Da   Year  Mo Da    21 March 
+----- -- --   ----- -- --   ----------
+
+ 1000  7 15   -2760  3 20         -1.0
+ 2000  7 15   -1760  3 12         -9.0
+ 3000  8 15    -760  4  3         13.0
+ 4000  7 15     240  3 26          5.0
+ 5000  8 15    1240  4 15         25.0
+ 6000  7 15    2240  4  7         17.0
+ 7000  8 15    3240  4 28         38.0
+ 8000  7 15    4240  4 21         31.0
+ 9000  7 15    5240  4 12         22.0
+10000  8 15    6240  5  5         45.0
+11000  7 15    7240  4 26         36.0
+12000  8 15    8240  5 19         59.0
+13000  7 15    9240  5 10         50.0
+14000  7 15   10240  5  2         42.0
+15000  7 15   11240  5 22         62.0
+16000  7 15   12240  5 14         54.0
+17000  8 15   13240  6  5         76.0
+18000  7 15   14240  5 28         68.0
+19000  8 15   15240  6 19         90.0
+20000  7 15   16240  6 11         82.0
+21000  7 15   17240  6  2         73.0
+22000  8 15   18240  6 23         94.0
+23000  7 15   19240  6 16         87.0
+24000  8 15   20240  7  7        108.0
+25000  7 15   21240  6 28         99.0
+26000  8 15   22240  7 21        122.0
+27000  7 15   23240  7 12        113.0
+28000  7 15   24240  7  4        105.0
+29000  8 15   25240  7 26        127.0
+30000  7 15   26240  7 18        119.0
+31000  8 15   27240  8  7        139.0
+
+2. Test Gregorian date of Passover, A.M. 5701-5719.
+ Year
+of the   Civil   Hebrew    Date of
+Cycle     Year    Year    Nisan 15
+------   -----   ------   --------
+
+   1      1941     5701   April 12
+   2      1942     5702   April 2
+   3 *    1943     5703   April 20
+   4      1944     5704   April 8
+   5      1945     5705   March 29
+   6 *    1946     5706   April 16
+   7      1947     5707   April 5
+   8 *    1948     5708   April 24
+   9      1949     5709   April 14
+  10      1950     5710   April 2
+  11 *    1951     5711   April 21
+  12      1952     5712   April 10
+  13      1953     5713   March 31
+  14 *    1954     5714   April 18
+  15      1955     5715   April 7
+  16      1956     5716   March 27
+  17 *    1957     5717   April 16
+  18      1958     5718   April 5
+  19 *    1959     5719   April 23
+
+3. Test Western date of Passover, A.M. 4694-4712.
+                          Date of    Date of
+ Year                     Nisan 15   Nisan 15
+of the   Civil   Hebrew   Julian     Gregorian
+Cycle     Year    Year    Calendar   Calendar
+------   -----   ------   --------   ---------
+
+   1       934     4694   April  3   April  8
+   2       935     4695   March 22   March 27
+   3 *     936     4696   April  9   April 14
+   4       937     4697   March 30   April  4
+   5       938     4698   March 20   March 25
+   6 *     939     4699   April  7   April 12
+   7       940     4700   March 26   March 31
+   8 *     941     4701   April 15   April 20
+   9       942     4702   April  5   April 10
+  10       943     4703   March 25   March 30
+  11 *     944     4704   April 11   April 16
+  12       945     4705   April  1   April  6
+  13       946     4706   March 21   March 26
+  14 *     947     4707   April  8   April 13
+  15       948     4708   March 28   April  2
+  16       949     4709   March 17   March 22
+  17 *     950     4710   April  6   April 11
+  18       951     4711   March 25   March 30
+  19 *     952     4712   April 13   April 18
+
+End of Jewish calendar Passover date tests.
