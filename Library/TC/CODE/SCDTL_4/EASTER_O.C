@@ -65,4 +65,3 @@ struct DATE_INFO easter_oudin (int year)
    
    return (date);   
 }
-

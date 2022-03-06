@@ -72,4 +72,3 @@ char *branch_name_modern (int branch_index)
       
    return (tab [index]);
 }
-

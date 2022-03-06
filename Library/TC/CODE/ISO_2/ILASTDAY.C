@@ -83,4 +83,3 @@ struct DATE_INFO iso_last_day_of_week (int year, int week)
    
    return (date);                                  
 }
-

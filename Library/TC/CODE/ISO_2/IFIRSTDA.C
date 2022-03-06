@@ -107,4 +107,3 @@ struct DATE_INFO iso_first_day_of_week (int year, int week)
    
    return (date);                                  
 }
-

@@ -74,4 +74,3 @@ struct LONG_LUNA molad_tishri_long (int am)
    
    return (t_molad);
 }
-

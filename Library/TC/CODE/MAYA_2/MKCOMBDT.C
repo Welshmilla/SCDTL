@@ -35,4 +35,3 @@ struct COMBO_DATE make_combo_date (struct SC_DATE *sc, struct HAAB_DATE *ha)
    
    return (cd);
 }
-

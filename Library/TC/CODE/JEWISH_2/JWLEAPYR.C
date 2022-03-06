@@ -49,4 +49,3 @@ int jewish_leap_year (int am)
                            
    return (tab [(index % 19)]);
 }
-

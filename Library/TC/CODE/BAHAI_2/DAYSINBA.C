@@ -36,4 +36,3 @@ double days_since_bahai_date (struct DATE_INFO *date)
    
    return (days_between_bahai_dates (&today, date) );
 }
-

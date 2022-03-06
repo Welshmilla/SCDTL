@@ -29,4 +29,3 @@ extern char *persim_month_name (int month_index);
 extern int valid_date_persim (struct DATE_INFO *date);
 
 #endif
-

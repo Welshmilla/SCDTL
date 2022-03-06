@@ -49,4 +49,3 @@ int jewish_common_year (int am)
                         
    return (tab [(index % 19)]);
 }
-

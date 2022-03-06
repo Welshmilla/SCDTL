@@ -30,4 +30,3 @@ extern int syrian_leap_year (int year);
 extern char *syrian_month_name (int month_index);
 
 #endif
-

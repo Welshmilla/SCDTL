@@ -75,4 +75,3 @@ struct DATE_INFO date_N_days_before_persis_date
    
    return (date2);
 }
-

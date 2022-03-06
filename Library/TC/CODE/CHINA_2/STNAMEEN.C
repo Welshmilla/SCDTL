@@ -89,4 +89,3 @@ char *stem_name_english (int stem_index)
       
    return (tab [index]);
 }
-

@@ -64,4 +64,3 @@ char *egyptian_month_name_late (int month_index)
 
    return (month_table [month_index - 1]);
 }
-

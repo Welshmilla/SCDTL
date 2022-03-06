@@ -48,4 +48,3 @@ struct LUNATION make_lunation (int weeks, int days, int hours, int halakim)
    
    return (luna_out);
 }
-

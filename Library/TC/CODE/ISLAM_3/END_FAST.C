@@ -44,4 +44,3 @@ struct DATE_INFO end_of_fast (int ah_year)
 
    return (date);   
 }
-

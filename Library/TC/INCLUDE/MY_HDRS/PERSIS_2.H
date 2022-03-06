@@ -40,4 +40,3 @@ extern int persis_day_number (struct DATE_INFO *date);
 extern int valid_date_persis (struct DATE_INFO *date);
    
 #endif
-

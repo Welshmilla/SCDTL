@@ -43,4 +43,3 @@ struct LONG_LUNA add_long_lunas (struct LONG_LUNA *luna_1,
   
    return (luna_out);
 }
-

@@ -56,4 +56,3 @@ struct DATE_INFO JD0_to_ethiopian_date (double jd)
 
    return (date);
 }
-

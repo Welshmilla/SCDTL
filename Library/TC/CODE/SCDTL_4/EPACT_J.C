@@ -69,4 +69,3 @@ int epact_julian (int year)
    
    return (epact);
 }
-

@@ -43,4 +43,3 @@ extern struct DATE_INFO frc_date_today (void);
 extern struct DATE_INFO JD0_to_frc_date (double jd0);
 
 #endif
-

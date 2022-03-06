@@ -67,4 +67,3 @@ struct DATE_INFO jewish_date_N_days_after_date
 
 
       
-

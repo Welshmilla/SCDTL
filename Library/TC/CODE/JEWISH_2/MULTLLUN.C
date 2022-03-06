@@ -58,4 +58,3 @@ struct LONG_LUNA multiply_long_luna (int n_in, struct LONG_LUNA *luna_in)
    
    return (luna_out);
 }
-

@@ -65,4 +65,3 @@ struct DATE_INFO JD0_to_gregorian_proleptic (double jd)
 
    return (date);
 }
-

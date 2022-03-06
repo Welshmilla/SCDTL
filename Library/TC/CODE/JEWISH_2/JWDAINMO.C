@@ -131,4 +131,3 @@ int jewish_days_in_month (int am, int month_index)
       return (comm_tab [month_index - 1]);      
       }
 }
-

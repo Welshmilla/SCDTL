@@ -29,4 +29,3 @@ extern char *nabonassar_month_name (int month_index);
 extern int valid_date_nabonassar (struct DATE_INFO *date);
 
 #endif
-

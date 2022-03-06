@@ -99,4 +99,3 @@ char *jewish_month_name (int am, int month_index)
          return (comm_tab [month_index - 1]);
       }
 }
-

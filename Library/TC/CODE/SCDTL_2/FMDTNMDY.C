@@ -122,4 +122,3 @@ void format_date_numeric_MDY (struct DATE_INFO *d, int leading_zeroes,
          
    return;      
 }
-

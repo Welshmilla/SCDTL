@@ -119,4 +119,3 @@ int iso_week_number (struct DATE_INFO *date_in)
    
    return (week_number);   
 }
-

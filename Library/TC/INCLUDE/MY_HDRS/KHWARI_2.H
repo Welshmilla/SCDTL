@@ -28,4 +28,3 @@ extern int khwarizmian_days_in_month (int month_index);
 extern int valid_date_khwarizmian (struct DATE_INFO *date);
 
 #endif
-

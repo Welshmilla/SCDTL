@@ -47,4 +47,3 @@ int valid_cr_date (struct CR_DATE *cr)
 
    return (!0);
 }
-

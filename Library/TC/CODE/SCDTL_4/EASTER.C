@@ -44,4 +44,3 @@ struct DATE_INFO easter (int year)
    else
       return (easter_gregorian (year));
 }
-

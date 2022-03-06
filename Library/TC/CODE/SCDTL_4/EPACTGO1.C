@@ -52,4 +52,3 @@ int epact_gregorian_obeirne_1 (int year)
    else
       return (epact + 30);
 }
-

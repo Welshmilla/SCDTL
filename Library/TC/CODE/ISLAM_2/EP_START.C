@@ -52,4 +52,3 @@ long epoch_start (int epoch_indicator)
    else
       return (1948439L);   
 }
-

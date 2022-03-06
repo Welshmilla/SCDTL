@@ -78,4 +78,3 @@ int valid_date_macedonian (struct DATE_INFO *date)
    else
       return (1);   
 }
-

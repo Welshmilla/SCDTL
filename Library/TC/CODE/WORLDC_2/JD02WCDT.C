@@ -45,4 +45,3 @@ struct DATE_INFO JD0_to_wc_date (double jd)
 
    return (date2);
 }
-

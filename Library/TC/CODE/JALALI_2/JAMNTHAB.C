@@ -48,4 +48,3 @@ char *jalali_month_abbreviation (int month)
    else
       return (tab1 [month - 1]);   
 }
-

@@ -54,4 +54,3 @@ struct DATE_INFO date_N_days_after_date (double n, struct DATE_INFO *d)
    
    return (JD0_to_date (jd));
 }
-

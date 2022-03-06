@@ -97,4 +97,3 @@ struct DATE_INFO Nth_DOW_after_date (int n, int dow_index,
 
    return (date);   
 }
-

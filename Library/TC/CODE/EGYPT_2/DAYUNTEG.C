@@ -36,4 +36,3 @@ double days_until_egyptian_date (struct DATE_INFO *date)
    
    return (days_between_egyptian_dates (date, &today) );
 }
-

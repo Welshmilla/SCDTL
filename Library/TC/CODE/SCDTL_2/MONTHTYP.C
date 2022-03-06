@@ -86,4 +86,3 @@ int month_type (int year, int month)
    
    return (index);   
 }
-

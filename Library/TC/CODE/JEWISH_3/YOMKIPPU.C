@@ -46,4 +46,3 @@ struct DATE_INFO yom_kippur (int am)
 
    return (date);   
 }
-

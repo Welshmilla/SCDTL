@@ -37,4 +37,3 @@ double days_since_coptic_date (struct DATE_INFO *date)
    
    return (days_between_coptic_dates (&today, date) );
 }
-

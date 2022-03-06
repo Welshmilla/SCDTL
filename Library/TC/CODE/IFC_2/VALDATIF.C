@@ -85,4 +85,3 @@ int valid_date_ifc (struct DATE_INFO *date)
 
    return (1);   
 }
-

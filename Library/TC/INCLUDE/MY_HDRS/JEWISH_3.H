@@ -45,4 +45,3 @@ extern struct DATE_INFO succoth_begin (int am);
 extern struct DATE_INFO yom_kippur (int am);                
 
 #endif
-

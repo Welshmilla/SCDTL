@@ -35,4 +35,3 @@ void format_cr_date (struct CR_DATE *cr, char *s)
    
    return;
 }
-

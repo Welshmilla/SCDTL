@@ -43,4 +43,3 @@ struct DATE_INFO JD0_to_nabonassar_date (double jd)
 
    return (date);
 }
-

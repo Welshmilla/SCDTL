@@ -82,4 +82,4 @@ double martian_date_to_MD0 (struct DATE_INFO *date)
    md = (double) mdl;   
       
    return (md);
-}
+}

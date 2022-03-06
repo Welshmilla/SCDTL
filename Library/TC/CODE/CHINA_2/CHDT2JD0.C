@@ -118,4 +118,3 @@ double chinese_date_to_JD0 (struct CHI_DATE_INFO *cdate, char *cd_file_name)
    
    return (jd);         
 }
-

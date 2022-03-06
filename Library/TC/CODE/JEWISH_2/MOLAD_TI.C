@@ -78,4 +78,3 @@ struct LUNATION molad_tishri (int am)
    
    return (t_molad);
 }
-

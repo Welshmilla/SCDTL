@@ -49,4 +49,3 @@ double days_until_date (struct DATE_INFO *d)
    
    return (days_between_dates (d, &today) );
 }
-

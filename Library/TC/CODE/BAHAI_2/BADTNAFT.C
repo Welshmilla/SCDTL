@@ -64,4 +64,3 @@ struct DATE_INFO bahai_date_N_days_after_date
    
    return (JD0_to_bahai_date (jd) );
 }
-

@@ -36,4 +36,3 @@ double days_between_jewish_dates (struct DATE_INFO *d1,
 {
    return ( jewish_date_to_JD0 (d1) - jewish_date_to_JD0 (d2) );
 }
-

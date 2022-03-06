@@ -183,4 +183,3 @@ struct DATE_INFO bar_mitzvah (struct DATE_INFO *birthday)
              
    return (sabb);         
 }
-

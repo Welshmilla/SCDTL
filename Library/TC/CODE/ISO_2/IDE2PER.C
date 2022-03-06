@@ -71,4 +71,3 @@ struct ISO_PERIOD iso_duration_and_end_to_period
    
    return (p);     
 }
-

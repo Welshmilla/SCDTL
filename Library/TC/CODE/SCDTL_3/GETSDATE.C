@@ -37,4 +37,3 @@ struct DATE_INFO get_system_date (void)
    
    return (d);
 }
-

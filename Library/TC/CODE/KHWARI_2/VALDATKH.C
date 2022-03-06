@@ -59,4 +59,3 @@ int valid_date_khwarizmian (struct DATE_INFO *date)
 
    return (1);   
 }
-

@@ -59,4 +59,3 @@ extern struct DATE_INFO Nth_full_weekend (int n, int month, int year);
 extern int number_of_DOWs_in_month (int dow_index, int month, int year);
 
 #endif
-

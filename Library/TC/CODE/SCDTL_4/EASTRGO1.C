@@ -65,4 +65,3 @@ struct DATE_INFO easter_gregorian_obeirne_1 (int year)
    
    return (date);
 }
-

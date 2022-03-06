@@ -85,4 +85,3 @@ struct DATE_INFO day_number_to_persis_date (int year, int n)
          
    return (date);
 }
-

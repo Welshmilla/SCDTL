@@ -76,4 +76,3 @@ char *branch_name_wade (int branch_index)
       
    return (tab [index]);
 }
-

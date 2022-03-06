@@ -158,4 +158,3 @@ void dayn2dat_aux (int day, int tab [], struct DATE_INFO *date)
  
    return;        
 }
-

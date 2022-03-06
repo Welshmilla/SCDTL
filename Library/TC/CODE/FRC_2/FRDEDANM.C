@@ -57,4 +57,3 @@ char *frc_decade_day_name (int day_index)
 
    return (day_table [day_index - 1]);
 }
-

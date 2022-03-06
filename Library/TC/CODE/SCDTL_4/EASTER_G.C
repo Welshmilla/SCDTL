@@ -112,4 +112,3 @@ struct DATE_INFO easter_gregorian (int year)
    
    return (date);
 }
-

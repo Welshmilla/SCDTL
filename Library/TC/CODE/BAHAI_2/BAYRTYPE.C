@@ -84,4 +84,3 @@ int bahai_year_type (int year)
       
    return (type);            
 }
-

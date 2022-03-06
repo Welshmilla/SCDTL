@@ -124,4 +124,3 @@ void format_date_numeric_YMD (struct DATE_INFO *d, int leading_zeroes,
          
    return;      
 }
-

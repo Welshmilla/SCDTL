@@ -46,4 +46,3 @@ struct MAYA_DATE maya_date_N_days_after_date (double n, struct MAYA_DATE *md1)
    
    return (md2);
 }
-

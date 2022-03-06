@@ -58,4 +58,3 @@ struct DATE_INFO rosh_hashanah_begin (int am)
 
    return (date);   
 }
-

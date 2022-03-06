@@ -41,4 +41,3 @@ double days_between_martian_dates (struct DATE_INFO *d1, struct DATE_INFO *d2)
 {
    return ( martian_date_to_MD0 (d1) - martian_date_to_MD0 (d2) );
 }
-

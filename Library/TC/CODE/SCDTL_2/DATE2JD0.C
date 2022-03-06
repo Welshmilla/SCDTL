@@ -89,4 +89,3 @@ double date_to_JD0 (struct DATE_INFO *d)
 
    return (jd);
 }
-

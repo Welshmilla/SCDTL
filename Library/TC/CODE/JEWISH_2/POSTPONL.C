@@ -179,4 +179,3 @@ struct LONG_LUNA postponement_long (int am, struct LONG_LUNA *t_molad)
    
    return (tm);
 }
-

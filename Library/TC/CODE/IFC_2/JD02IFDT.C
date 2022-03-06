@@ -42,4 +42,3 @@ struct DATE_INFO JD0_to_ifc_date (double jd)
 
    return (date2);
 }
-

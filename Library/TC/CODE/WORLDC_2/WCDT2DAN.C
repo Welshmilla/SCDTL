@@ -55,4 +55,3 @@ int wc_date_to_day_number (struct DATE_INFO *date)
    
    return (n);
 }
-

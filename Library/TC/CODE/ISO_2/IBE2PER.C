@@ -61,4 +61,3 @@ struct ISO_PERIOD iso_begin_and_end_to_period (struct ISO_DATE_TIME *begin,
    
    return (p);     
 }
-

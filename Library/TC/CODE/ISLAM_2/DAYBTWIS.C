@@ -36,4 +36,3 @@ double days_between_islamic_dates (struct DATE_INFO *d1,
 {
    return ( islamic_date_to_JD0 (d1) - islamic_date_to_JD0 (d2) );
 }
-

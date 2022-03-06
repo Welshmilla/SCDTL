@@ -45,4 +45,3 @@ int normalize_cr_sum (long sum)
    
    return (irem);
 }
-

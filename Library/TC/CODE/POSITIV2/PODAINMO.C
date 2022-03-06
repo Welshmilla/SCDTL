@@ -44,4 +44,3 @@ int positivist_days_in_month (int month)
       
    return (0);   
 }
-

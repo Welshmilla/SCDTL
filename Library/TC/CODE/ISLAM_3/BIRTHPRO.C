@@ -42,4 +42,3 @@ struct DATE_INFO birth_of_prophet (int ah_year)
 
    return (date);   
 }
-

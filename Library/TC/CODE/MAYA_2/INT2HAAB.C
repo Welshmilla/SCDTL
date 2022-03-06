@@ -40,4 +40,3 @@ struct HAAB_DATE int_to_haab_date (int d)
    
    return (h);      
 }
-

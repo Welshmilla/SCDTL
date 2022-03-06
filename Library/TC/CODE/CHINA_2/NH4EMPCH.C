@@ -144,4 +144,3 @@ int nien_hao_for_emperor (int d, int e)
 
    return (0);   
 }
-

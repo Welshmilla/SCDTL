@@ -48,4 +48,3 @@ double gregorian_proleptic_to_JD0 (struct DATE_INFO *gdate)
    
    return (jd);   
 }
-

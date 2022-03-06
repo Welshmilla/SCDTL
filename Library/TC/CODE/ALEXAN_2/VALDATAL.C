@@ -67,4 +67,3 @@ int valid_date_alexandrian (struct DATE_INFO *date)
 
    return (1);   
 }
-

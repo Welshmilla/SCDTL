@@ -63,4 +63,3 @@ int islamic_leap_year (int year)
        
    return (tab [index]);
 }
-

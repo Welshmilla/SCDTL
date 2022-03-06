@@ -83,4 +83,3 @@ int valid_date_wc (struct DATE_INFO *date)
 
    return (1);   
 }
-

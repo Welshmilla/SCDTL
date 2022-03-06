@@ -51,4 +51,3 @@ long rosh_hashanah (int am)
    
    return (day_count);
 }
-

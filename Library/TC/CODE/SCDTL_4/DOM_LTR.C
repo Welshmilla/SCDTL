@@ -141,4 +141,3 @@ char *dominical_letter (int year)
          return (NULL);                /* error */
       }   
 }
-

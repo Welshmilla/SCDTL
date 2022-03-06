@@ -397,4 +397,3 @@ struct DATE_INFO gregorian_proleptic_to_ifc_date (struct DATE_INFO *date)
    
    return (date1);   
 }
-

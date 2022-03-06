@@ -63,4 +63,3 @@ int bahai_days_in_month (int year, int month)
            
    return (0);       
 }
-

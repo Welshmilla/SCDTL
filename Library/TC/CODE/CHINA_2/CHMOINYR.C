@@ -139,4 +139,3 @@ int chinese_months_in_year (int d, int e, int n, int y, char *cd_file_name)
       
    return (cd_rec.num_months);
 }
-

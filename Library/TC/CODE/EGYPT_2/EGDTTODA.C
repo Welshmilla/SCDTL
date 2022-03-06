@@ -38,4 +38,3 @@ struct DATE_INFO egyptian_date_today (void)
    
    return (ed);
 }
-

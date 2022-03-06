@@ -37,4 +37,3 @@ double days_between_bahai_dates (struct DATE_INFO *d1, struct DATE_INFO *d2)
 {
    return ( bahai_date_to_JD0 (d1) - bahai_date_to_JD0 (d2) );
 }
-

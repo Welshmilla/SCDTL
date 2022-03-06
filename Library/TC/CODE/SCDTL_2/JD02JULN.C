@@ -82,4 +82,3 @@ struct DATE_INFO JD0_to_julian (double jd)
          
    return (date);
 }
-

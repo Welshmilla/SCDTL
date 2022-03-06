@@ -29,4 +29,3 @@ int martian_decade_number (int year)
       
    return (((year - 1) / 10) + 1);   
 }
-

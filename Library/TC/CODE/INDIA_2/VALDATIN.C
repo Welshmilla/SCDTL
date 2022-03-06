@@ -69,4 +69,3 @@ int valid_date_indian (struct DATE_INFO *date)
    else
       return (1);   
 }
-

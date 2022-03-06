@@ -70,4 +70,3 @@ struct DATE_INFO fast_of_first_born (int am)
 
    return (date);   
 }
-

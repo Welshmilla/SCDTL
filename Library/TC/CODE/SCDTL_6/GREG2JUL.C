@@ -46,4 +46,3 @@ struct DATE_INFO gregorian_to_julian (struct DATE_INFO *gdate)
    
    return (jdate);
 }
-

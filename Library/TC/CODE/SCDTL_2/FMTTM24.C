@@ -43,4 +43,3 @@ void format_time_24 (struct TIME_INFO *t, char sep, char *s)
    
    return;
 }
-

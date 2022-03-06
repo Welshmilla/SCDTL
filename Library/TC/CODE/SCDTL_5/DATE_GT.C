@@ -51,4 +51,3 @@ int date_greater (struct DATE_INFO *d1, struct DATE_INFO *d2)
          
    return (0);
 }
-

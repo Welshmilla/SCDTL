@@ -47,4 +47,3 @@ int valid_time_24 (struct TIME_INFO *t)
    
    return (1);
 }
-

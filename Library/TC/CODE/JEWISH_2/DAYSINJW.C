@@ -36,4 +36,3 @@ double days_since_jewish_date (struct DATE_INFO *date)
    
    return (days_between_jewish_dates (&today, date) );
 }
-

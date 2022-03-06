@@ -51,4 +51,3 @@ double days_since_date (struct DATE_INFO *d)
    
    return (days_between_dates (&today, d) );
 }
-

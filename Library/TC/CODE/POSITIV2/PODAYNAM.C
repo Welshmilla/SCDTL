@@ -324,4 +324,3 @@ char *positivist_day_name (struct DATE_INFO *date)
          return ("Festival of All the Dead");
       }
 }
-

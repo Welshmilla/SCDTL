@@ -79,4 +79,3 @@ struct DATE_INFO badi_date_to_bahai_date (struct BADI_DATE *badi)
    
    return (bahai);             
 }
-

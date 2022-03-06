@@ -37,4 +37,3 @@ extern struct DATE_INFO JD0_to_indian_date (double jd);
 extern int valid_date_indian (struct DATE_INFO *date);
 
 #endif
-

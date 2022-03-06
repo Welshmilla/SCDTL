@@ -35,4 +35,3 @@ extern double julian_proleptic_to_JD0 (struct DATE_INFO *jdate);
 extern struct DATE_INFO julian_to_gregorian (struct DATE_INFO *jdate);
 
 #endif
-

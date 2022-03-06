@@ -66,4 +66,3 @@ struct DATE_INFO passover_end (int am)
 
    return (date);   
 }
-

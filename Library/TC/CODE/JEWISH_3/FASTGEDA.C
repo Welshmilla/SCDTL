@@ -58,4 +58,3 @@ struct DATE_INFO fast_of_gedaliah (int am)
 
    return (date);   
 }
-

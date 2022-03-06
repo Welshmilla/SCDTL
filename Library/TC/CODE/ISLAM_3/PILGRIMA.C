@@ -41,4 +41,3 @@ struct DATE_INFO pilgrimage (int ah_year)
 
    return (date);   
 }
-

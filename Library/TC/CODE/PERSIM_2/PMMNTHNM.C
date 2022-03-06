@@ -83,4 +83,3 @@ char *persim_month_name (int month_index)
 
    return (month_table [month_index - 1]);
 }
-

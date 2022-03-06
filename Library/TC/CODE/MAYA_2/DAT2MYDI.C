@@ -47,4 +47,3 @@ struct MAYA_DATE date_to_maya_date_init
    
    return (md);
 }
-

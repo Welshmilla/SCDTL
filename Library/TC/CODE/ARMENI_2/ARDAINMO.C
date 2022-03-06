@@ -46,4 +46,3 @@ int armenian_days_in_month (int month_index)
       
    return (0);       
 }
-

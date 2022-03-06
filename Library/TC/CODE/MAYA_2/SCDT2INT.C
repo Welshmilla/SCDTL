@@ -39,4 +39,3 @@ int sc_date_to_int (struct SC_DATE *sc, int sc_array [] [20])
 {
    return (sc_array [sc->day - 1] [sc->index - 1]);
 }
-

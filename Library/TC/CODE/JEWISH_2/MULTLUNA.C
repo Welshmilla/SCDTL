@@ -60,4 +60,3 @@ struct LUNATION multiply_lunation (int n_in, struct LUNATION *luna_in)
    
    return (luna_out);
 }
-

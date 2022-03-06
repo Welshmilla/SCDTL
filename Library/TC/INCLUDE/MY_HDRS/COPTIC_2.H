@@ -39,4 +39,3 @@ extern struct DATE_INFO JD0_to_coptic_date (double jd);
 extern int valid_date_coptic (struct DATE_INFO *date);
 
 #endif
-

@@ -88,4 +88,3 @@ extern struct CHI_DATE_INFO make_chinese_date
               (int dyn, int emp, int nh, int y, int m, int d);
 
 #endif
-

@@ -315,4 +315,3 @@ int years_for_nien_hao (int d, int e, int n)
       
    return (0);   
 }
-

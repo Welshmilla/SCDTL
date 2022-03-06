@@ -33,4 +33,3 @@ double days_between_maya_dates (struct MAYA_DATE *md1, struct MAYA_DATE *md2)
    
    return ((d1 - d2));
 }
-

@@ -36,4 +36,3 @@ double days_until_frc_date (struct DATE_INFO *date)
    
    return (days_between_frc_dates (date, &today) );
 }
-

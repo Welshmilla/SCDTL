@@ -46,4 +46,3 @@ struct DATE_INFO JD0_to_syrian_date (double jd)
     
    return (date);   
 }
-

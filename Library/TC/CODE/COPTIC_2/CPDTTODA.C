@@ -38,4 +38,3 @@ struct DATE_INFO coptic_date_today (void)
    
    return (cd);
 }
-

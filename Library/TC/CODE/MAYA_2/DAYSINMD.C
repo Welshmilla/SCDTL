@@ -36,4 +36,3 @@ double days_since_maya_date (struct MAYA_DATE *date)
    
    return (days_between_maya_dates (&today, date) );
 }
-

@@ -44,4 +44,3 @@ char *ethiopian_month_name (int month)
       
    return (tab [month - 1]);   
 }
-

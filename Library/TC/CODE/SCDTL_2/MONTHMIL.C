@@ -38,4 +38,3 @@ char *month_name_military (int month_index)
 
    return (month_table [month_index - 1]);
 }
-

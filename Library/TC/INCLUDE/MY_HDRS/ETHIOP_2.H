@@ -29,4 +29,3 @@ extern struct DATE_INFO JD0_to_ethiopian_date (double jd);
 extern int valid_date_ethiopian (struct DATE_INFO *date);
 
 #endif
-

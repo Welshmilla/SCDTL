@@ -39,4 +39,3 @@ double iso_date_time_to_double (struct ISO_DATE_TIME *dt)
    
    return (jd);
 }
-

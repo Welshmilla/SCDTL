@@ -46,4 +46,3 @@ struct MAYA_DATE JD0_to_maya_date (double jd)
    
    return (md);
 }
-

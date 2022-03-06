@@ -60,4 +60,3 @@ int is_day_of_week (struct DATE_INFO *date, int dow_index)
    else
       return (0);   
 }
-

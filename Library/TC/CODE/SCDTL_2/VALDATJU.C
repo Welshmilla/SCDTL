@@ -95,4 +95,3 @@ int valid_date_julian (struct DATE_INFO *d)
    else
       return (1);   
 }
-

@@ -46,4 +46,3 @@ struct DATE_INFO hoshana_rabba (int am)
 
    return (date);   
 }
-

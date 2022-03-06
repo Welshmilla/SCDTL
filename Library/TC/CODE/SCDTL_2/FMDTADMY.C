@@ -96,4 +96,3 @@ void format_date_alpha_DMY (struct DATE_INFO *d, int bcad_ind, char *s)
          
    return;      
 }
-

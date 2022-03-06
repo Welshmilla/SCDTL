@@ -126,4 +126,3 @@ struct DATE_INFO MD0_to_martian_date (double md)
          
    return (date);
 }
-

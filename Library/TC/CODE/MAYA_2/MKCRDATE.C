@@ -39,4 +39,3 @@ struct CR_DATE make_cr_date
    
    return (cr);
 }
-

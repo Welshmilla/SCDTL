@@ -125,4 +125,3 @@ struct DATE_INFO JD0_to_jalali_date (double jd)
    
    return (date);
 }
-

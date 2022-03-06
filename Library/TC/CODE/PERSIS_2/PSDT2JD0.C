@@ -189,4 +189,3 @@ long psdt2jd0_aux (struct DATE_INFO *date1, struct DATE_INFO *date2)
       
    return (days);
 }
-

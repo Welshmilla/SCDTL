@@ -52,4 +52,3 @@ struct MAYA_DATE date_to_maya_date (struct DATE_INFO *d)
    
    return (md);
 }
-

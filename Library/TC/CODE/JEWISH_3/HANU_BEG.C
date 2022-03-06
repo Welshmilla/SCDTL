@@ -50,4 +50,3 @@ struct DATE_INFO hanukah_begin (int am)
 
    return (date);   
 }
-

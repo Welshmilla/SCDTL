@@ -68,4 +68,3 @@ int day_of_week_index (struct DATE_INFO *date)
 
    return (index);
 }
-

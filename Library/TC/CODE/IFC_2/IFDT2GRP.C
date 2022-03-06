@@ -388,4 +388,3 @@ struct DATE_INFO ifc_date_to_gregorian_proleptic (struct DATE_INFO *date)
    
    return (date1);
 }
-

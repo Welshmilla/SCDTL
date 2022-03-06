@@ -41,4 +41,3 @@ int days_in_month (int month_index)
 
    return (days_table [month_index - 1]);
 }
-

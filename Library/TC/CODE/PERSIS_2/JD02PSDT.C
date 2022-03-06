@@ -154,4 +154,3 @@ struct DATE_INFO jd02psdt_aux (struct DATE_INFO *date1, long days)
 
    return (date2);
 }
-

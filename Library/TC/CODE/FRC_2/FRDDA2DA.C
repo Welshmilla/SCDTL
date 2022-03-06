@@ -56,4 +56,3 @@ int frc_decade_and_day_to_day (int decade, int day)
       
    return (((decade - 1) * 10) + day);      
 }
-

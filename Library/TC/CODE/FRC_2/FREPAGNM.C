@@ -56,4 +56,3 @@ char *frc_epagomenal_day_name (int day_index)
 
    return (day_table [day_index - 1]);
 }
-

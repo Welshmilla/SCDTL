@@ -72,4 +72,3 @@ char *stem_name_wade (int stem_index)
       
    return (tab [index]);
 }
-

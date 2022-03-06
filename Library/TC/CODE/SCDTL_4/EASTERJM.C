@@ -68,4 +68,3 @@ struct DATE_INFO easter_julian_meeus (int year)
    
    return (date);   
 }
-

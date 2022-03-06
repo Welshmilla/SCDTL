@@ -37,4 +37,3 @@ double days_since_persis_date (struct DATE_INFO *date)
    
    return (days_between_persis_dates (&today, date) );
 }
-

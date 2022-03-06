@@ -43,4 +43,3 @@ struct DATE_INFO DOS_date_to_date (unsigned int d)
    
    return (date);
 }
-

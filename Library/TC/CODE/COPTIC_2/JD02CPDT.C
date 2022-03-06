@@ -101,4 +101,3 @@ struct DATE_INFO JD0_to_coptic_date (double jd)
    
    return (date);          
 }
-

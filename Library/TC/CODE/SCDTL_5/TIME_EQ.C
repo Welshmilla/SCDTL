@@ -40,4 +40,3 @@ int time_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
       
    return (1);
 }
-

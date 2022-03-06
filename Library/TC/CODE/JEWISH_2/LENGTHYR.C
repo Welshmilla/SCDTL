@@ -109,4 +109,3 @@ int length_of_year (int am)
    else
       return (leap_tab [index_y] [index_yp1]);
 }
-

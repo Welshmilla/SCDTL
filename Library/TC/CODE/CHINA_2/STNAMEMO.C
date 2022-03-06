@@ -64,4 +64,3 @@ char *stem_name_modern (int stem_index)
       
    return (tab [index]);
 }
-

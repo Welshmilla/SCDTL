@@ -303,4 +303,3 @@ struct DATE_INFO bahai_date_to_gregorian_date (struct DATE_INFO *date)
    
    return (date2);
 }
-

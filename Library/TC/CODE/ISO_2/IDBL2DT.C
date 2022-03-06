@@ -49,4 +49,3 @@ struct ISO_DATE_TIME iso_double_to_date_time (double jd)
    
    return (dt);
 }
-

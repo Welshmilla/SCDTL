@@ -51,4 +51,3 @@ int bahai_leap_year (int year)
 {
    return (gregorian_leap_year (year + 1844));
 }
-

@@ -44,4 +44,3 @@ struct DATE_INFO DOS_date_to_date (unsigned int d);
 struct TIME_INFO DOS_time_to_time (unsigned int t);
 
 #endif
-

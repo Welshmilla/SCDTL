@@ -73,4 +73,3 @@ int positivist_DOW_index (struct DATE_INFO *date)
       
    return (d % 7);      
 }
-

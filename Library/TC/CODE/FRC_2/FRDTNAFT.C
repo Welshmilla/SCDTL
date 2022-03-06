@@ -62,4 +62,3 @@ struct DATE_INFO frc_date_N_days_after_date (double n, struct DATE_INFO *d)
    
    return (JD0_to_frc_date (jd) );
 }
-

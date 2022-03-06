@@ -52,4 +52,3 @@ long long_luna_to_long_days (struct LONG_LUNA *luna)
 
    return (total);
 }
-

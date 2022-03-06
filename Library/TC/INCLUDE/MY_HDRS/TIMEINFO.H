@@ -20,4 +20,3 @@ struct TIME_INFO             /* general time structure, 24 hour clock    */
 };
 
 #endif
-

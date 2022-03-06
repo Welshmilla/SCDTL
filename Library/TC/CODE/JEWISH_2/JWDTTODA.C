@@ -37,4 +37,3 @@ struct DATE_INFO jewish_date_today (void)
    
    return (jdate);
 }
-

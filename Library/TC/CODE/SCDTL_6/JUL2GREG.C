@@ -46,4 +46,3 @@ struct DATE_INFO julian_to_gregorian (struct DATE_INFO *jdate)
    
    return (gdate);
 }
-

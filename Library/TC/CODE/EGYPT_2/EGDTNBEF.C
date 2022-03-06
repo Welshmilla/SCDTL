@@ -65,4 +65,3 @@ struct DATE_INFO egyptian_date_N_days_before_date
       
    return (JD0_to_egyptian_date (jd) );
 }
-

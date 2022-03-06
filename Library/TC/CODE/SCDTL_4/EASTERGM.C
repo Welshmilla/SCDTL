@@ -69,4 +69,3 @@ struct DATE_INFO easter_gregorian_meeus (int year)
    
    return (date);   
 }
-

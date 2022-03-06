@@ -38,4 +38,3 @@ struct DATE_INFO indian_date_today (void)
    
    return (id);
 }
-

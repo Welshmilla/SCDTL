@@ -38,4 +38,3 @@ struct DATE_INFO persis_date_today (void)
    
    return (pd);
 }
-

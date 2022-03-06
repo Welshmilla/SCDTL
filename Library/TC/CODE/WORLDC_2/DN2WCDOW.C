@@ -100,4 +100,3 @@ int day_number_to_wc_DOW_index (int year, int n)
  
    return (x);  
 }
-

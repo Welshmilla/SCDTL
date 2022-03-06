@@ -65,4 +65,3 @@ extern void uinal_name (int index, char *s);
 extern int valid_cr_date (struct CR_DATE *cr);
 
 #endif
-

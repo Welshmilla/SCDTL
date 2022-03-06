@@ -29,4 +29,3 @@ extern char *macedonian_month_name (int month_index);
 extern int valid_date_macedonian (struct DATE_INFO *date);
 
 #endif
-

@@ -44,4 +44,3 @@ int wc_days_in_month_true (int month)
 
    return (tab [month - 1]);       
 }
-

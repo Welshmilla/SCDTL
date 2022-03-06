@@ -50,4 +50,3 @@ struct LONG_LUNA make_long_luna
    
    return (luna_out);
 }
-

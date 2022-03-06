@@ -72,4 +72,3 @@ int glc_days_in_month_for_year (int year, int month)
          return (29);   
       }   
 }
-

@@ -31,4 +31,3 @@ extern char *positivist_month_name (int month);
 extern char *positivist_day_name (struct DATE_INFO *date);
 
 #endif
-

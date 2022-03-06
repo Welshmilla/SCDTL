@@ -45,4 +45,3 @@ int jalali_days_in_month (int year, int month)
       
    return (tab1 [month - 1]);   
 }
-

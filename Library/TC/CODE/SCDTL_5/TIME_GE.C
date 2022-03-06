@@ -36,4 +36,4 @@ int time_greater_or_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
       return (1);
    else
       return (0);
-}
+}

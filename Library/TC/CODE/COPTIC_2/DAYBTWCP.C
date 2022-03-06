@@ -38,4 +38,3 @@ double days_between_coptic_dates (struct DATE_INFO *d1,
 {
    return ( coptic_date_to_JD0 (d1) - coptic_date_to_JD0 (d2) );
 }
-

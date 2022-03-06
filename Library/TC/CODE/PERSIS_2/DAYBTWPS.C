@@ -38,4 +38,3 @@ double days_between_persis_dates (struct DATE_INFO *d1, struct DATE_INFO *d2)
 {
    return ( persis_date_to_JD0 (d1) - persis_date_to_JD0 (d2) );
 }
-

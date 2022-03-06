@@ -29,4 +29,3 @@ extern int valid_date_alexandrian (struct DATE_INFO *date);
 extern int alexandrian_leap_year (int year);
 
 #endif
-

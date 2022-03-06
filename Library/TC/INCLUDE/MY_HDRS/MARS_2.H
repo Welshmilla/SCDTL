@@ -40,4 +40,3 @@ extern struct DATE_INFO MD0_to_martian_date (double md);
 extern int valid_date_martian (struct DATE_INFO *date);     
 
 #endif
-

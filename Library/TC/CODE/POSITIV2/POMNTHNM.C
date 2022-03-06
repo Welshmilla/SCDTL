@@ -72,4 +72,3 @@ char *positivist_month_name (int month)
       
    return (tab1 [month - 1]);                         
 }
-

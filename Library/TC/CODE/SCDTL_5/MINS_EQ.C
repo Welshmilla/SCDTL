@@ -37,4 +37,3 @@ int minutes_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
    else   
       return (0);
 }
-

@@ -70,4 +70,3 @@ extern struct DATE_INFO yahrzeit (struct DATE_INFO *o_day, int am);
 extern void zero_weeks (struct LUNATION *luna);
 
 #endif
-

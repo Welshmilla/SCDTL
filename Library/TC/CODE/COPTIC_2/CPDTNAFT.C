@@ -64,4 +64,3 @@ struct DATE_INFO coptic_date_N_days_after_date
    
    return (JD0_to_coptic_date (jd) );
 }
-

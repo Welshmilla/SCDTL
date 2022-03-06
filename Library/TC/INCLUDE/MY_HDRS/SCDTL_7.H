@@ -65,4 +65,3 @@ extern long time_to_long (struct TIME_INFO *time);
 
 #endif
 
-

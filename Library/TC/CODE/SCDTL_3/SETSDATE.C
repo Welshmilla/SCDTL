@@ -44,4 +44,3 @@ int set_system_date (struct DATE_INFO *d)
    
    return (regs.h.al);
 }
-

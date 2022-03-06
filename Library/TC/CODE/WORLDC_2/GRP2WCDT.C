@@ -273,4 +273,3 @@ struct DATE_INFO gregorian_proleptic_to_wc_date (struct DATE_INFO *date)
    
    return (date1);   
 }
-

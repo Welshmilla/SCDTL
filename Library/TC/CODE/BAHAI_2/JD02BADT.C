@@ -54,4 +54,3 @@ struct DATE_INFO JD0_to_bahai_date (double jd0)
    
    return (date);
 }
-

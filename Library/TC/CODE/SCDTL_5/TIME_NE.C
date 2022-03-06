@@ -44,4 +44,3 @@ int time_not_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
       
    return (0);
 }
-

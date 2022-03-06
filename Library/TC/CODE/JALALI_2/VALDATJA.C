@@ -49,4 +49,3 @@ int valid_date_jalali (struct DATE_INFO *date)
       
    return (1);   
 }
-

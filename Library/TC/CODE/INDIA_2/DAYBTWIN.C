@@ -36,4 +36,3 @@ double days_between_indian_dates (struct DATE_INFO *d1,
 {
    return ( indian_date_to_JD0 (d1) - indian_date_to_JD0 (d2) );
 }
-

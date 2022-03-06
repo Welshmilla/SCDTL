@@ -75,4 +75,3 @@ struct TIME_INFO hours_decimal_to_time (double x)
    return (time);   
 }
 
-

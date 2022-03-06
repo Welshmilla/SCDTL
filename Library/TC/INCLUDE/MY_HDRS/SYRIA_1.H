@@ -30,4 +30,3 @@
 #define SYRIAN_EPOCH_P 1607382L
    
 #endif
-

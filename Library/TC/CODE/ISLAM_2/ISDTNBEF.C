@@ -64,4 +64,3 @@ struct DATE_INFO islamic_date_N_days_before_date
       
    return (JD0_to_islamic_date (jd) );
 }
-

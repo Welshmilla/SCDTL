@@ -48,4 +48,3 @@ extern int time_less_or_equal (struct TIME_INFO *t1, struct TIME_INFO *t2);
 extern int time_not_equal (struct TIME_INFO *t1, struct TIME_INFO *t2);
 
 #endif
-

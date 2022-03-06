@@ -81,4 +81,3 @@ int number_of_DOWs_in_month (int dow_index, int month, int year)
          return (0);   
       }   
 }
-

@@ -41,4 +41,3 @@ struct DATE_INFO islamic_new_year (int ah_year)
 
    return (date);   
 }
-

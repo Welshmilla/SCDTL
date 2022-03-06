@@ -33,4 +33,3 @@ int emperors_for_dynasty (int dyn_index)
 
    return (tab1 [dyn_index - 1]);
 }
-

@@ -51,4 +51,3 @@ struct DATE_INFO succoth_begin (int am)
 
    return (date);   
 }
-

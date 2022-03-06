@@ -98,4 +98,3 @@ struct TIME_INFO fraction_to_time (double frac)
  
    return (t);
 }
-

@@ -37,4 +37,3 @@ double days_between_egyptian_dates (struct DATE_INFO *d1,
 {
    return ( egyptian_date_to_JD0 (d1) - egyptian_date_to_JD0 (d2) );
 }
-

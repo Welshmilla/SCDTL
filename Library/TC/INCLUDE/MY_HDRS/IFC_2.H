@@ -38,4 +38,3 @@ extern struct DATE_INFO JD0_to_ifc_date (double jd);
 extern int valid_date_ifc (struct DATE_INFO *date);
 
 #endif
-

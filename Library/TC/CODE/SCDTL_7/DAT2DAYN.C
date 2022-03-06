@@ -123,4 +123,3 @@ int date_to_day_number (struct DATE_INFO *date)
             
    return (0);     
 }
-

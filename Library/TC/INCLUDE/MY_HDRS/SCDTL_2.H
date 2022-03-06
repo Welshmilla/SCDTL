@@ -85,4 +85,3 @@ extern double year_to_jan_0_JD0 (int year);
 extern int year_type (int year);
 
 #endif
-

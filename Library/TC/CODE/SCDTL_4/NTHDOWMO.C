@@ -119,4 +119,3 @@ struct DATE_INFO Nth_DOW_of_month (int n, int dow_index, int month, int year)
       
    return (date);   
 }
-

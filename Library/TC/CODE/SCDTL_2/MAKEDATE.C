@@ -35,4 +35,3 @@ struct DATE_INFO make_date (int year, int month, int day)
    
    return (d);
 }
-

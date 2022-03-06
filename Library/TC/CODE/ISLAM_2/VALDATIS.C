@@ -59,4 +59,3 @@ int valid_date_islamic (struct DATE_INFO *date)
    else
       return (1);   
 }
-

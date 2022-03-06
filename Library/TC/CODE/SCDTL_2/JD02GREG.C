@@ -58,4 +58,3 @@ struct DATE_INFO JD0_to_gregorian (double jd)
 
    return (date);
 }
-

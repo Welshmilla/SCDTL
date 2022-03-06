@@ -117,4 +117,3 @@ struct LUNATION normalize_luna (double wi, double di, double hi, double ki)
    
    return (luna_out);
 }
-

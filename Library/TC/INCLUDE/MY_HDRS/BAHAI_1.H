@@ -76,4 +76,3 @@ struct BADI_DATE
 #define BAHAI_EPOCH 2394647L
    
 #endif
-

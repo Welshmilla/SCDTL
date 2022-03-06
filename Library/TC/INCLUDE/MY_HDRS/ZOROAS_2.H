@@ -29,4 +29,3 @@ extern char *zoroaster_day_name (int month_index, int day_index);
 extern char *zoroaster_month_name (int month_index);              
 
 #endif
-

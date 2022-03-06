@@ -36,4 +36,3 @@ double days_since_islamic_date (struct DATE_INFO *date)
    
    return (days_between_islamic_dates (&today, date) );
 }
-

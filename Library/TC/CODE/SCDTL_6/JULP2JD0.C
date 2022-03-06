@@ -109,4 +109,3 @@ double julian_proleptic_to_JD0 (struct DATE_INFO *jdate)
                     
    return (jd);                     
 }
-

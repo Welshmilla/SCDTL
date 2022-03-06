@@ -34,4 +34,3 @@ void format_haab_date (struct HAAB_DATE *h, char *s)
    
    return;
 }
-

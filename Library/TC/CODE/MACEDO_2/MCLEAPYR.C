@@ -32,4 +32,3 @@ int macedonian_leap_year (int year)
    else
       return (0);
 }
-

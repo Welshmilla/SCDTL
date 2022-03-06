@@ -38,4 +38,3 @@ double days_between_frc_dates (struct DATE_INFO *d1, struct DATE_INFO *d2)
 {
    return ( frc_date_to_JD0 (d1) - frc_date_to_JD0 (d2) );
 }
-

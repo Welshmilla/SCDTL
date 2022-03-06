@@ -71,4 +71,3 @@ char *jewish_day_number_to_dow_name (int day_index)
    
    return (tab [index]);                      
 }
-

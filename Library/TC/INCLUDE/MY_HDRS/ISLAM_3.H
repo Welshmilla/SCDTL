@@ -33,4 +33,3 @@ extern struct DATE_INFO night_of_power (int ah_year);
 extern struct DATE_INFO pilgrimage (int ah_year);
 
 #endif
-

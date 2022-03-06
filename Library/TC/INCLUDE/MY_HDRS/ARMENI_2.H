@@ -28,4 +28,3 @@ extern struct DATE_INFO JD0_to_armenian_date (double jd);
 extern int valid_date_armenian (struct DATE_INFO *date);
 
 #endif
-

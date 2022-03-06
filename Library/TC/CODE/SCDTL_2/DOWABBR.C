@@ -65,4 +65,3 @@ char *day_of_week_abbreviation (int day_index)
 
    return (DOW_table [day_index]);
 }
-

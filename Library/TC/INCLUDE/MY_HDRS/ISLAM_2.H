@@ -40,4 +40,3 @@ extern struct DATE_INFO JD0_to_islamic_date (double jd);
 extern int valid_date_islamic (struct DATE_INFO *date);
 
 #endif
-

@@ -46,4 +46,3 @@ struct DATE_INFO simhath_torah (int am)
 
    return (date);   
 }
-

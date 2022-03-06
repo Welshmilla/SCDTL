@@ -74,4 +74,3 @@ int valid_date_gregorian (struct DATE_INFO *d)
    else
       return (1);   
 }
-

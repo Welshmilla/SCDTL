@@ -37,4 +37,3 @@ extern char *wc_month_abbreviation (int month);
 extern char *wc_month_name (int month);
 
 #endif
-

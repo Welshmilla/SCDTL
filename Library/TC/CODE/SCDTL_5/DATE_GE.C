@@ -38,4 +38,3 @@ int date_greater_or_equal (struct DATE_INFO *d1, struct DATE_INFO *d2)
    else
       return (0);
 }
-

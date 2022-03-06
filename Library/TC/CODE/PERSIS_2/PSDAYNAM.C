@@ -79,4 +79,3 @@ char *persis_day_name (int day_index)
      
    return (tab [day_index]);                      
 }
-

@@ -30,4 +30,3 @@ extern struct DATE_INFO JD0_to_jalali_date (double jd);
 extern double jalali_date_to_JD0 (struct DATE_INFO *date);
 
 #endif
-

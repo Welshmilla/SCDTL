@@ -37,4 +37,3 @@ double maya_date_to_JD0 (struct MAYA_DATE *md)
    
    return (jd);
 }
-

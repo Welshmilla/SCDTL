@@ -70,4 +70,3 @@ char *branch_name_english (int branch_index)
       
    return (tab [index]);
 }
-

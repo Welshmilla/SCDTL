@@ -305,4 +305,3 @@ struct DATE_INFO gregorian_date_to_bahai_date (struct DATE_INFO *date)
    
    return (date2);
 }
-

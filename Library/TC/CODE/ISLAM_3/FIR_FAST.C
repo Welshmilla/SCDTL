@@ -43,4 +43,3 @@ struct DATE_INFO first_fast (int ah_year)
 
    return (date);   
 }
-

@@ -159,4 +159,3 @@ struct DATE_INFO jewish_birthday (struct DATE_INFO *birthday, int am)
              
    return (anniv);         
 }
-

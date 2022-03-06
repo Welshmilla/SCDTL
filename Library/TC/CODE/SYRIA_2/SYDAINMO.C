@@ -52,4 +52,3 @@ int syrian_days_in_month (int year, int month)
       
    return (d);       
 }
-

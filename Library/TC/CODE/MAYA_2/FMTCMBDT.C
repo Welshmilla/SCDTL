@@ -33,4 +33,3 @@ void format_combo_date (struct COMBO_DATE *cd, char *s)
    
    return;
 }
-

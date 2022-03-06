@@ -57,4 +57,3 @@ from '1' to '0' in the following line.
 #define EPOCH_DEFAULT 1
 
 #endif
-

@@ -138,4 +138,3 @@ struct ISO_DURATION iso_double_to_duration (double diff)
       
    return (dur);     
 }
-

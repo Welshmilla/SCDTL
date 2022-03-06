@@ -51,4 +51,3 @@ int date_less (struct DATE_INFO *d1, struct DATE_INFO *d2)
          
    return (0);
 }
-

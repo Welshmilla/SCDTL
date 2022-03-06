@@ -48,4 +48,3 @@ double coptic_date_to_JD0 (struct DATE_INFO *date)
    
    return (jd);
 }
-

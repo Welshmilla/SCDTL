@@ -178,4 +178,3 @@ struct LUNATION postponement (int am, struct LUNATION *t_molad)
    
    return (tm);
 }
-

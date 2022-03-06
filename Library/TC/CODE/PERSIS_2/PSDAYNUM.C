@@ -38,4 +38,3 @@ int persis_day_number (struct DATE_INFO *date)
       
    return (tab [date->month - 1] + date->day);
 }
-

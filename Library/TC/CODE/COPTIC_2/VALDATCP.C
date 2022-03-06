@@ -70,4 +70,3 @@ int valid_date_coptic (struct DATE_INFO *date)
 
    return (1);   
 }
-

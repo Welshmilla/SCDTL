@@ -79,4 +79,3 @@ double iso_duration_to_double (struct ISO_DURATION *duration)
    
    return (jdz);     
 }
-

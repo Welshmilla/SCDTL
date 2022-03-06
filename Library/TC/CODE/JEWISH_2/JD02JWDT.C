@@ -213,4 +213,3 @@ struct DATE_INFO get_month_and_day (double jd, int year)
 
    return (date);            
 }
-

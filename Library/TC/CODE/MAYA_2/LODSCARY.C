@@ -40,4 +40,3 @@ void load_sc_array (int sc_array [] [20])
  
    return;       
 }
-

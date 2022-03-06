@@ -38,4 +38,3 @@ char *wc_month_abbreviation (int month)
       
    return (tab [month - 1]);   
 }
-

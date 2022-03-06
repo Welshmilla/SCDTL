@@ -26,4 +26,3 @@ int haab_date_to_int (struct HAAB_DATE *h)
 {
    return ((h->uinal - 1) * 20 + (h->day + 1));
 }
-

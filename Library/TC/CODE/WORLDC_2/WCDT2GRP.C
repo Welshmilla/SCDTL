@@ -270,4 +270,3 @@ struct DATE_INFO wc_date_to_gregorian_proleptic (struct DATE_INFO *date)
    
    return (date1);
 }
-

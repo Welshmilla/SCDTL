@@ -52,4 +52,3 @@ struct TIME_12 time_24_to_12 (struct TIME_INFO *time)
  
    return (t12);        
 }
-

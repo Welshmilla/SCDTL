@@ -123,4 +123,3 @@ char *zoroaster_day_name (int month_index, int day_index)
    else
       return (day_table_2 [day_index - 1]);   
 }
-

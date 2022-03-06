@@ -37,4 +37,3 @@ double days_since_indian_date (struct DATE_INFO *date)
    
    return (days_between_indian_dates (&today, date) );
 }
-

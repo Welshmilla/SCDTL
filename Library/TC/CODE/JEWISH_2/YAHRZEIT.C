@@ -192,4 +192,3 @@ struct DATE_INFO yahrzeit (struct DATE_INFO *o_day, int am)
              
    return (anniv);         
 }
-

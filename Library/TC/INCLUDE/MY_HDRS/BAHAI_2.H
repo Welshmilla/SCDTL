@@ -53,4 +53,3 @@ extern int valid_date_badi_max (struct BADI_DATE *badi);
 extern int valid_date_bahai (struct DATE_INFO *d);
 
 #endif
-

@@ -65,4 +65,3 @@ struct DATE_INFO jewish_date_N_days_before_date
       
    return (JD0_to_jewish_date (jd) );
 }
-

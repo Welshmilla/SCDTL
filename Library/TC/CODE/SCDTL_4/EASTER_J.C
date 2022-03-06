@@ -69,4 +69,3 @@ struct DATE_INFO easter_julian (int year)
    
    return (date);
 }
-

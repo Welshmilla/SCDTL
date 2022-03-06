@@ -68,4 +68,3 @@ struct DATE_INFO int_to_date (int pack)
    
    return (date);
 }
-

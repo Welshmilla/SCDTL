@@ -27,4 +27,3 @@ struct TIME_12      /* time structure, 12 hour clock */
 };
 
 #endif
-
