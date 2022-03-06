@@ -86,7 +86,7 @@
 #include "scdtl_2.h"
 #include "string1.h"
 
-void format_date_numeric_DMY (struct DATE_INFO *d, int leading_zeroes,
+void WINAPI format_date_numeric_DMY (struct DATE_INFO *d, int leading_zeroes,
 										int complete_year, char sep, char *s)
 {
 	char fmt [30];

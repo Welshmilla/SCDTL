@@ -30,7 +30,7 @@
 
 #include "scdtl_5.h"
 
-int time_greater_or_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
+int WINAPI time_greater_or_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
 {
    if ( (time_greater (t1, t2)) || (time_equal (t1, t2)) )
       return (1);

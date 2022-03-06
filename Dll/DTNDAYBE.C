@@ -40,7 +40,7 @@
 
 #include "scdtl_2.h"
 
-struct DATE_INFO date_N_days_before_date (double n, struct DATE_INFO *d)
+struct DATE_INFO WINAPI date_N_days_before_date (double n, struct DATE_INFO *d)
 {
 	double jd;
 

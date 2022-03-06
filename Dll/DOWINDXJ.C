@@ -36,7 +36,9 @@
       with the 'day_of_week_name' function.  
 */
 
-int day_of_week_index_JD0 (double jd0)
+#include "scdtl_2.h"
+
+int WINAPI day_of_week_index_JD0 (double jd0)
 {
 	long j;
    int index; 

@@ -65,7 +65,7 @@
 #include <string.h>
 #include "scdtl_2.h"
 
-void format_date_alpha_MDY (struct DATE_INFO *d, int bcad_ind, char *s)
+void WINAPI format_date_alpha_MDY (struct DATE_INFO *d, int bcad_ind, char *s)
 {
 	int year, month, day;
 

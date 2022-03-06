@@ -26,8 +26,9 @@
 */
 
 #include "timeinfo.h"
+#include "scdtl_5.h"
 
-int time_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
+int WINAPI time_equal (struct TIME_INFO *t1, struct TIME_INFO *t2)
 {
 	if (t1->hours != t2->hours)
 		return (0);

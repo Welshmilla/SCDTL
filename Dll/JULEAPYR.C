@@ -45,7 +45,9 @@
 		returned by the routine.
 */
 
-int julian_leap_year (int year)
+#include "scdtl_2.h"
+
+int WINAPI julian_leap_year (int year)
 {
 	if ( (year % 4) == 0)
 		return (1);

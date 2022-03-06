@@ -56,8 +56,9 @@
 */
 
 #include "timeinfo.h"
+#include "scdtl_2.h"
 
-double time_to_fraction (struct TIME_INFO *t)
+double WINAPI time_to_fraction (struct TIME_INFO *t)
 {
 	double frac, h, m, s;
 

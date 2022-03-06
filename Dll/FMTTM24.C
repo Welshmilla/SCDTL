@@ -30,7 +30,7 @@
 #include <string.h>
 #include "scdtl_2.h"
 
-void format_time_24 (struct TIME_INFO *t, char sep, char *s)
+void WINAPI format_time_24 (struct TIME_INFO *t, char sep, char *s)
 {
    int hours, minutes, seconds;
    

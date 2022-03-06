@@ -12,7 +12,7 @@
 ; Copies the "iCount" rightmost characters of "pszSource" in
 ' "pszDest".  Returns a pointer to pszDest for convience.
 */
-char *substring_end(char *pszSource, char *pszDest, int iCount)
+char *substring_end(char *pszSource, char *pszDest, unsigned int iCount)
 {
 	int	iTemp;
 

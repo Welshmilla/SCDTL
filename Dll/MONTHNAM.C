@@ -26,8 +26,9 @@
 
 #include <stdio.h>
 #include <string.h>
+#include "scdtl_2.h"
 
-char *month_name (int month_index)
+char * WINAPI month_name (int month_index)
 {
 	char *month_table [12] = {"January", "February", "March", "April",
 									  "May", "June", "July", "August", "September",

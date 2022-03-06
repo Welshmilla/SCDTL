@@ -37,7 +37,7 @@
 
 #include "scdtl_2.h"
 
-int valid_date_gregorian (struct DATE_INFO *d)
+int WINAPI valid_date_gregorian (struct DATE_INFO *d)
 {
 	int year, month, day;
 	int days_in_month [12] = {31, 28, 31, 30, 31, 30,

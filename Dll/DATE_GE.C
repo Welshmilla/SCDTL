@@ -31,7 +31,7 @@
 #include "scdtl_1.h"
 #include "scdtl_5.h"
 
-int date_greater_or_equal (struct DATE_INFO *d1, struct DATE_INFO *d2)
+int WINAPI date_greater_or_equal (struct DATE_INFO *d1, struct DATE_INFO *d2)
 {
 	if ( (date_greater (d1, d2)) || (date_equal (d1, d2)) )
 		return (1);

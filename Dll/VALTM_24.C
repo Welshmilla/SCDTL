@@ -22,7 +22,7 @@
 
 #include "scdtl_2.h"
 
-int valid_time_24 (struct TIME_INFO *t)
+int WINAPI valid_time_24 (struct TIME_INFO *t)
 {
 	int h, m, s;
 

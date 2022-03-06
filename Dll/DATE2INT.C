@@ -47,7 +47,7 @@
 
 #include "scdtl_7.h"
 
-int date_to_int (struct DATE_INFO *date)
+int WINAPI date_to_int (struct DATE_INFO *date)
 {
    int y, m, d, word;
    

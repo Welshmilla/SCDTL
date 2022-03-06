@@ -22,7 +22,7 @@
 #include <windows.h>
 #include "scdtl_1.h"
 
-struct DATE_INFO get_system_date (void)
+struct DATE_INFO WINAPI get_system_date (void)
 {
 	SYSTEMTIME st;
 	struct DATE_INFO d;

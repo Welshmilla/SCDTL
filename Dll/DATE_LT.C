@@ -30,7 +30,7 @@
 
 #include "scdtl_1.h"
 
-int date_less (struct DATE_INFO *d1, struct DATE_INFO *d2)
+int WINAPI date_less (struct DATE_INFO *d1, struct DATE_INFO *d2)
 {
 	if (d1->year < d2->year)
 		return (1);

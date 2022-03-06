@@ -29,8 +29,9 @@
 */
 
 #include "timeinfo.h"
+#include "scdtl_5.h"
 
-int time_less (struct TIME_INFO *t1, struct TIME_INFO *t2)
+int WINAPI time_less (struct TIME_INFO *t1, struct TIME_INFO *t2)
 {
 	if (t1->hours < t2->hours)
 		return (1);

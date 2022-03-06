@@ -49,7 +49,7 @@
 #include <string.h>
 #include "scdtl_2.h"
 
-void format_date_military (struct DATE_INFO *d, char *s)
+void WINAPI format_date_military (struct DATE_INFO *d, char *s)
 {
 	int year, month, day;
 

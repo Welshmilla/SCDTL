@@ -30,7 +30,9 @@
 		number can be used 'straight'.
 */
 
-int days_in_month (int month_index)
+#include "scdtl_2.h"
+
+int WINAPI days_in_month (int month_index)
 {
 	int days_table [12] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
 

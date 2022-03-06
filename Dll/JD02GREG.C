@@ -31,7 +31,7 @@
 #include <math.h>
 #include "scdtl_2.h"
 
-struct DATE_INFO JD0_to_gregorian (double jd)
+struct DATE_INFO WINAPI JD0_to_gregorian (double jd)
 {
    struct DATE_INFO date;
    double l, n, it;

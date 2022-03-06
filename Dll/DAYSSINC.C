@@ -32,7 +32,7 @@
 #include "scdtl_2.h"
 #include "scdtl_3.h"
 
-double days_since_date (struct DATE_INFO *d)
+double WINAPI days_since_date (struct DATE_INFO *d)
 {
    struct DATE_INFO today;
    

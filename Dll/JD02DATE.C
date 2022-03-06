@@ -32,7 +32,7 @@
 
 #include "scdtl_2.h"
 
-struct DATE_INFO JD0_to_date (double jd)
+struct DATE_INFO WINAPI JD0_to_date (double jd)
 {
    if ( (long) (jd) > 2299160L)
       return (JD0_to_gregorian (jd));

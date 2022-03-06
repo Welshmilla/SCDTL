@@ -24,7 +24,7 @@
 
 #include "scdtl_1.h"
 
-struct DATE_INFO make_date (int year, int month, int day)
+struct DATE_INFO WINAPI make_date (int year, int month, int day)
 {
 	struct DATE_INFO d;
 

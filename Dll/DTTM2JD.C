@@ -34,7 +34,7 @@
 
 #include "scdtl_2.h"
 
-double date_and_time_to_JD (struct DATE_INFO *d, struct TIME_INFO *t)
+double WINAPI date_and_time_to_JD (struct DATE_INFO *d, struct TIME_INFO *t)
 {
 	return (date_to_JD0 (d) + time_to_fraction (t) );
 }

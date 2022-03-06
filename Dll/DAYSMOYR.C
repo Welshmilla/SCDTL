@@ -47,7 +47,7 @@
 
 #include "scdtl_2.h"
 
-int days_in_month_for_year (int year, int month)
+int WINAPI days_in_month_for_year (int year, int month)
 {
 	int days;
 

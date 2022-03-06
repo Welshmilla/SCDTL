@@ -38,7 +38,7 @@
 
 #include "scdtl_2.h"
 
-int is_day_of_week (struct DATE_INFO *date, int dow_index)
+int WINAPI is_day_of_week (struct DATE_INFO *date, int dow_index)
 {
 	int input_index, calc_index;
 	double jd;

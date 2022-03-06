@@ -37,8 +37,9 @@
 */
 
 #include <math.h>
+#include "scdtl_2.h"
 
-double year_to_jan_0_JD0 (int year)
+double WINAPI year_to_jan_0_JD0 (int year)
 {
 	int aux1, aux2;
 	double jd;

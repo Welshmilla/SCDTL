@@ -43,7 +43,7 @@
 
 #include "scdtl_7.h"
 
-struct DATE_INFO int_to_date (int pack)
+struct DATE_INFO WINAPI int_to_date (int pack)
 {
    int y, m, d;
    struct DATE_INFO date;

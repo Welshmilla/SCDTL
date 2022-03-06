@@ -55,7 +55,7 @@
 #include <math.h>
 #include "scdtl_1.h"
 
-double date_to_JD0 (struct DATE_INFO *d)
+double WINAPI date_to_JD0 (struct DATE_INFO *d)
 {
 	double jd, x, d1, m1, y1;
 	int d2, m2, y2;

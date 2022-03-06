@@ -27,7 +27,7 @@
 
 #include "scdtl_1.h"
 
-int date_equal (struct DATE_INFO *d1, struct DATE_INFO *d2)
+int WINAPI date_equal (struct DATE_INFO *d1, struct DATE_INFO *d2)
 {
 	if (d1->year != d2->year)
 		return (0);

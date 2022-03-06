@@ -1,8 +1,6 @@
 
 LIBRARY      SCDTL
 
-DESCRIPTION  'Standard C Date Time Library'
-
 EXPORTS
 date_to_day_number
 day_of_week_name

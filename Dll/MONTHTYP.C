@@ -73,7 +73,7 @@
 
 #include "scdtl_2.h"
 
-int month_type (int year, int month)
+int WINAPI month_type (int year, int month)
 {
    double jd;
    int index;

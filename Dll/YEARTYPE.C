@@ -79,7 +79,7 @@
 
 #include "scdtl_2.h"
 
-int year_type (int year)
+int WINAPI year_type (int year)
 {
    double jd;
    int index;
