@@ -9,6 +9,7 @@
    the occurrence of new moons.
 */
 
+#define _USE_MATH_DEFINES
 #include <stdio.h>
 #include <math.h>
 #include "scdtl_2.h"

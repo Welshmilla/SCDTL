@@ -8,6 +8,9 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Library", "Library\Library.vcxproj", "{73008884-A6F6-410E-AF17-F26537AC7A51}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Tests", "Tests\Tests.vcxproj", "{053221FB-C8BA-4E62-B59C-F1D57B01DBA8}"
+	ProjectSection(ProjectDependencies) = postProject
+		{73008884-A6F6-410E-AF17-F26537AC7A51} = {73008884-A6F6-410E-AF17-F26537AC7A51}
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

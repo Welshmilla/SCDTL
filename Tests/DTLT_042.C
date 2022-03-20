@@ -85,7 +85,7 @@ void main (void)
 void print_util (int id, int yr1, int mo1, int da1, 
                  int yr2, int mo2, int da2)
 {
-   int status;
+   int status = 0;
    struct DATE_INFO d1, d2;
 
    d1.year  = yr1;

@@ -106,12 +106,14 @@ void main (void)
 
    if (stream == NULL)
       printf ("Cannot open file %s for text write. Abort.\n", filename);
-      
-   for (year = 1990; year < 2001; year++)
-       holiday_slobovia (year);
+   else
+   {
+      for (year = 1990; year < 2001; year++)
+         holiday_slobovia(year);
 
-   fclose (stream);
-   
+      fclose(stream);
+   }
+
    return;
 }
 

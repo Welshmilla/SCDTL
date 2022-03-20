@@ -81,7 +81,7 @@ void main (void)
 
 void print_util (int id, int h1, int m1, int s1, int h2, int m2, int s2)
 {
-   int status;
+   int status = 0;
    struct TIME_INFO t1, t2;
 
    t1.hours   = h1;

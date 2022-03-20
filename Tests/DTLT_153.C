@@ -67,7 +67,7 @@ void main (void)
    printf ("Tests of Persian Solar calendar conversion routine timing.\n");
 
    printf ("\n1. Check implementation values.\n");   
-   printf ("The value of CLOCKS_PER_SEC for this system : %lf\n",
+   printf ("The value of CLOCKS_PER_SEC for this system : %ld\n",
            CLOCKS_PER_SEC);
    printf ("The processor time from 'clock ()' is ");
    

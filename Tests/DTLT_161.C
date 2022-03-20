@@ -186,9 +186,9 @@ void main (void)
        {
        tt1 = mktime (&stm);
        strftime (buff, sizeof (buff), "%c", &stm);
-       buff [strlen (buff) - 1] = '\0';
+       buff [strlen (buff)] = '\0';
        stm_ptr = localtime (&tt1);
-       printf ("%20s   %10ld   %s", buff, tt1, asctime (stm_ptr));
+       printf ("%20s   %10lld   %s", buff, tt1, asctime (stm_ptr));
        }
 
    printf ("\n");
@@ -197,9 +197,9 @@ void main (void)
        {
        tt1 = mktime (&stm);
        strftime (buff, sizeof (buff), "%c", &stm);
-       buff [strlen (buff) - 1] = '\0';
+       buff [strlen (buff)] = '\0';
        stm_ptr = localtime (&tt1);
-       printf ("%20s   %10ld   %s", buff, tt1, asctime (stm_ptr));
+       printf ("%20s   %10lld   %s", buff, tt1, asctime (stm_ptr));
        }
        
    printf ("\n");        
@@ -208,9 +208,13 @@ void main (void)
        {
        tt1 = mktime (&stm);
        strftime (buff, sizeof (buff), "%c", &stm);
-       buff [strlen (buff) - 1] = '\0';
+       buff [strlen (buff)] = '\0';
        stm_ptr = localtime (&tt1);
-       printf ("%20s   %10ld   %s", buff, tt1, asctime (stm_ptr));
+
+       if (stm_ptr == NULL)
+           printf ("%20s   %10lld\n", buff, tt1);
+       else
+           printf("%20s   %10lld   %s", buff, tt1, asctime(stm_ptr));
        }
 
    printf ("\n");
@@ -219,9 +223,13 @@ void main (void)
        {
        tt1 = mktime (&stm);
        strftime (buff, sizeof (buff), "%c", &stm);
-       buff [strlen (buff) - 1] = '\0';
+       buff [strlen (buff)] = '\0';
        stm_ptr = localtime (&tt1);
-       printf ("%20s   %10ld   %s", buff, tt1, asctime (stm_ptr));
+
+       if (stm_ptr == NULL)
+           printf ("%20s   %10lld\n", buff, tt1);
+       else
+           printf("%20s   %10lld   %s", buff, tt1, asctime(stm_ptr));
        }
 
 /* 

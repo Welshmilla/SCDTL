@@ -14,4 +14,587 @@
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CHDATGEN.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_001.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_002.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_003.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_004.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_005.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_006.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_007.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_008.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_009.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_010.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_011.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_012.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_013.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_014.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_015.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_016.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_017.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_018.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_019.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_020.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_021.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_022.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_023.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_024.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_025.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_026.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_027.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_028.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_029.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_030.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_031.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_032.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_033.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_034.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_035.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_036.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_037.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_038.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_039.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_040.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_041.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_042.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_043.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_044.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_045.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_046.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_047.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_048.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_049.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_050.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_051.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_052.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_053.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_054.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_055.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_056.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_057.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_058.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_059.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_060.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_061.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_062.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_063.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_064.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_065.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_066.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_067.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_068.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_069.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_070.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_071.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_072.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_073.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_074.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_075.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_076.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_077.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_078.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_079.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_080.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_081.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_082.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_083.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_084.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_085.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_086.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_087.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_088.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_089.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_090.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_091.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_092.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_093.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_094.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_095.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_096.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_097.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_098.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_099.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_100.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_101.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_102.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_103.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_104.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_105.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_106.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_107.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_108.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_109.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_110.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_111.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_112.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_113.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_114.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_115.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_116.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_117.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_118.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_119.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_120.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_121.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_122.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_123.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_124.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_125.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_126.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_127.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_128.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_129.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_130.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_131.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_132.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_133.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_134.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_135.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_136.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_137.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_138.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_139.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_140.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_141.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_142.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_143.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_144.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_145.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_146.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_147.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_148.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_149.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_150.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_151.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_152.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_153.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_154.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_155.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_156.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_157.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_158.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_159.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_160.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_161.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_162.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_163.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_164.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_165.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_166.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_167.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_168.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_169.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_170.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_171.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_172.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_173.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_174.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_175.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_176.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_177.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_178.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_179.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_180.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_181.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_182.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_183.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_184.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_185.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_186.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_187.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_188.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_189.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_190.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DTLT_191.C">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="makefile">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
 </Project>

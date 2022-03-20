@@ -44,17 +44,19 @@ void main (void)
    
    if (stream == NULL)
       printf ("Cannot open file %s for text read. Abort.\n", filename);
-      
-   stop = read_record ();
-   old_year = year - 1;
-   
-   while (stop == 0)
-         {
-         print_date ();
-         stop = read_record ();
-         }
+   else
+   {
+      stop = read_record();
+      old_year = year - 1;
 
-   fclose (stream);
+      while (stop == 0)
+      {
+         print_date();
+         stop = read_record();
+      }
+
+      fclose(stream);
+   }
 
    printf ("\nEnd of Upper Slobovian holiday report.\n");
    

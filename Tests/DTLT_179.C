@@ -190,7 +190,7 @@ void print_util_3 (int by, int bm, int bd, int dy, int dm, int dd)
 void print_util_4 (int by, int bm, int bd, int dy, int dm, int dd, 
                    int ay, int am, int ad)
 {
-   char buff1 [2];
+   char buff1 [4];
    char buff2 [6];
    struct DATE_INFO birth, age, death, b, a, d;
    

@@ -9,6 +9,7 @@
    in various almanacs for selected recent years.
 */
 
+#define _USE_MATH_DEFINES
 #include <stdio.h>
 #include <math.h>
 #include "scdtl_2.h"

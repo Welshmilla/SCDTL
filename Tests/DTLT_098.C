@@ -69,11 +69,11 @@ void main (void)
 
    printf ("\n6. Test maximum integer values for year.\n");
    print_util_1 ();
-   print_util_2 (INT_MAX, 11, 29, 23, 59, 59);   
-   print_util_2 (INT_MAX, 11, 29, 24,  0,  0);
-   print_util_2 (INT_MAX, 11, 29, 23, 59, 60);
-   print_util_2 (INT_MAX, 11, 30,  0,  0,  0);
-   print_util_2 (INT_MAX, 12,  0,  0,  0,  0);
+   print_util_2 (SHRT_MAX, 11, 29, 23, 59, 59);
+   print_util_2 (SHRT_MAX, 11, 29, 24,  0,  0);
+   print_util_2 (SHRT_MAX, 11, 29, 23, 59, 60);
+   print_util_2 (SHRT_MAX, 11, 30,  0,  0,  0);
+   print_util_2 (SHRT_MAX, 12,  0,  0,  0,  0);
               
    printf ("\nEnd of ISO duration to/from double conversions test.\n");
    
